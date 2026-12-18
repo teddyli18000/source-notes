@@ -15,6 +15,7 @@ import requests
 TOKEN = os.environ.pop("GH_TOKEN", "")
 ROOT = "git-mirror"
 CHUNK = 90 * 1024 * 1024
+TEMPLATE = "<!-- 每行填写一个公开 HTTPS 仓库地址，保存后开始镜像。 -->"
 
 
 def git(*args, data=None, auth=False):
@@ -152,6 +153,15 @@ def snapshot(key):
         src if repo.get("metadata") else src + ".git", "refs/heads/" + branch)
     commit = git("rev-parse", "FETCH_HEAD")
     previous = git("ls-tree", "HEAD", "--", meta)
+    stamp = meta + "/snapshot.json"
+    record = dict(url=src, branch=branch, commit=commit)
+    if previous:
+        old = json.loads(git("show", "HEAD:" + stamp))
+        if (key.startswith("github.com/") and all(old[k] == v for k, v in record.items())
+                and json.loads(git("show", f"HEAD:{meta}/repository.json")) == repo
+                and json.loads(git("show", f"HEAD:{meta}/releases.json")) == releases
+                and all(a.get("digest") for release in releases for a in release["assets"])):
+            return "unchanged"
     git("read-tree", "HEAD")
     tracked = subprocess.check_output(["git", "ls-files", "-z", "--", tree, meta])
     git("update-index", "--force-remove", "-z", "--stdin", data=tracked)
@@ -167,10 +177,7 @@ def snapshot(key):
         for asset in assets:
             manifest.append(attachment(f"{meta}/assets/{rid}", asset))
     put(meta + "/assets.json", encode(manifest))
-    record = dict(url=src, branch=branch, commit=commit)
-    stamp = meta + "/snapshot.json"
     if previous:
-        old = json.loads(git("show", "HEAD:" + stamp))
         if all(old[k] == v for k, v in record.items()):
             put(stamp, encode(old))
             if git("write-tree") == git("rev-parse", "HEAD^{tree}"):
@@ -207,7 +214,7 @@ def main():
     with tempfile.TemporaryDirectory() as tmp, open(os.environ["GITHUB_STEP_SUMMARY"], "a") as log:
         os.environ["GIT_INDEX_FILE"] = tmp + "/index"
         for line in (release["body"] or "").splitlines():
-            if not line.strip():
+            if not line.strip() or line.strip() == TEMPLATE:
                 continue
             try:
                 key = identity(line)
