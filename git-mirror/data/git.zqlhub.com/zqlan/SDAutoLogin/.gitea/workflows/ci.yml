@@ -1,0 +1,975 @@
+# Continuous integration, run by Gitea Actions. The two Linux jobs run in the
+# golang image, which has git and dpkg but no node, so their checkout is done with
+# git. The Windows job runs on the runner itself: it installs Go with an action,
+# so it has node, and it checks out with the action that goes with that.
+name: CI
+
+# Neither job names the permissions of the run at the top, since the two need
+# different ones: the packaging job writes a release and the wiki, the test job
+# only reads. Each job declares its own below, so code that runs in the test job
+# — a test, a vendored dependency, a tool it downloads — holds a token that
+# cannot write to the repository.
+
+# Runs on tags only. A branch is checked from the checkout instead, with the
+# same tasks: go run ./tools/build test-long, packages, verify. The two test tasks
+# differ by the tests the quiet one skips: test is what a change is checked with
+# while it is being written, and test-long is test plus every test that costs as
+# much as it does - see the step that runs it below.
+on:
+  push:
+    tags: ["v*"]
+  # A run started by hand builds, checks and signs, and stops there: the three
+  # steps that publish and the one that writes the wiki keep the tag condition,
+  # so a manual run cannot produce a release. It is how the signing key is tried
+  # without spending a tag on finding out that it is wrong.
+  workflow_dispatch:
+
+# One release at a time. Two runs of the same tag would interleave their reads of
+# the release and their deletes and uploads, and this instance keeps both when a
+# name repeats: the run that finished last would decide what the attachments are.
+# Queued rather than cancelled, since a run that stops half way through uploading
+# leaves the release with some of one build and some of another.
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+# The address the jobs fetch from and publish to. github.server_url gives the
+# instance's internal name, which no job container can resolve.
+env:
+  INSTANCE: https://git.zqlhub.com
+  # Where the job installs the tools of the formats from: the mirror the runner
+  # reaches on the internal network; the image's own sources are the fallback.
+  DEBIAN_MIRROR: mirrors.tencentyun.com
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    # The patch level is named, because what compiles the sources is part of what
+    # is released: a moving tag means two releases can be built by two compilers,
+    # and the signature covers the artefact and not the toolchain that made it.
+    #
+    # 1.26.9 is the patch the floating tag resolved to on 2026-10-23, read out of
+    # the image itself:
+    #   docker run --rm --entrypoint go golang:1.26 version   -> go1.26.9
+    # (the machine that prepared this was on go1.26.8, so the floating tag had
+    # already drifted from what the sources are developed against).
+    #
+    # This is a version pin, not an immutability pin: the tag can be moved again.
+    # The stronger form is the index digest,
+    #   docker buildx imagetools inspect golang:1.26
+    # and it is not what is written here, because that command needs the registry
+    # and these builds are prepared offline. Do not take the digest from
+    # "docker image inspect": under the containerd image store its .Id is the
+    # manifest digest of THIS platform (amd64 here), not the index digest, and a
+    # runner on another architecture would fail to resolve it.
+    #
+    # The same version is named in the three jobs below, and setup-go reads go.mod.
+    container: golang:1.26.9
+    permissions:
+      contents: read
+    timeout-minutes: 40
+    steps:
+      # The tags are fetched as well as the history: the version a release is
+      # named after is read from the tag in front of the checkout.
+      - name: check out the sources
+        env:
+          # The token of the run goes by one of these names, depending on the
+          # version and the instance; the others expand to nothing.
+          TOKEN_CONTEXT: ${{ github.token }}
+          TOKEN_SECRET: ${{ secrets.GITHUB_TOKEN }}
+          TOKEN_GITEA: ${{ secrets.GITEA_TOKEN }}
+          REPO: ${{ github.repository }}
+          REF: ${{ github.ref }}
+        run: |
+          set -eu
+          token="${TOKEN_CONTEXT:-${TOKEN_SECRET:-${TOKEN_GITEA:-}}}"
+          if [ -z "$token" ]; then
+            echo "this run has no token to fetch the repository with"
+            exit 1
+          fi
+
+          host=${INSTANCE#http://}
+          host=${host#https://}
+
+          # The token is handed to git through the environment, scoped to this
+          # instance: nothing is written into .git/config for anything that later
+          # prints or packs the working directory to carry away, and the value is
+          # not on a command line, where every user of this machine can read it
+          # out of /proc/*/cmdline. Basic with oauth2:<token> is what the remote
+          # URL carried before this, so the instance is sent exactly what it was
+          # sent yesterday.
+          #
+          # A GIT_ASKPASS program was tried first and does not work here: with the
+          # user name in the URL, git does not ask it for the password and sends
+          # "oauth2:" with an empty one. This needs git 2.31 for the environment
+          # configuration, which the image the job runs in has.
+          basic=$(printf 'oauth2:%s' "$token" | base64 | tr -d '\n')
+          export GIT_CONFIG_COUNT=1
+          export GIT_CONFIG_KEY_0="http.${INSTANCE}/.extraHeader"
+          export GIT_CONFIG_VALUE_0="Authorization: Basic $basic"
+          url="https://oauth2@${host}/${REPO}.git"
+
+          # The runner may or may not have left a checkout in the working
+          # directory, so init is run either way and the remote is added or
+          # pointed at the repository again.
+          git init -q .
+          git remote add origin "$url" 2>/dev/null || git remote set-url origin "$url"
+          git fetch --force --tags origin "$REF"
+          git checkout -q -f FETCH_HEAD
+
+      # gofmt reports what it would change and still exits 0, so the list is
+      # what decides.
+      - name: the sources are formatted
+        run: |
+          unformatted=$(gofmt -l cmd internal tools)
+          if [ -n "$unformatted" ]; then
+            echo "gofmt would change these files:"
+            echo "$unformatted"
+            exit 1
+          fi
+
+      # The 386 build has code of its own - 32-bit x86 has no getsockopt(2), so the
+      # peer credentials of a unix socket come through socketcall(2) - and whether
+      # that code is right is a question only running it answers: the gate used to
+      # build this target and stay green while the file read the wrong field of the
+      # answer, which is a machine that refuses every connection instead of allowing
+      # its own.
+      #
+      # The gate below runs the 386 tests, not just their compilation, and that needs
+      # a kernel that executes a 32-bit x86 ELF: Linux with IA32 emulation, which the
+      # machine this was written on has ("GOARCH=386 go test ./internal/platform/"
+      # answers ok there, measured). Whether a runner has it is not something a file
+      # can know, so this step compiles the test files and leaves the run to the gate:
+      # on a runner that can execute them, the gate executes them one step later; on
+      # one that cannot, the gate fails with the kernel's own words rather than
+      # skipping them quietly - which is the whole reason this is not a `|| true`.
+      - name: the 386 test files compile
+        run: CGO_ENABLED=0 GOOS=linux GOARCH=386 go test -c -o /dev/null ./internal/platform/
+
+      # test-long and not test. The two run the same gate; test-long is that gate
+      # followed by the tests test skips, which is one measurement in
+      # internal/platform: the cost of an idle netlink subscription, thirty seconds of
+      # wall clock, and a guard against the receive timeout this release exists to get
+      # rid of (a read woken to find nothing).
+      #
+      # It is skipped in the quiet gate because the gate used to pay those thirty
+      # seconds twice - this job's 386 run of that package and its race run - out of
+      # about eighty, which is what a change to the check loop waited before it learned
+      # anything. Here it is paid once, and this is the run a release waits for, so it
+      # is on the release chain: a tag cannot be packed without it.
+      #
+      # test-long is the whole quiet gate plus that measurement, so this step runs
+      # everything the step that used to run "test" did.
+      - name: vet and test, the tests the quiet gate skips included
+        run: go run ./tools/build test-long
+
+  # The other two jobs run in a Linux container, so every Windows-only file in
+  # this repository is compiled and never executed: GOOS=windows go vet says a
+  # file builds and says nothing about what it does when it runs. That gap is not
+  # theoretical - the directory probe in internal/update read the permission bits
+  # of an NTFS directory, which reports 0777 for every one of them, so a copy in a
+  # directory nobody could write to was told it could replace itself - and no
+  # amount of vetting could have shown it.
+  #
+  # This job runs the tests where that code runs. It needs a runner registered
+  # under the label below; a Gitea instance with no Windows runner leaves this job
+  # queued for one that never arrives. Nothing here publishes or writes, and no
+  # step runs in a container.
+  # Off unless the repository variable WINDOWS_RUNNER is set to true.
+  #
+  # A job whose label no registered runner carries does not fail: it waits. That
+  # looks the same as a slow queue, so a suite that is red on Windows would sit
+  # behind a queue nobody drains instead of saying so. With this condition it
+  # reports as skipped, which is the truth: no Windows machine has offered to run
+  # it. The wine job below covers what a Windows build can be checked for without
+  # one, and this is the only job that runs the two tests wine cannot.
+  test-windows:
+    if: vars.WINDOWS_RUNNER == 'true'
+    runs-on: windows-latest
+    permissions:
+      contents: read
+    timeout-minutes: 40
+    steps:
+      # The tags come with the history, as in the jobs above: the version a build
+      # is named after is read from the tag in front of the checkout.
+      - name: check out the sources
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          fetch-tags: true
+
+      # The dependencies are vendored, so this job needs the toolchain and the
+      # checkout and nothing else: there is nothing to fetch and no cache backend
+      # to depend on.
+      - name: install Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+          cache: false
+
+      # gofmt -l prints what it would change and still exits 0, so the exit code
+      # says nothing and the list is what decides. .gitattributes pins every .go
+      # file to LF, so the files this reads are the files the jobs above read.
+      #
+      # The shell is named because the default for a Windows runner is pwsh, and
+      # powershell is the one every Windows machine has: a runner without
+      # PowerShell 7 would fail on the shell and not on the sources.
+      - name: the sources are formatted
+        shell: powershell
+        run: |
+          $unformatted = & gofmt -l cmd internal tools
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          if ($unformatted) {
+            Write-Host "gofmt would change these files:"
+            $unformatted | ForEach-Object { Write-Host "  $_" }
+            exit 1
+          }
+
+      # The same test command the Linux job runs, without the race detector: that
+      # one needs a C toolchain this runner does not carry. winres has no tests of
+      # its own, so "[no test files]" for it is an answer and not a failure.
+      - name: test
+        shell: powershell
+        run: |
+          go test ./...
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+  # The Windows job above is skipped when no runner carries its label. Skipped is
+  # the truth - no Windows machine offered to run it - and it is also silent: a
+  # green run then says nothing about the two tests only that job runs, and a
+  # release cut from it has not had them run. This job runs in exactly that case
+  # and writes the reason into the run, so a release without a Windows machine has
+  # a line saying so where somebody reading the run will see it.
+  #
+  # Nothing here publishes or writes, and it is not a prerequisite of the package
+  # job: a job whose needed job was skipped is skipped too, so needing this one
+  # would be a release that cannot happen on an instance without the runner.
+  windows-not-run:
+    if: vars.WINDOWS_RUNNER != 'true'
+    runs-on: ubuntu-latest
+    container: golang:1.26.9
+    permissions:
+      contents: read
+    timeout-minutes: 5
+    steps:
+      - name: these two tests did not run
+        run: |
+          set -eu
+          echo "No runner carries the Windows label this repository names (vars.WINDOWS_RUNNER)."
+          echo "So these tests were not run, and a release cut from this run has not had them:"
+          echo "  TestThePerUserConfigDirectoryIsMadePrivate   (cmd/SDAutoLogin)"
+          echo "  TestAPasswordFileThatIsALinkIsFollowed       (internal/config)"
+          echo "The wine job below runs everything else the Windows build does. To run these,"
+          echo "register a runner under that label and set the variable to true."
+
+  packages:
+    # A release is published only after the tests have passed. Without this the
+    # four jobs were independent, so a tag pushed onto a tree whose tests were red
+    # was packed, signed with the repository key and published - the one gate that
+    # says the program works was the one the release did not wait for.
+    #
+    # test-windows is not named here on purpose: a job whose needed job was skipped
+    # is skipped too, so needing it would stop every release on an instance with no
+    # Windows runner. What that job would have run is recorded by windows-not-run
+    # instead, and the release notes are where it matters.
+    needs: [test, test-windows-wine]
+    runs-on: ubuntu-latest
+    container: golang:1.26.9
+    # Only this job writes, and only the steps that publish and update the wiki
+    # are reached on a tag. The signing key of this job is a repository secret
+    # and never a token of the run.
+    permissions:
+      contents: write
+    timeout-minutes: 60
+    steps:
+      # The tags have to be here: every package and the program inside it are
+      # named after the tag, and without it the build falls back on the sources.
+      - name: check out the sources
+        env:
+          TOKEN_CONTEXT: ${{ github.token }}
+          TOKEN_SECRET: ${{ secrets.GITHUB_TOKEN }}
+          TOKEN_GITEA: ${{ secrets.GITEA_TOKEN }}
+          REPO: ${{ github.repository }}
+          REF: ${{ github.ref }}
+        run: |
+          set -eu
+          token="${TOKEN_CONTEXT:-${TOKEN_SECRET:-${TOKEN_GITEA:-}}}"
+          if [ -z "$token" ]; then
+            echo "this run has no token to fetch the repository with"
+            exit 1
+          fi
+
+          host=${INSTANCE#http://}
+          host=${host#https://}
+
+          # The token is handed to git through the environment, scoped to this
+          # instance: nothing is written into .git/config for anything that later
+          # prints or packs the working directory to carry away, and the value is
+          # not on a command line, where every user of this machine can read it
+          # out of /proc/*/cmdline. Basic with oauth2:<token> is what the remote
+          # URL carried before this, so the instance is sent exactly what it was
+          # sent yesterday.
+          #
+          # A GIT_ASKPASS program was tried first and does not work here: with the
+          # user name in the URL, git does not ask it for the password and sends
+          # "oauth2:" with an empty one. This needs git 2.31 for the environment
+          # configuration, which the image the job runs in has.
+          basic=$(printf 'oauth2:%s' "$token" | base64 | tr -d '\n')
+          export GIT_CONFIG_COUNT=1
+          export GIT_CONFIG_KEY_0="http.${INSTANCE}/.extraHeader"
+          export GIT_CONFIG_VALUE_0="Authorization: Basic $basic"
+          url="https://oauth2@${host}/${REPO}.git"
+
+          git init -q .
+          git remote add origin "$url" 2>/dev/null || git remote set-url origin "$url"
+          git fetch --force --tags origin "$REF"
+          git checkout -q -f FETCH_HEAD
+
+          # A tag is signed with the repository key by whoever can push one: the
+          # condition on the signing step below says which refs sign, and says
+          # nothing about who may create one.
+          #
+          # Two commit ids are read here, where the token is, and the rule that
+          # compares them is in the build tool (task taggate), where a test can hold
+          # it: the tag has to name the commit main is at. "A commit on main" was the
+          # older wording, and it was true of every commit in the history - so a tag
+          # on a tree from before a fix rebuilt that tree, signed it with the key
+          # every installed copy trusts, and gave it the version the tag spelled.
+          #
+          # This is still not a substitute for tag protection on the instance
+          # (Settings -> Tags, or a ruleset on refs/tags/v*): only the server can say
+          # who may create a tag at all, and a workflow cannot outrank it.
+          case "$REF" in
+            refs/tags/v*)
+              git fetch --quiet origin +refs/heads/main:refs/remotes/origin/main
+              echo "TAG_COMMIT=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+              echo "MAIN_COMMIT=$(git rev-parse refs/remotes/origin/main)" >> "$GITHUB_ENV"
+              ;;
+          esac
+
+      # Before the tools of the formats and before the key is in any environment:
+      # a tag that names anything but the tip of main stops the run here.
+      - name: the tag names the tip of main
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: go run ./tools/build taggate
+
+      # The install sources come from .gitea/scripts/apt-mirror.sh, sourced
+      # because a function defined in one step is gone by the next.
+      - name: install the tools of the formats
+        run: |
+          set -eu
+          . .gitea/scripts/apt-mirror.sh
+          pointAptAtMirror
+
+          if ! apt-get update -qq; then
+            echo "the sources of $DEBIAN_MIRROR could not be read, going back to the image's own sources"
+            for f in $aptSourcesFiles; do
+              [ -f "$f" ] || continue
+              sed -i "s|$DEBIAN_MIRROR|deb.debian.org|g" "$f"
+            done
+            apt-get update
+          fi
+
+          # Why this is not cached. Checked once, on 2026-12-02, and written down so
+          # that the next person does not have to look again:
+          #
+          # 1. actions/cache cannot run in this job at all. It is a JavaScript action,
+          #    and the job runs in the golang image, which carries git and dpkg and no
+          #    node - see the head of this file, and why the three container jobs check
+          #    out with git instead of actions/checkout.
+          # 2. The runner's own cache is the other half, and whether it exists is a
+          #    property of the runner host (act_runner's config.yaml, the "cache:"
+          #    section), not of this repository. With the cache server off, or with a
+          #    runner that starts a fresh container and a fresh workspace for every
+          #    run, there is nothing for a cache to be written to or read from - and
+          #    nothing in this file can tell which of the two it is talking to.
+          # 3. What is left inside the workflow with no node is to keep the archives in
+          #    the workspace and replay them with dpkg -i. That needs the same thing as
+          #    2, a workspace that outlives the run, and it would put a few hundred MiB
+          #    of .debs into the checkout, where git status shows them. Speaking the
+          #    runner's cache API from a shell step is the same question in another
+          #    form: it needs the cache server enabled and its address and token handed
+          #    to the step, which nothing here can check.
+          # 4. The one route that would work without any of that is an image derived
+          #    from the golang one with these packages baked in, published where the
+          #    runner can pull it and named in "container:" below. That is a registry
+          #    and runner task rather than a workflow edit, and it makes the compiler
+          #    and the library versions part of what a release is built with - which is
+          #    a decision about reproducibility before it is a saving.
+          #
+          # So the cost is paid on every run, and it is a cost rather than a fault: the
+          # two window builds and the tests that hold their build tag need a C++
+          # compiler and, through cgo, a web view's headers. The levers this file does
+          # have are already spent - the whole install lives in the one job that needs
+          # it (the window builds and the tagged tests; the packing on its own needs
+          # none of it), --no-install-recommends is on, and apt is pointed at the
+          # mirror near the runner (DEBIAN_MIRROR above). Measured on the machine this
+          # was written on: those five names are 507 packages, about 2.0 GiB unpacked.
+          #
+          # If a cache ever becomes available, its key has to be the hash of the list
+          # below together with the image tag, never a constant: a key that does not
+          # change when a package is added hands the run a cache without that package,
+          # and the step then fails inside cgo - or, worse, links against an older
+          # library than the one the release was built with.
+          #
+          # The tools of the formats, and then the three things the two window
+          # builds below need. cgo compiles the vendored web view as C++, so the
+          # host needs a C++ compiler (the image carries one, named here so that a
+          # change to the image cannot take it away quietly); WebKitGTK and GTK 3
+          # come from their development packages, and the cross compiler is for the
+          # Windows window. 4.1 is the WebKitGTK every distribution from Ubuntu 24.04
+          # on ships, and the version the vendored module is patched to ask for
+          # (vendor/PATCHES.md) - an image whose suite carries only 4.0 stops here,
+          # with apt's own message, rather than inside cgo.
+          apt-get install -y --no-install-recommends \
+                  rpm libarchive-tools xz-utils zstd \
+                  g++ pkg-config libgtk-3-dev libwebkit2gtk-4.1-dev \
+                  g++-mingw-w64-x86-64
+
+      # The window builds are the only builds that carry the webview tag, and the
+      # tests that hold that tag are written as two halves: a file compiled only with
+      # it and a file compiled only without it (internal/platform/window_webview.go and
+      # window_plain.go, internal/tray/openpage_webview_test.go and
+      # openpage_plain_test.go). The gate the test job runs carries no tag, so without
+      # this step the tagged half is compiled and executed nowhere: the two halves can
+      # drift apart and every run stays green.
+      #
+      # It runs here because this is where the tag can be built and run: the step above
+      # installed the C toolchain, the GTK 3 and WebKitGTK 4.1 development packages and
+      # the runtime those two pull in - a cgo test binary of these packages needs the
+      # headers to compile and the shared libraries to start.
+      #
+      # Before the builds, not after: a package that no longer compiles with the tag is
+      # cheaper to find here than after two cgo builds, fifteen packages and a signature.
+      #
+      # The thirty-second measurement in internal/platform is not skipped with -short.
+      # This is the release chain, it runs once per tag, and it is the only run of that
+      # measurement against a build carrying a window.
+      - name: test the packages the webview tag selects
+        run: |
+          CGO_ENABLED=1 go test -tags webview ./internal/tray/ ./internal/platform/
+
+      # The two window builds come before anything is packed, so that a release
+      # which cannot make one of them stops here and not after the packages are
+      # signed. They are what a machine with no browser uses: the same program with
+      # the webview tag and cgo, so the page is drawn by WebKitGTK on Linux
+      # (dist/SDAutoLogin-app-linux-amd64) and by WebView2 on Windows
+      # (dist/SDAutoLogin-app-windows-amd64.exe, cross compiled by the mingw
+      # compilers installed above). docs/APP-WINDOW.md is what the two of them are
+      # and what they need at run time.
+      #
+      # The runner is amd64, which is also what the deb the publish step checks for
+      # is named after: "app" builds this machine's platform, so its name is the one
+      # the publish step below attaches.
+      #
+      # The Windows one is signed by the codesign step further down, because that
+      # step signs every executable in dist/ that is there when it runs. It belongs
+      # to no archive, so it is signed and not repacked anywhere.
+      - name: build the two window builds
+        run: |
+          go run ./tools/build app
+          go run ./tools/build app-windows
+
+      - name: pack every format
+        run: go run ./tools/build packages
+
+      # The checksum list is signed, so a reader can tell a release this project
+      # published from anything else that arrives over the network. The program
+      # refuses to install a release it cannot check, so a tag whose key is
+      # missing or wrong fails here rather than going out as one nobody can
+      # update from. "go run ./tools/build keygen" makes a key and writes the
+      # public half into the program; the private half is kept out of the
+      # checkout and its contents go into the repository secret named below,
+      # which is the only place the signing step reads it from: a key file in
+      # the working tree is not read, and must not be committed.
+      #
+      # This is the last step that touches dist/packages, and it signs the list
+      # as it stands: nothing may be packed after it.
+      - name: sign the checksum list
+        # A tag signs, and so does a run started by hand on the default branch:
+        # that is how the key is tried without spending a tag. A run started by
+        # hand on any other ref stops here rather than running that ref's code
+        # with the signing key in its environment.
+        if: startsWith(github.ref, 'refs/tags/v') || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+        env:
+          SDAUTOLOGIN_SIGNING_KEY: ${{ secrets.SDAUTOLOGIN_SIGNING_KEY }}
+        run: go run ./tools/build sign
+
+      # Every package is read back with the tool that installs it, the pair the
+      # release carries is read back out of dist/packages and checked, and
+      # everything is then packed a second time to see whether a release built
+      # twice is the same release.
+      #
+      # This runs after signing, and the order is the point: the check compares
+      # the signature with the list next to it on the disk, so it checks
+      # something only when a signature is there. Run before signing it found
+      # none and passed, which is a gate that reports success for a release
+      # nobody signed. Nothing is packed between this and the publish step, and a
+      # repack that came out different fails here.
+      - name: check every package
+        run: go run ./tools/build verify
+
+      # Nothing is uploaded as an artifact: the publish step reads the packages
+      # from the working directory, where a run that stops leaves them.
+
+
+      # Signing the Windows binaries has to happen after `check every package`,
+      # because that step packs everything again to see whether it comes out the
+      # same, and a repack has no signature in it. It also has to happen before the
+      # list is signed for the last time, because repacking the archives around the
+      # signed binaries rewrites SHA256SUMS. With no certificate configured the task
+      # prints one line and exits 0, which is the case here and in every fork.
+      - name: sign the Windows binaries
+        run: go run ./tools/build codesign
+
+      # The list the release publishes, signed over the bytes that are actually
+      # attached - which is no longer the list signed above, once the archives were
+      # rebuilt around the signed binaries.
+      - name: sign the checksum list the release carries
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          SDAUTOLOGIN_SIGNING_KEY: ${{ secrets.SDAUTOLOGIN_SIGNING_KEY }}
+        run: go run ./tools/build sign
+
+      - name: the tools to publish with
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: |
+          apt-get install -y --no-install-recommends curl jq
+
+      # A tag makes a release, with the version read from the tag. This instance
+      # keeps both attachments when a name repeats, so each name goes first.
+      - name: publish the release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          TOKEN_CONTEXT: ${{ github.token }}
+          TOKEN_SECRET: ${{ secrets.GITHUB_TOKEN }}
+          TOKEN_GITEA: ${{ secrets.GITEA_TOKEN }}
+          REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          set -eu
+          version=${TAG#v}
+
+          # The release is signed or it is not published. The signing step fails
+          # the run when the secret holds no usable key, and this is what keeps a
+          # release from going out unsigned if that step is ever skipped or moved
+          # after this one: nothing installs a release it cannot check, so an
+          # unsigned one is a release that reaches nobody who is already running
+          # the program. The signature is not checked here — verify runs before it
+          # is made, and packing again after signing is what invalidates it.
+          if [ ! -f dist/packages/SHA256SUMS.sig ]; then
+            echo "dist/packages/SHA256SUMS.sig is not there: $TAG would be published unsigned."
+            echo "the sign step has to run, and to run before this one"
+            exit 1
+          fi
+
+          # The deb is not named after the tag: each format spells a version
+          # that comes before the release its own way, and the deb spells it
+          # with a tilde. The name is asked of the build tool rather than worked
+          # out again here, or the two would drift apart at the next change.
+          debversion=$(go run ./tools/build version | sed -n 's/^deb=//p')
+          if [ ! -f "dist/packages/sdautologin_${debversion}-1_amd64.deb" ]; then
+            echo "there is no package for $version:"
+            echo "this build packaged $debversion, or nothing at all"
+            exit 1
+          fi
+
+          # The body of the release is the section CHANGELOG.md holds for this
+          # tag. A tag with no section is refused.
+          notes=$(awk -v want="$TAG" '
+            $1 == "##" {
+              if (seen) exit
+              if ($2 == want) { seen = 1; next }
+            }
+            seen && !started && $0 ~ /^[[:space:]]*$/ { next }
+            seen { started = 1; print }
+          ' CHANGELOG.md)
+          if [ -z "$notes" ]; then
+            echo "CHANGELOG.md holds no section for $TAG:"
+            echo "the body of the release is read out of it, so add one and push the tag again"
+            exit 1
+          fi
+
+          token="${TOKEN_CONTEXT:-${TOKEN_SECRET:-${TOKEN_GITEA:-}}}"
+          if [ -z "$token" ]; then
+            echo "this run has no token to write a release with"
+            exit 1
+          fi
+
+          # The header goes into a file only this user can read, and curl is told
+          # to read it from there: a token on a command line is readable by every
+          # user of this machine in /proc/*/cmdline.
+          header=$(mktemp)
+          trap 'rm -f "$header"' EXIT
+          chmod 600 "$header"
+          printf 'Authorization: token %s\n' "$token" > "$header"
+          auth="@$header"
+          api="$INSTANCE/api/v1/repos/$REPO/releases"
+
+          # A tag with anything after the version is a pre-release, and it is
+          # published as one: the same packages and the same notes, marked so
+          # that nobody installs it expecting the release it leads to.
+          case "$version" in
+            *-*) prerelease=true ;;
+            *)   prerelease=false ;;
+          esac
+
+          # The release of this tag, or a new one: pushing a tag twice, or
+          # creating the release by hand first, must not fail the run.
+          release=$(curl -sS -H "$auth" "$api/tags/$TAG")
+          id=$(printf '%s' "$release" | jq -r '.id // empty')
+          if [ -z "$id" ]; then
+            release=$(curl -sS -X POST \
+              -H "$auth" -H "Content-Type: application/json" \
+              -d "$(jq -n --arg tag "$TAG" --arg body "$notes" --argjson pre "$prerelease" \
+                    '{tag_name: $tag, name: $tag, draft: false, prerelease: $pre,
+                      body: $body}')" \
+              "$api")
+            id=$(printf '%s' "$release" | jq -r '.id // empty')
+          else
+            # A release that is already there keeps the id it has and is told what
+            # the changelog says now: a tag pushed again after its notes were
+            # corrected would otherwise go on showing the text of the first run.
+            # The flag goes with it, so a release made by hand before the run is
+            # marked the way the tag says.
+            curl -sS -X PATCH \
+              -H "$auth" -H "Content-Type: application/json" \
+              -d "$(jq -n --arg body "$notes" --argjson pre "$prerelease" \
+                    '{body: $body, prerelease: $pre}')" \
+              "$api/$id" >/dev/null
+          fi
+          if [ -z "$id" ]; then
+            echo "no release of $TAG could be reached or created:"
+            echo "check that the token of this run may write to the repository"
+            exit 1
+          fi
+
+          # Reported first: an attachment already there means this tag has been
+          # published before, and what that means is decided below rather than here.
+          already=$(printf '%s' "$release" | jq -r '.assets | length')
+          if [ "$already" != "0" ]; then
+            echo "$TAG has been published before: the release already carries $already attachment(s)"
+            printf '%s' "$release" | jq -r '"  newest of them: " + (.assets | map(.created_at) | max)'
+          fi
+
+          # What is attached is what the signed list names, and nothing else. The
+          # list is the release: a file with no line was published and could not be
+          # checked by anyone who downloaded it, and the check before this one now
+          # refuses a directory holding one. The two files that are not products go
+          # with it, since a list cannot name itself: the list and its signature.
+          listed=$(sed -n 's/^[0-9a-f][0-9a-f]*  //p' dist/packages/SHA256SUMS)
+          if [ -z "$listed" ]; then
+            echo "dist/packages/SHA256SUMS names no file: nothing would be attached"
+            exit 1
+          fi
+
+          # A published version does not change its bytes. A tag pushed again -
+          # on the same commit, which the gate above now requires - produces the
+          # same files, and those are left as they are. A file that is already
+          # there with other bytes means this run built something other than what
+          # the tag was published as, and the release keeps what it has: the
+          # alternative is that every installed copy which trusts this key is
+          # offered one version twice, made of two different trees.
+          #
+          # One list, one directory, and every attachment named by the list: the
+          # fifteen packages and the two builds that carry a window of their own,
+          # which the packages task stages beside them before the list is written
+          # (tools/build/windowbuilds.go). There is deliberately no second source of
+          # names here - a name that is not in the list is a file nobody can check,
+          # which is what the two window builds were until this list named them.
+          paths=""
+          for name in $listed SHA256SUMS SHA256SUMS.sig; do
+            paths="$paths dist/packages/$name"
+          done
+
+          keeps=0
+          attached=0
+          for path in $paths; do
+            name=${path##*/}
+            file=$path
+            if [ ! -f "$file" ]; then
+              echo "$path is not there, and a release carries exactly what the signed list names:"
+              echo "a name with no file behind it means this run packed into a directory it did not"
+              echo "start empty, or packed a tree whose window builds were never staged beside the packages"
+              exit 1
+            fi
+            here=$(sha256sum "$file" | cut -d' ' -f1)
+
+            ids=$(printf '%s' "$release" | jq -r --arg name "$name" '.assets[] | select(.name == $name) | .id')
+            count=$(printf '%s' "$ids" | wc -w)
+            if [ "$count" -gt 1 ]; then
+              echo "$name is attached $count times, so which of them is this release is not a"
+              echo "question this run can answer: run .gitea/scripts/dedupe-release-assets.sh and"
+              echo "try again, or the release keeps two files of one name."
+              exit 1
+            fi
+            if [ "$count" -eq 1 ]; then
+              was_url=$(printf '%s' "$release" | jq -r --arg name "$name" '.assets[] | select(.name == $name) | .browser_download_url')
+              was=$(mktemp)
+              curl -sS -H "$auth" -o "$was" "$was_url"
+              there=$(sha256sum "$was" | cut -d' ' -f1)
+              rm -f "$was"
+              if [ "$there" != "$here" ]; then
+                echo "$name is already attached and is another file:"
+                echo "  attached  $there"
+                echo "  built now $here"
+                echo "$TAG has been published with other bytes than this run built. A published"
+                echo "version does not change: bump the version, or find out why the same tag"
+                echo "produced two trees."
+                exit 1
+              fi
+              keeps=$((keeps + 1))
+              continue
+            fi
+
+            curl -sS -H "$auth" -F "attachment=@$file" "$api/$id/assets?name=$name" \
+              | jq -r '"  " + (.name // .message)'
+            attached=$((attached + 1))
+          done
+          echo "attached $attached file(s), $keeps already there with the same bytes and left as they were"
+
+      # The wiki is a repository of its own, written from here: the manual and
+      # the changelog come from the files the repository holds, the rest from
+      # docs/wiki/. A wiki that cannot be written to does not fail the run.
+      - name: update the wiki
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          TOKEN_CONTEXT: ${{ github.token }}
+          TOKEN_SECRET: ${{ secrets.GITHUB_TOKEN }}
+          TOKEN_GITEA: ${{ secrets.GITEA_TOKEN }}
+          REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          set -eu
+          token="${TOKEN_CONTEXT:-${TOKEN_SECRET:-${TOKEN_GITEA:-}}}"
+          if [ -z "$token" ]; then
+            echo "this run has no token to write the wiki with"
+            exit 1
+          fi
+          host=${INSTANCE#http://}
+          host=${host#https://}
+
+          # The same two rules as the checkout above: the token is not in the
+          # remote and not on a command line, and the clone goes into a directory
+          # this run made rather than a fixed path in /tmp, which anything else on
+          # the machine can have prepared first.
+          header=$(mktemp)
+          work=$(mktemp -d)
+          trap 'cd /; rm -f "$header"; rm -rf "$work"' EXIT
+          chmod 600 "$header"
+          basic=$(printf 'oauth2:%s' "$token" | base64 | tr -d '\n')
+          export GIT_CONFIG_COUNT=1
+          export GIT_CONFIG_KEY_0="http.${INSTANCE}/.extraHeader"
+          export GIT_CONFIG_VALUE_0="Authorization: Basic $basic"
+          printf 'Authorization: token %s\n' "$token" > "$header"
+          url="https://oauth2@${host}/${REPO}.wiki.git"
+          wiki_api="$INSTANCE/api/v1/repos/$REPO/wiki"
+
+          # A wiki nobody has written to yet has no repository behind it: Gitea
+          # makes one when the first page is saved, and that page is saved here.
+          if ! git clone --quiet "$url" "$work/wiki"; then
+            echo "the wiki has no repository yet, saving its first page"
+            curl -sS -o /dev/null \
+              -X POST -H "@$header" -H "Content-Type: application/json" \
+              -d '{"title":"Home","content":"The pages of this wiki are written from the repository."}' \
+              "$wiki_api/new"
+            if ! git clone --quiet "$url" "$work/wiki"; then
+              echo "the wiki could not be cloned with a first page either: does the token of this run write it?"
+              exit 0
+            fi
+          fi
+
+          sh ./.gitea/scripts/wiki-pages.sh . "$work/wiki"
+
+          cd "$work/wiki"
+          # A wiki nobody has written to yet comes back with no branch, and the
+          # push is what creates it; one that has been written to is on the
+          # branch Gitea made for it.
+          branch=$(git symbolic-ref --short -q HEAD || echo master)
+          git add -A
+          if git diff --cached --quiet; then
+            echo "the wiki is already up to date"
+            exit 0
+          fi
+          git -c user.name=SDAutoLogin -c user.email=sdautologin@localhost \
+            commit --quiet -m "Pages from $TAG"
+          if git push --quiet origin "HEAD:$branch"; then
+            echo "the wiki was updated from $TAG"
+          else
+            echo "the wiki could not be pushed to: the token of this run may not write to it"
+          fi
+
+  # The job above needs a runner on a Windows host. A Gitea instance that runs its
+  # runner in a container has none: there is no Windows machine for windows-latest
+  # to name, so that job would wait for a runner that never arrives. This job needs
+  # nothing of the sort - it builds the Windows test binaries on the Linux runner
+  # and runs them under Wine.
+  #
+  # What it covers is the Windows build's own logic: the paths it builds, the
+  # command lines it quotes and splits, the configuration it reads and writes, and
+  # the directory probe that once judged a writable directory from mode bits NTFS
+  # reports as 0777 for every one of them. `GOOS=windows go vet` compiles all of
+  # that and executes none of it, which is how that defect reached a release.
+  #
+  # What it is not is a Windows machine. Wine implements the registry, but only
+  # part of the security descriptor surface and only part of the link surface, so
+  # two tests are skipped here by name: the one that needs a real link, and the one
+  # that reads a directory's access list back. Both are run by the job above, and a
+  # real Windows run before a release covers what neither of them can. Everything
+  # else in the Windows build runs here, which is the point: `go vet` compiles all
+  # of it and runs none.
+  test-windows-wine:
+    runs-on: ubuntu-latest
+    container: golang:1.26.9
+    # The dependency set of wine64 is about 190 MB, and deb.debian.org reached this
+    # runner at roughly 48 KB/s - an hour of downloading, which is why this job was
+    # hitting its limit rather than failing at anything it tests.
+    timeout-minutes: 90
+    permissions:
+      contents: read
+    steps:
+      - name: check out the sources
+        env:
+          # The token of the run goes by one of these names, depending on the
+          # version and the instance; the others expand to nothing.
+          TOKEN_CONTEXT: ${{ github.token }}
+          TOKEN_SECRET: ${{ secrets.GITHUB_TOKEN }}
+          TOKEN_GITEA: ${{ secrets.GITEA_TOKEN }}
+          REPO: ${{ github.repository }}
+          REF: ${{ github.ref }}
+        run: |
+          set -eu
+          token="${TOKEN_CONTEXT:-${TOKEN_SECRET:-${TOKEN_GITEA:-}}}"
+          if [ -z "$token" ]; then
+            echo "this run has no token to fetch the repository with"
+            exit 1
+          fi
+
+          host=${INSTANCE#http://}
+          host=${host#https://}
+
+          # The token is handed to git through the environment, scoped to this
+          # instance: nothing is written into .git/config for anything that later
+          # prints or packs the working directory to carry away, and the value is
+          # not on a command line, where every user of this machine can read it
+          # out of /proc/*/cmdline. Basic with oauth2:<token> is what the remote
+          # URL carried before this, so the instance is sent exactly what it was
+          # sent yesterday.
+          #
+          # A GIT_ASKPASS program was tried first and does not work here: with the
+          # user name in the URL, git does not ask it for the password and sends
+          # "oauth2:" with an empty one. This needs git 2.31 for the environment
+          # configuration, which the image the job runs in has.
+          basic=$(printf 'oauth2:%s' "$token" | base64 | tr -d '\n')
+          export GIT_CONFIG_COUNT=1
+          export GIT_CONFIG_KEY_0="http.${INSTANCE}/.extraHeader"
+          export GIT_CONFIG_VALUE_0="Authorization: Basic $basic"
+          url="https://oauth2@${host}/${REPO}.git"
+
+          # The runner may or may not have left a checkout in the working
+          # directory, so init is run either way and the remote is added or
+          # pointed at the repository again.
+          git init -q .
+          git remote add origin "$url" 2>/dev/null || git remote set-url origin "$url"
+          git fetch --force --tags origin "$REF"
+          git checkout -q -f FETCH_HEAD
+
+      - name: install Wine
+        run: |
+          set -eu
+          # The image's own sources are kept when none of the mirrors answers, so a
+          # runner that is not behind that slow route is unaffected. The first that
+          # answers is used, in this order:
+          # because a mirror that refuses one address today may serve the next one,
+          # and a probe that costs a second is cheaper than an hour of download.
+          for mirror in https://mirrors.ustc.edu.cn https://mirrors.aliyun.com \
+                        https://mirror.nju.edu.cn https://mirrors.tuna.tsinghua.edu.cn; do
+            if timeout 15 curl -fsS -A "Debian APT-HTTP/1.3" -o /dev/null "$mirror/debian/dists/trixie/Release"; then
+              for f in /etc/apt/sources.list /etc/apt/sources.list.d/*.sources /etc/apt/sources.list.d/*.list; do
+                [ -f "$f" ] || continue
+                sed -i "s|http://deb.debian.org|$mirror|g; s|https://deb.debian.org|$mirror|g" "$f"
+              done
+              echo "the packages this step installs come from $mirror"
+              break
+            fi
+            echo "$mirror did not answer"
+          done
+          apt-get -o Acquire::Retries=3 -o Acquire::http::Timeout=30 update
+          apt-get -o Acquire::Retries=3 -o Acquire::http::Timeout=30 \
+                  install -y --no-install-recommends wine64
+
+      - name: build the Windows tests and run them under Wine
+        run: |
+          set -eu
+          out=/tmp/win-tests
+          mkdir -p "$out"
+
+          # Only the packages that have tests produce a test binary; asking for
+          # one from a package without tests is an error from the go command.
+          # The directory each binary belongs to is recorded with it. `go test` runs a
+          # package's binary from the package's own directory, which is what tests
+          # that read a source file beside them rely on; a runner that starts them
+          # all from one directory breaks that, and the failure reads as a missing
+          # file rather than as a different working directory.
+          # The list is asked for the platform the binaries are built for, not for the
+          # one this runs on: a package whose tests are all constrained to another
+          # system has none here, the compiler writes no binary for it, and a runner
+          # that then tries to execute the missing file reports a missing DLL instead
+          # of an empty list.
+          : > "$out/dirs"
+          for pkg in $(GOOS=windows GOARCH=amd64 go list -f '{{if or .TestGoFiles .XTestGoFiles}}{{.ImportPath}}{{end}}' ./...); do
+            name=$(echo "$pkg" | tr '/.' '__')
+            dir=$(go list -f '{{.Dir}}' "$pkg")
+            CGO_ENABLED=0 GOOS=windows GOARCH=amd64 go test -c -o "$out/$name.exe" "$pkg"
+            if [ -f "$out/$name.exe" ]; then
+              printf '%s\t%s\n' "$out/$name.exe" "$dir" >> "$out/dirs"
+            else
+              echo "no test binary was written for $pkg, so it is left out of the run"
+            fi
+          done
+
+          # The two names skipped below are the two tests wine cannot decide: a real
+          # link, and a directory's access list read back. A name that matches no test
+          # in this tree would be a silence - the suite would look covered while the
+          # test it names had been renamed or deleted - so each is looked for before it
+          # is skipped, and the run stops if the check and the tree disagree.
+          for name in TestAPasswordFileThatIsALinkIsFollowed TestThePerUserConfigDirectoryIsMadePrivate; do
+            if ! grep -rq "func $name(t \*testing.T)" ./cmd ./internal; then
+              echo "no test named $name is in this tree, and the run below skips it by name"
+              echo "either it was renamed - put the new name in the skip list - or it is gone"
+              exit 1
+            fi
+          done
+
+          # Where the binary lands is the distribution's business: Debian trixie's
+          # wine64 package installs the loader under /usr/lib/wine and puts nothing
+          # named wine64 on PATH, while older ones do. The name is resolved once and
+          # reported, so a run that cannot find it says which paths were tried.
+          wine_bin=""
+          for candidate in wine64 /usr/lib/wine/wine64 wine /usr/lib/wine/wine; do
+            if command -v "$candidate" >/dev/null 2>&1 || [ -x "$candidate" ]; then
+              wine_bin="$candidate"
+              break
+            fi
+          done
+          if [ -z "$wine_bin" ]; then
+            echo "nothing named wine, wine64, /usr/lib/wine/wine or /usr/lib/wine/wine64 is here."
+            echo "what the package installed under a bin directory:"
+            dpkg -L wine64 2>/dev/null | grep -E '/s?bin/' || true
+            exit 1
+          fi
+          echo "running the Windows tests under $wine_bin"
+
+          failed=0
+          while IFS="$(printf '\t')" read -r exe dir; do
+            echo "== $(basename "$exe") in $dir"
+            # TMPDIR is a Linux path, and the Windows binary would hand it to a
+            # Windows API and then report the file it made as missing, so the two
+            # variables are dropped for this process only.
+            if ! ( cd "$dir" && env -u TMPDIR -u GOTMPDIR WINEDEBUG=-all "$wine_bin" "$exe" \
+                     -test.count=1 \
+                     -test.skip '(TestAPasswordFileThatIsALinkIsFollowed|TestThePerUserConfigDirectoryIsMadePrivate)' ); then
+              failed=1
+            fi
+          done < "$out/dirs"
+          exit $failed

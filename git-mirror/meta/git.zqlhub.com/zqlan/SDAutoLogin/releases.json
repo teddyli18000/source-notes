@@ -1,0 +1,2593 @@
+[
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.4/sdautologin-1.3.4-1-aarch64.pkg.tar.zst",
+        "created_at": "2026-12-02T11:29:26+08:00",
+        "id": 673,
+        "name": "sdautologin-1.3.4-1-aarch64.pkg.tar.zst",
+        "size": 2664504,
+        "uuid": "11a2f012-1a89-4f8f-9dfc-2c411befb998"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.4/sdautologin-1.3.4-1.aarch64.rpm",
+        "created_at": "2026-12-02T11:29:27+08:00",
+        "id": 675,
+        "name": "sdautologin-1.3.4-1.aarch64.rpm",
+        "size": 3257159,
+        "uuid": "9682e32f-5aa3-47d5-968e-45d3d913d9f1"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.4/sdautologin_1.3.4-1_amd64.deb",
+        "created_at": "2026-12-02T11:29:28+08:00",
+        "id": 679,
+        "name": "sdautologin_1.3.4-1_amd64.deb",
+        "size": 3582764,
+        "uuid": "593f9bac-dc89-406f-906e-b150a66f2477"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.4/sdautologin_1.3.4-1_arm64.deb",
+        "created_at": "2026-12-02T11:29:28+08:00",
+        "id": 680,
+        "name": "sdautologin_1.3.4-1_arm64.deb",
+        "size": 3263838,
+        "uuid": "ca54bae5-24c8-4aae-9e0d-67a3992d856c"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.4/sdautologin_1.3.4-1_armhf.deb",
+        "created_at": "2026-12-02T11:29:28+08:00",
+        "id": 681,
+        "name": "sdautologin_1.3.4-1_armhf.deb",
+        "size": 3441320,
+        "uuid": "6ec7f033-c86d-4c31-a33b-a08380c53633"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.4/sdautologin-1.3.4-1.armv7hl.rpm",
+        "created_at": "2026-12-02T11:29:28+08:00",
+        "id": 676,
+        "name": "sdautologin-1.3.4-1.armv7hl.rpm",
+        "size": 3437878,
+        "uuid": "ca2c5625-b595-480f-868f-10b833919f0e"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.4/sdautologin_1.3.4-1_i386.deb",
+        "created_at": "2026-12-02T11:29:28+08:00",
+        "id": 682,
+        "name": "sdautologin_1.3.4-1_i386.deb",
+        "size": 3466532,
+        "uuid": "a9fa08da-1c5a-48b8-9043-421b0d018cbb"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.4/sdautologin-1.3.4-1.i686.rpm",
+        "created_at": "2026-12-02T11:29:28+08:00",
+        "id": 677,
+        "name": "sdautologin-1.3.4-1.i686.rpm",
+        "size": 3463096,
+        "uuid": "5cc20f09-7867-4da3-998f-840596bf500f"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.4/sdautologin_1.3.4-1_mips_24kc.ipk",
+        "created_at": "2026-12-02T11:29:29+08:00",
+        "id": 683,
+        "name": "sdautologin_1.3.4-1_mips_24kc.ipk",
+        "size": 3263146,
+        "uuid": "804d3e04-0cc3-4ff4-ab2e-114961f7fe8a"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.4/sdautologin_1.3.4-1_mipsel_24kc.ipk",
+        "created_at": "2026-12-02T11:29:29+08:00",
+        "id": 684,
+        "name": "sdautologin_1.3.4-1_mipsel_24kc.ipk",
+        "size": 3248266,
+        "uuid": "7be9ba3f-9eee-41fd-86fb-9759518a1511"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.4/sdautologin-1.3.4-1-x86_64.pkg.tar.zst",
+        "created_at": "2026-12-02T11:29:27+08:00",
+        "id": 674,
+        "name": "sdautologin-1.3.4-1-x86_64.pkg.tar.zst",
+        "size": 2979403,
+        "uuid": "75919632-88bd-44fb-8f27-678f2369ce57"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.4/sdautologin-1.3.4-1.x86_64.rpm",
+        "created_at": "2026-12-02T11:29:28+08:00",
+        "id": 678,
+        "name": "sdautologin-1.3.4-1.x86_64.rpm",
+        "size": 3576148,
+        "uuid": "edb426b9-5cd1-43a2-823b-ea5976b15329"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.4/SDAutoLogin-1.3.4-windows-386.zip",
+        "created_at": "2026-12-02T11:29:25+08:00",
+        "id": 668,
+        "name": "SDAutoLogin-1.3.4-windows-386.zip",
+        "size": 3652655,
+        "uuid": "d5735e40-f850-4df9-baf1-e16a8ce1cab5"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.4/SDAutoLogin-1.3.4-windows-amd64.zip",
+        "created_at": "2026-12-02T11:29:25+08:00",
+        "id": 669,
+        "name": "SDAutoLogin-1.3.4-windows-amd64.zip",
+        "size": 3729967,
+        "uuid": "a9b7a5bc-cdab-4e66-b064-9234a684b6e8"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.4/SDAutoLogin-1.3.4-windows-arm64.zip",
+        "created_at": "2026-12-02T11:29:25+08:00",
+        "id": 670,
+        "name": "SDAutoLogin-1.3.4-windows-arm64.zip",
+        "size": 3350898,
+        "uuid": "3ef90e94-b0ed-4f6b-83f2-61c3cf147d10"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.4/SDAutoLogin-app-linux-amd64",
+        "created_at": "2026-12-02T11:29:25+08:00",
+        "id": 671,
+        "name": "SDAutoLogin-app-linux-amd64",
+        "size": 10744888,
+        "uuid": "284d8a8d-bf3f-47b8-8fa2-f4c533b8f55b"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.4/SDAutoLogin-app-windows-amd64.exe",
+        "created_at": "2026-12-02T11:29:26+08:00",
+        "id": 672,
+        "name": "SDAutoLogin-app-windows-amd64.exe",
+        "size": 9116672,
+        "uuid": "3a6087d8-db18-4ac4-9cf8-530d3c061be2"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.4/SHA256SUMS",
+        "created_at": "2026-12-02T11:29:29+08:00",
+        "id": 685,
+        "name": "SHA256SUMS",
+        "size": 1682,
+        "uuid": "51be2471-2eb5-4f70-bf51-b98220b61d45"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.4/SHA256SUMS.sig",
+        "created_at": "2026-12-02T11:29:29+08:00",
+        "id": 686,
+        "name": "SHA256SUMS.sig",
+        "size": 98,
+        "uuid": "85c78169-eef4-4664-9504-78bd931e8323"
+      }
+    ],
+    "author": {
+      "active": false,
+      "avatar_url": "https://git.zqlhub.com/avatars/ab47aba10026519169bed020a1e753c2",
+      "created": "2026-05-30T17:49:40+08:00",
+      "description": "",
+      "email": "1+zqlan@noreply.git.zqlhub.com",
+      "followers_count": 0,
+      "following_count": 0,
+      "full_name": "",
+      "html_url": "https://git.zqlhub.com/zqlan",
+      "id": 1,
+      "is_admin": false,
+      "language": "",
+      "last_login": "0001-01-01T00:00:00Z",
+      "location": "",
+      "login": "zqlan",
+      "login_name": "",
+      "prohibit_login": false,
+      "restricted": false,
+      "source_id": 0,
+      "starred_repos_count": 0,
+      "username": "zqlan",
+      "visibility": "public",
+      "website": ""
+    },
+    "body": "### Fixed\n\n- The two window builds shipped in 1.3.3 sat beside the packages and outside\n  \\`SHA256SUMS\\`, so a machine that downloaded one had nothing to check it against.\n  They are staged into \\`dist/packages\\` before the list is written, so the list, its\n  signature, \\`verify\\` and \\`sha256sum -c\\` all cover the same seventeen files. The\n  fifteen packages are unchanged.\n- The sign step printed the checksum list's length beside the signature's name: a\n  98 byte signature was reported as 1680 bytes, which is the shape a truncated\n  signature would also have taken.",
+    "created_at": "2026-12-02T11:08:25+08:00",
+    "draft": false,
+    "html_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/tag/v1.3.4",
+    "id": 212,
+    "name": "v1.3.4",
+    "prerelease": false,
+    "published_at": "2026-12-02T11:08:25+08:00",
+    "tag_name": "v1.3.4",
+    "tarball_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/archive/v1.3.4.tar.gz",
+    "target_commitish": "",
+    "upload_url": "https://git.zqlhub.com/api/v1/repos/zqlan/SDAutoLogin/releases/212/assets",
+    "url": "https://git.zqlhub.com/api/v1/repos/zqlan/SDAutoLogin/releases/212",
+    "zipball_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/archive/v1.3.4.zip"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.3/sdautologin-1.3.3-1-aarch64.pkg.tar.zst",
+        "created_at": "2026-12-02T10:28:21+08:00",
+        "id": 632,
+        "name": "sdautologin-1.3.3-1-aarch64.pkg.tar.zst",
+        "size": 2664175,
+        "uuid": "695663d7-30d3-4347-a7db-abbcc4a2dac5"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.3/sdautologin-1.3.3-1.aarch64.rpm",
+        "created_at": "2026-12-02T10:28:21+08:00",
+        "id": 634,
+        "name": "sdautologin-1.3.3-1.aarch64.rpm",
+        "size": 3256931,
+        "uuid": "a24a6d49-cf1d-43d4-bb75-9247f8487137"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.3/sdautologin_1.3.3-1_amd64.deb",
+        "created_at": "2026-12-02T10:28:22+08:00",
+        "id": 638,
+        "name": "sdautologin_1.3.3-1_amd64.deb",
+        "size": 3582538,
+        "uuid": "4e2b7c27-71f1-4926-9796-82ac0b30320d"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.3/sdautologin_1.3.3-1_arm64.deb",
+        "created_at": "2026-12-02T10:28:22+08:00",
+        "id": 639,
+        "name": "sdautologin_1.3.3-1_arm64.deb",
+        "size": 3263616,
+        "uuid": "56ccc44a-ebe8-4991-b008-d6f87f08d0d3"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.3/sdautologin_1.3.3-1_armhf.deb",
+        "created_at": "2026-12-02T10:28:22+08:00",
+        "id": 640,
+        "name": "sdautologin_1.3.3-1_armhf.deb",
+        "size": 3441104,
+        "uuid": "b2957ca2-0df3-4b7d-90ce-7a55d3cad151"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.3/sdautologin-1.3.3-1.armv7hl.rpm",
+        "created_at": "2026-12-02T10:28:22+08:00",
+        "id": 635,
+        "name": "sdautologin-1.3.3-1.armv7hl.rpm",
+        "size": 3437664,
+        "uuid": "4dcdf570-e61a-4de1-bfad-7bc112b819d2"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.3/sdautologin_1.3.3-1_i386.deb",
+        "created_at": "2026-12-02T10:28:23+08:00",
+        "id": 641,
+        "name": "sdautologin_1.3.3-1_i386.deb",
+        "size": 3466320,
+        "uuid": "94f6ba25-59cb-441c-afb0-132af8958dc5"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.3/sdautologin-1.3.3-1.i686.rpm",
+        "created_at": "2026-12-02T10:28:22+08:00",
+        "id": 636,
+        "name": "sdautologin-1.3.3-1.i686.rpm",
+        "size": 3462863,
+        "uuid": "82abbbfd-0b4f-474c-b154-22961b91fd30"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.3/sdautologin_1.3.3-1_mips_24kc.ipk",
+        "created_at": "2026-12-02T10:28:23+08:00",
+        "id": 642,
+        "name": "sdautologin_1.3.3-1_mips_24kc.ipk",
+        "size": 3263172,
+        "uuid": "e4d6f9db-13e8-4620-b8ce-9ad6837997a0"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.3/sdautologin_1.3.3-1_mipsel_24kc.ipk",
+        "created_at": "2026-12-02T10:28:23+08:00",
+        "id": 643,
+        "name": "sdautologin_1.3.3-1_mipsel_24kc.ipk",
+        "size": 3248314,
+        "uuid": "365d7b32-fcc1-4428-a06f-ac5060b37874"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.3/sdautologin-1.3.3-1-x86_64.pkg.tar.zst",
+        "created_at": "2026-12-02T10:28:21+08:00",
+        "id": 633,
+        "name": "sdautologin-1.3.3-1-x86_64.pkg.tar.zst",
+        "size": 2979119,
+        "uuid": "267f330d-ad77-4aff-af4b-39f4e3b8e128"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.3/sdautologin-1.3.3-1.x86_64.rpm",
+        "created_at": "2026-12-02T10:28:22+08:00",
+        "id": 637,
+        "name": "sdautologin-1.3.3-1.x86_64.rpm",
+        "size": 3575930,
+        "uuid": "83cc7d46-0d66-48f0-820a-e9cb45db3f38"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.3/SDAutoLogin-1.3.3-windows-386.zip",
+        "created_at": "2026-12-02T10:28:21+08:00",
+        "id": 629,
+        "name": "SDAutoLogin-1.3.3-windows-386.zip",
+        "size": 3652613,
+        "uuid": "c16fede9-6e98-4ac0-b707-7c0432a5f16d"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.3/SDAutoLogin-1.3.3-windows-amd64.zip",
+        "created_at": "2026-12-02T10:28:21+08:00",
+        "id": 630,
+        "name": "SDAutoLogin-1.3.3-windows-amd64.zip",
+        "size": 3729925,
+        "uuid": "a2827bc3-4c96-49dc-afce-28b8c8ad1dfe"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.3/SDAutoLogin-1.3.3-windows-arm64.zip",
+        "created_at": "2026-12-02T10:28:21+08:00",
+        "id": 631,
+        "name": "SDAutoLogin-1.3.3-windows-arm64.zip",
+        "size": 3350858,
+        "uuid": "40e2be7c-5e0b-4065-9445-8e62aea330d8"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.3/SDAutoLogin-app-linux-amd64",
+        "created_at": "2026-12-02T10:28:23+08:00",
+        "id": 646,
+        "name": "SDAutoLogin-app-linux-amd64",
+        "size": 10744888,
+        "uuid": "b208dad1-573e-4e8d-a052-de7cb15e1d48"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.3/SDAutoLogin-app-windows-amd64.exe",
+        "created_at": "2026-12-02T10:28:24+08:00",
+        "id": 647,
+        "name": "SDAutoLogin-app-windows-amd64.exe",
+        "size": 9116672,
+        "uuid": "bc9a478b-529d-4437-9f82-08562d53ecd8"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.3/SHA256SUMS",
+        "created_at": "2026-12-02T10:28:23+08:00",
+        "id": 644,
+        "name": "SHA256SUMS",
+        "size": 1488,
+        "uuid": "96bc0f56-4ed6-4967-817f-72c295af7993"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.3/SHA256SUMS.sig",
+        "created_at": "2026-12-02T10:28:23+08:00",
+        "id": 645,
+        "name": "SHA256SUMS.sig",
+        "size": 98,
+        "uuid": "9210f0eb-e770-4d48-a771-443df3ab6dc5"
+      }
+    ],
+    "author": {
+      "active": false,
+      "avatar_url": "https://git.zqlhub.com/avatars/ab47aba10026519169bed020a1e753c2",
+      "created": "2026-05-30T17:49:40+08:00",
+      "description": "",
+      "email": "1+zqlan@noreply.git.zqlhub.com",
+      "followers_count": 0,
+      "following_count": 0,
+      "full_name": "",
+      "html_url": "https://git.zqlhub.com/zqlan",
+      "id": 1,
+      "is_admin": false,
+      "language": "",
+      "last_login": "0001-01-01T00:00:00Z",
+      "location": "",
+      "login": "zqlan",
+      "login_name": "",
+      "prohibit_login": false,
+      "restricted": false,
+      "source_id": 0,
+      "starred_repos_count": 0,
+      "username": "zqlan",
+      "visibility": "public",
+      "website": ""
+    },
+    "body": "### Added\n\n- Two builds that draw the settings page in a window of their own, so a machine\n  without a browser of the Chromium family can still open it:\n  \\`SDAutoLogin-app-linux-amd64\\` (WebKitGTK 4.1) and\n  \\`SDAutoLogin-app-windows-amd64.exe\\` (WebView2). They sit beside the fifteen\n  packages, which are unchanged, and they are not covered by \\`SHA256SUMS\\`.\n- Clicking the tray icon opens that window when the build has it and the machine can\n  draw it; otherwise the browser is used as before, with a line in the log saying\n  which of the two facts was missing.\n\n### Fixed\n\n- Two patches in \\`vendor/\\`, both documented in \\`vendor/PATCHES.md\\`: the vendored web\n  view asked for \\`webkit2gtk-4.0\\` (no distribution from Ubuntu 24.04 on ships it) and\n  for \\`EventToken.h\\` (mingw-w64 installs it in lower case). Either one alone made the\n  window build impossible on a case-sensitive host without touching any Go file.",
+    "created_at": "2026-12-02T10:11:05+08:00",
+    "draft": false,
+    "html_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/tag/v1.3.3",
+    "id": 209,
+    "name": "v1.3.3",
+    "prerelease": false,
+    "published_at": "2026-12-02T10:11:05+08:00",
+    "tag_name": "v1.3.3",
+    "tarball_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/archive/v1.3.3.tar.gz",
+    "target_commitish": "",
+    "upload_url": "https://git.zqlhub.com/api/v1/repos/zqlan/SDAutoLogin/releases/209/assets",
+    "url": "https://git.zqlhub.com/api/v1/repos/zqlan/SDAutoLogin/releases/209",
+    "zipball_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/archive/v1.3.3.zip"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.2/sdautologin-1.3.2-1-aarch64.pkg.tar.zst",
+        "created_at": "2026-11-27T09:36:50+08:00",
+        "id": 246,
+        "name": "sdautologin-1.3.2-1-aarch64.pkg.tar.zst",
+        "size": 2662977,
+        "uuid": "3fe13cfa-243e-433b-950a-b1a910c3ef28"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.2/sdautologin-1.3.2-1.aarch64.rpm",
+        "created_at": "2026-11-27T09:36:51+08:00",
+        "id": 248,
+        "name": "sdautologin-1.3.2-1.aarch64.rpm",
+        "size": 3255901,
+        "uuid": "ada72298-4c19-45bc-b93b-b89bce9deb04"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.2/sdautologin_1.3.2-1_amd64.deb",
+        "created_at": "2026-11-27T09:36:52+08:00",
+        "id": 252,
+        "name": "sdautologin_1.3.2-1_amd64.deb",
+        "size": 3581444,
+        "uuid": "d0a553d9-57ad-4fbd-9b87-f74cd4b4ea06"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.2/sdautologin_1.3.2-1_arm64.deb",
+        "created_at": "2026-11-27T09:36:52+08:00",
+        "id": 253,
+        "name": "sdautologin_1.3.2-1_arm64.deb",
+        "size": 3262644,
+        "uuid": "d1a08c15-3439-46ea-a8a3-f06baf293d5e"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.2/sdautologin_1.3.2-1_armhf.deb",
+        "created_at": "2026-11-27T09:36:52+08:00",
+        "id": 254,
+        "name": "sdautologin_1.3.2-1_armhf.deb",
+        "size": 3440302,
+        "uuid": "ea55c8fd-b5ba-445b-b692-127550efa839"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.2/sdautologin-1.3.2-1.armv7hl.rpm",
+        "created_at": "2026-11-27T09:36:51+08:00",
+        "id": 249,
+        "name": "sdautologin-1.3.2-1.armv7hl.rpm",
+        "size": 3436791,
+        "uuid": "db03b8d5-6aa2-4d23-9b24-44bd43987b13"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.2/sdautologin_1.3.2-1_i386.deb",
+        "created_at": "2026-11-27T09:36:52+08:00",
+        "id": 255,
+        "name": "sdautologin_1.3.2-1_i386.deb",
+        "size": 3465326,
+        "uuid": "8e76b340-6e02-4c33-a697-dab836fbd50e"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.2/sdautologin-1.3.2-1.i686.rpm",
+        "created_at": "2026-11-27T09:36:51+08:00",
+        "id": 250,
+        "name": "sdautologin-1.3.2-1.i686.rpm",
+        "size": 3461847,
+        "uuid": "a91c312b-0016-4c5d-86d1-b670a7593e2b"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.2/sdautologin_1.3.2-1_mips_24kc.ipk",
+        "created_at": "2026-11-27T09:36:52+08:00",
+        "id": 256,
+        "name": "sdautologin_1.3.2-1_mips_24kc.ipk",
+        "size": 3263160,
+        "uuid": "e295e181-b3e9-43a0-90cf-766f32c6bdf0"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.2/sdautologin_1.3.2-1_mipsel_24kc.ipk",
+        "created_at": "2026-11-27T09:36:52+08:00",
+        "id": 257,
+        "name": "sdautologin_1.3.2-1_mipsel_24kc.ipk",
+        "size": 3247880,
+        "uuid": "f94fffc8-2d92-4e90-8834-6d8cce4ef3f0"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.2/sdautologin-1.3.2-1-x86_64.pkg.tar.zst",
+        "created_at": "2026-11-27T09:36:50+08:00",
+        "id": 247,
+        "name": "sdautologin-1.3.2-1-x86_64.pkg.tar.zst",
+        "size": 2978733,
+        "uuid": "3868b3e8-b041-4b55-b6a8-4e06d6ef8a20"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.2/sdautologin-1.3.2-1.x86_64.rpm",
+        "created_at": "2026-11-27T09:36:52+08:00",
+        "id": 251,
+        "name": "sdautologin-1.3.2-1.x86_64.rpm",
+        "size": 3574986,
+        "uuid": "c9bb8964-5b40-4f75-a73d-65a4a384174e"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.2/SDAutoLogin-1.3.2-windows-386.zip",
+        "created_at": "2026-11-27T09:36:50+08:00",
+        "id": 243,
+        "name": "SDAutoLogin-1.3.2-windows-386.zip",
+        "size": 3650876,
+        "uuid": "a6736647-7a79-49d8-b9f9-f68b7798d988"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.2/SDAutoLogin-1.3.2-windows-amd64.zip",
+        "created_at": "2026-11-27T09:36:50+08:00",
+        "id": 244,
+        "name": "SDAutoLogin-1.3.2-windows-amd64.zip",
+        "size": 3726723,
+        "uuid": "83d1ebdb-a751-4407-819a-cd96665b625c"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.2/SDAutoLogin-1.3.2-windows-arm64.zip",
+        "created_at": "2026-11-27T09:36:50+08:00",
+        "id": 245,
+        "name": "SDAutoLogin-1.3.2-windows-arm64.zip",
+        "size": 3346404,
+        "uuid": "2b532f0c-b310-4179-9c6a-e02c3ec04c96"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.2/SHA256SUMS",
+        "created_at": "2026-11-27T09:36:52+08:00",
+        "id": 258,
+        "name": "SHA256SUMS",
+        "size": 1488,
+        "uuid": "532dc4b7-14de-40ec-b2cf-1bc7d4f26cec"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.2/SHA256SUMS.sig",
+        "created_at": "2026-11-27T09:36:52+08:00",
+        "id": 259,
+        "name": "SHA256SUMS.sig",
+        "size": 98,
+        "uuid": "fcc9cc7e-06dd-48f3-908d-079a9d432b7a"
+      }
+    ],
+    "author": {
+      "active": false,
+      "avatar_url": "https://git.zqlhub.com/avatars/ab47aba10026519169bed020a1e753c2",
+      "created": "2026-05-30T17:49:40+08:00",
+      "description": "",
+      "email": "1+zqlan@noreply.git.zqlhub.com",
+      "followers_count": 0,
+      "following_count": 0,
+      "full_name": "",
+      "html_url": "https://git.zqlhub.com/zqlan",
+      "id": 1,
+      "is_admin": false,
+      "language": "",
+      "last_login": "0001-01-01T00:00:00Z",
+      "location": "",
+      "login": "zqlan",
+      "login_name": "",
+      "prohibit_login": false,
+      "restricted": false,
+      "source_id": 0,
+      "starred_repos_count": 0,
+      "username": "zqlan",
+      "visibility": "public",
+      "website": ""
+    },
+    "body": "### Changed\n\n- The mark is a carrot in a round seal with two arcs of signal, instead of a padlock:\n  the seal is the shape the tray, the window and Explorer have shown, and the carrot is\n  what this repository is called. The tray icon, the settings page and the Windows\n  resource all come from the same drawing code, so they changed together.\n\n### Fixed\n\n- The icon's edges carried coloured fringes: the downscaler stored un-premultiplied\n  colour, so a rim pixel at alpha 15 decoded as rgb(187,34,204). Long arcs were also\n  drawn as dots above 128 px, because the arc stepped a fixed half degree.",
+    "created_at": "2026-11-27T09:22:35+08:00",
+    "draft": false,
+    "html_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/tag/v1.3.2",
+    "id": 136,
+    "name": "v1.3.2",
+    "prerelease": false,
+    "published_at": "2026-11-27T09:22:35+08:00",
+    "tag_name": "v1.3.2",
+    "tarball_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/archive/v1.3.2.tar.gz",
+    "target_commitish": "",
+    "upload_url": "https://git.zqlhub.com/api/v1/repos/zqlan/SDAutoLogin/releases/136/assets",
+    "url": "https://git.zqlhub.com/api/v1/repos/zqlan/SDAutoLogin/releases/136",
+    "zipball_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/archive/v1.3.2.zip"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.1/sdautologin-1.3.1-1-aarch64.pkg.tar.zst",
+        "created_at": "2026-11-09T12:34:05+08:00",
+        "id": 202,
+        "name": "sdautologin-1.3.1-1-aarch64.pkg.tar.zst",
+        "size": 2662242,
+        "uuid": "1f72acae-13ee-4f0e-8211-845463ce48c5"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.1/sdautologin-1.3.1-1.aarch64.rpm",
+        "created_at": "2026-11-09T12:34:06+08:00",
+        "id": 204,
+        "name": "sdautologin-1.3.1-1.aarch64.rpm",
+        "size": 3255193,
+        "uuid": "f1d75935-6c60-4b02-a616-4c28f5ffb247"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.1/sdautologin_1.3.1-1_amd64.deb",
+        "created_at": "2026-11-09T12:34:06+08:00",
+        "id": 208,
+        "name": "sdautologin_1.3.1-1_amd64.deb",
+        "size": 3580790,
+        "uuid": "51c9f083-5dd5-482b-8927-70180eb3bcab"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.1/sdautologin_1.3.1-1_arm64.deb",
+        "created_at": "2026-11-09T12:34:06+08:00",
+        "id": 209,
+        "name": "sdautologin_1.3.1-1_arm64.deb",
+        "size": 3261878,
+        "uuid": "0491d2ba-d67b-4e60-a2a7-16ac4a42fea0"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.1/sdautologin_1.3.1-1_armhf.deb",
+        "created_at": "2026-11-09T12:34:06+08:00",
+        "id": 210,
+        "name": "sdautologin_1.3.1-1_armhf.deb",
+        "size": 3439826,
+        "uuid": "d409f9dc-ff5a-404c-8573-bcb3d0ad45b1"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.1/sdautologin-1.3.1-1.armv7hl.rpm",
+        "created_at": "2026-11-09T12:34:06+08:00",
+        "id": 205,
+        "name": "sdautologin-1.3.1-1.armv7hl.rpm",
+        "size": 3436309,
+        "uuid": "3b5526b4-64cf-4059-b995-7f2a5c16578d"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.1/sdautologin_1.3.1-1_i386.deb",
+        "created_at": "2026-11-09T12:34:07+08:00",
+        "id": 211,
+        "name": "sdautologin_1.3.1-1_i386.deb",
+        "size": 3464862,
+        "uuid": "4adbc979-0ffb-41dd-b7d4-0c122637861c"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.1/sdautologin-1.3.1-1.i686.rpm",
+        "created_at": "2026-11-09T12:34:06+08:00",
+        "id": 206,
+        "name": "sdautologin-1.3.1-1.i686.rpm",
+        "size": 3461455,
+        "uuid": "829d9a2a-6d68-44bc-81f2-7b54df814488"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.1/sdautologin_1.3.1-1_mips_24kc.ipk",
+        "created_at": "2026-11-09T12:34:07+08:00",
+        "id": 212,
+        "name": "sdautologin_1.3.1-1_mips_24kc.ipk",
+        "size": 3263018,
+        "uuid": "2a29ccf4-984a-4bfe-958f-f811d921faa7"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.1/sdautologin_1.3.1-1_mipsel_24kc.ipk",
+        "created_at": "2026-11-09T12:34:07+08:00",
+        "id": 213,
+        "name": "sdautologin_1.3.1-1_mipsel_24kc.ipk",
+        "size": 3247852,
+        "uuid": "efee826d-e035-4363-b64b-b26657206b3c"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.1/sdautologin-1.3.1-1-x86_64.pkg.tar.zst",
+        "created_at": "2026-11-09T12:34:05+08:00",
+        "id": 203,
+        "name": "sdautologin-1.3.1-1-x86_64.pkg.tar.zst",
+        "size": 2978008,
+        "uuid": "7c5cc3eb-ae7d-4c67-8e95-25af6130b894"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.1/sdautologin-1.3.1-1.x86_64.rpm",
+        "created_at": "2026-11-09T12:34:06+08:00",
+        "id": 207,
+        "name": "sdautologin-1.3.1-1.x86_64.rpm",
+        "size": 3574536,
+        "uuid": "2173bf07-49f8-40a2-a978-22747f609a0c"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.1/SDAutoLogin-1.3.1-windows-386.zip",
+        "created_at": "2026-11-09T12:34:04+08:00",
+        "id": 199,
+        "name": "SDAutoLogin-1.3.1-windows-386.zip",
+        "size": 3643072,
+        "uuid": "d36d1e3e-0efd-43cd-abdc-6f9f7bcb50a7"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.1/SDAutoLogin-1.3.1-windows-amd64.zip",
+        "created_at": "2026-11-09T12:34:04+08:00",
+        "id": 200,
+        "name": "SDAutoLogin-1.3.1-windows-amd64.zip",
+        "size": 3720155,
+        "uuid": "1aa049f4-1c92-49e5-92d3-5e74977353a9"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.1/SDAutoLogin-1.3.1-windows-arm64.zip",
+        "created_at": "2026-11-09T12:34:04+08:00",
+        "id": 201,
+        "name": "SDAutoLogin-1.3.1-windows-arm64.zip",
+        "size": 3343921,
+        "uuid": "45ef9d78-acca-46ae-9ea9-28de9a2f59d5"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.1/SHA256SUMS",
+        "created_at": "2026-11-09T12:34:07+08:00",
+        "id": 214,
+        "name": "SHA256SUMS",
+        "size": 1488,
+        "uuid": "0766ccd9-44f7-4ddb-938f-e091addf6838"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.1/SHA256SUMS.sig",
+        "created_at": "2026-11-09T12:34:07+08:00",
+        "id": 215,
+        "name": "SHA256SUMS.sig",
+        "size": 98,
+        "uuid": "14dbd743-5313-457f-87fc-806ad0bf5f37"
+      }
+    ],
+    "author": {
+      "active": false,
+      "avatar_url": "https://git.zqlhub.com/avatars/ab47aba10026519169bed020a1e753c2",
+      "created": "2026-05-30T17:49:40+08:00",
+      "description": "",
+      "email": "1+zqlan@noreply.git.zqlhub.com",
+      "followers_count": 0,
+      "following_count": 0,
+      "full_name": "",
+      "html_url": "https://git.zqlhub.com/zqlan",
+      "id": 1,
+      "is_admin": false,
+      "language": "",
+      "last_login": "0001-01-01T00:00:00Z",
+      "location": "",
+      "login": "zqlan",
+      "login_name": "",
+      "prohibit_login": false,
+      "restricted": false,
+      "source_id": 0,
+      "starred_repos_count": 0,
+      "username": "zqlan",
+      "visibility": "public",
+      "website": ""
+    },
+    "body": "### Fixed\n\n- A copy started against one settings directory refused to start a copy against\n  another: the single-instance names were the same everywhere. Each directory now has\n  its own, and a refused start names the copy that holds it - its pid and directory on\n  Unix; on Windows the directory and the tray, because a named mutex cannot be asked\n  who holds it.\n- The settings page asked for the status every five seconds with no deadline and no\n  guard against a request still in flight, so a stalled service collected them. It now\n  aborts at ten seconds and waits for the answer before asking again.\n- That page also stops asking while the tab is hidden, asks once when it comes back,\n  and cleans the token out of the address once the cookie is set.\n\n### Changed\n\n- The quiet gate takes 27 seconds instead of 79: the thirty-second measurement runs\n  once, in a target of its own, and the workflow runs that target.",
+    "created_at": "2026-11-09T12:15:11+08:00",
+    "draft": false,
+    "html_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/tag/v1.3.1",
+    "id": 81,
+    "name": "v1.3.1",
+    "prerelease": false,
+    "published_at": "2026-11-09T12:15:11+08:00",
+    "tag_name": "v1.3.1",
+    "tarball_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/archive/v1.3.1.tar.gz",
+    "target_commitish": "",
+    "upload_url": "https://git.zqlhub.com/api/v1/repos/zqlan/SDAutoLogin/releases/81/assets",
+    "url": "https://git.zqlhub.com/api/v1/repos/zqlan/SDAutoLogin/releases/81",
+    "zipball_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/archive/v1.3.1.zip"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0/sdautologin-1.3.0-1-aarch64.pkg.tar.zst",
+        "created_at": "2026-11-06T09:50:02+08:00",
+        "id": 185,
+        "name": "sdautologin-1.3.0-1-aarch64.pkg.tar.zst",
+        "size": 2656494,
+        "uuid": "363c3de5-cffc-42dc-8fc8-3e9395a9f9f2"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0/sdautologin-1.3.0-1.aarch64.rpm",
+        "created_at": "2026-11-06T09:50:02+08:00",
+        "id": 187,
+        "name": "sdautologin-1.3.0-1.aarch64.rpm",
+        "size": 3248659,
+        "uuid": "c0ea6b6b-0c33-462e-9170-58b9e7a5ee4b"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0/sdautologin_1.3.0-1_amd64.deb",
+        "created_at": "2026-11-06T09:50:02+08:00",
+        "id": 191,
+        "name": "sdautologin_1.3.0-1_amd64.deb",
+        "size": 3570798,
+        "uuid": "c5f49571-4a7f-4693-865e-4d306e1b39d0"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0/sdautologin_1.3.0-1_arm64.deb",
+        "created_at": "2026-11-06T09:50:02+08:00",
+        "id": 192,
+        "name": "sdautologin_1.3.0-1_arm64.deb",
+        "size": 3252650,
+        "uuid": "d88ede32-7c3b-4500-83e8-51f70a9569bd"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0/sdautologin_1.3.0-1_armhf.deb",
+        "created_at": "2026-11-06T09:50:02+08:00",
+        "id": 193,
+        "name": "sdautologin_1.3.0-1_armhf.deb",
+        "size": 3429982,
+        "uuid": "c5068394-8716-48de-963d-6bfa6b07d026"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0/sdautologin-1.3.0-1.armv7hl.rpm",
+        "created_at": "2026-11-06T09:50:02+08:00",
+        "id": 188,
+        "name": "sdautologin-1.3.0-1.armv7hl.rpm",
+        "size": 3428564,
+        "uuid": "d3da907e-f814-4f45-9b8f-1e3878755e3b"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0/sdautologin_1.3.0-1_i386.deb",
+        "created_at": "2026-11-06T09:50:03+08:00",
+        "id": 194,
+        "name": "sdautologin_1.3.0-1_i386.deb",
+        "size": 3456972,
+        "uuid": "7f6adf70-1d96-4283-bc4f-6801307d44b9"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0/sdautologin-1.3.0-1.i686.rpm",
+        "created_at": "2026-11-06T09:50:02+08:00",
+        "id": 189,
+        "name": "sdautologin-1.3.0-1.i686.rpm",
+        "size": 3454401,
+        "uuid": "f8d40d32-7088-4a42-b5af-6243a4a5774a"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0/sdautologin_1.3.0-1_mips_24kc.ipk",
+        "created_at": "2026-11-06T09:50:03+08:00",
+        "id": 195,
+        "name": "sdautologin_1.3.0-1_mips_24kc.ipk",
+        "size": 3255048,
+        "uuid": "1697b1f0-a76b-4a9b-84c8-678c288ce961"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0/sdautologin_1.3.0-1_mipsel_24kc.ipk",
+        "created_at": "2026-11-06T09:50:03+08:00",
+        "id": 196,
+        "name": "sdautologin_1.3.0-1_mipsel_24kc.ipk",
+        "size": 3241136,
+        "uuid": "83b56bb9-d595-4c9a-92bb-050ebc5875dd"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0/sdautologin-1.3.0-1-x86_64.pkg.tar.zst",
+        "created_at": "2026-11-06T09:50:02+08:00",
+        "id": 186,
+        "name": "sdautologin-1.3.0-1-x86_64.pkg.tar.zst",
+        "size": 2971024,
+        "uuid": "1b9d9d16-b2f9-48e4-a1b9-a53b8bb9cc6a"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0/sdautologin-1.3.0-1.x86_64.rpm",
+        "created_at": "2026-11-06T09:50:02+08:00",
+        "id": 190,
+        "name": "sdautologin-1.3.0-1.x86_64.rpm",
+        "size": 3566430,
+        "uuid": "8225245f-e079-4699-8f59-323015d3708b"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0/SDAutoLogin-1.3.0-windows-386.zip",
+        "created_at": "2026-11-06T09:50:01+08:00",
+        "id": 182,
+        "name": "SDAutoLogin-1.3.0-windows-386.zip",
+        "size": 3631799,
+        "uuid": "4405a024-8957-4e68-8f32-e4126af30e96"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0/SDAutoLogin-1.3.0-windows-amd64.zip",
+        "created_at": "2026-11-06T09:50:01+08:00",
+        "id": 183,
+        "name": "SDAutoLogin-1.3.0-windows-amd64.zip",
+        "size": 3711078,
+        "uuid": "672a2ec6-fc2d-4b85-91ba-b8b1de1b762c"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0/SDAutoLogin-1.3.0-windows-arm64.zip",
+        "created_at": "2026-11-06T09:50:02+08:00",
+        "id": 184,
+        "name": "SDAutoLogin-1.3.0-windows-arm64.zip",
+        "size": 3333664,
+        "uuid": "a4fbe09f-703e-413e-b9d4-65c88243cb07"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0/SHA256SUMS",
+        "created_at": "2026-11-06T09:50:03+08:00",
+        "id": 197,
+        "name": "SHA256SUMS",
+        "size": 1488,
+        "uuid": "5e2c98f2-7ad5-44e3-aeba-1d23fe084361"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0/SHA256SUMS.sig",
+        "created_at": "2026-11-06T09:50:03+08:00",
+        "id": 198,
+        "name": "SHA256SUMS.sig",
+        "size": 98,
+        "uuid": "79f0c28d-6127-4429-9e37-be9285b53d01"
+      }
+    ],
+    "author": {
+      "active": false,
+      "avatar_url": "https://git.zqlhub.com/avatars/ab47aba10026519169bed020a1e753c2",
+      "created": "2026-05-30T17:49:40+08:00",
+      "description": "",
+      "email": "1+zqlan@noreply.git.zqlhub.com",
+      "followers_count": 0,
+      "following_count": 0,
+      "full_name": "",
+      "html_url": "https://git.zqlhub.com/zqlan",
+      "id": 1,
+      "is_admin": false,
+      "language": "",
+      "last_login": "0001-01-01T00:00:00Z",
+      "location": "",
+      "login": "zqlan",
+      "login_name": "",
+      "prohibit_login": false,
+      "restricted": false,
+      "source_id": 0,
+      "starred_repos_count": 0,
+      "username": "zqlan",
+      "visibility": "public",
+      "website": ""
+    },
+    "body": "The first stable release of this line. The candidates that led to it are listed below\nwith every change they carry; this section is what a reader on 1.2.0 needs to know.\n\n### Upgrading\n\n- No setting is renamed and no file moves: a `config.json` written for 1.2.0 or for\n  any 1.3.0 candidate is read as it stands.\n- The settings page is one column of grouped cards. Every control it had is still\n  there, and every element the program answers to kept its name.\n\n### Added\n\n- The settings page says what it read and what it is waiting for, in the reader's\n  language, and announces a change to a screen reader.\n- A machine away from the campus network waits longer between cheap checks, capped\n  and bounded, and the page shows which of the two numbers is in force.\n- `status` reports the campus judgement and exits 7 when the machine is off it.\n\n### Fixed\n\n- A password given on the command line is for that run only, including when the\n  language is changed from the page.\n- A field the page can judge says so when it loses focus; Save says what is wrong\n  rather than failing on the server.\n- Tabbing to a control near the bottom of the window no longer hides it behind the\n  save bar, and a held Enter no longer answers the confirmation it just opened.",
+    "created_at": "2026-11-06T09:30:54+08:00",
+    "draft": false,
+    "html_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/tag/v1.3.0",
+    "id": 79,
+    "name": "v1.3.0",
+    "prerelease": false,
+    "published_at": "2026-11-06T09:30:54+08:00",
+    "tag_name": "v1.3.0",
+    "tarball_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/archive/v1.3.0.tar.gz",
+    "target_commitish": "",
+    "upload_url": "https://git.zqlhub.com/api/v1/repos/zqlan/SDAutoLogin/releases/79/assets",
+    "url": "https://git.zqlhub.com/api/v1/repos/zqlan/SDAutoLogin/releases/79",
+    "zipball_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/archive/v1.3.0.zip"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.6/sdautologin-1.3.0-0.1.rc.6.aarch64.rpm",
+        "created_at": "2026-11-06T06:59:40+08:00",
+        "id": 168,
+        "name": "sdautologin-1.3.0-0.1.rc.6.aarch64.rpm",
+        "size": 3248185,
+        "uuid": "a0632e88-4082-44e4-93ed-9c3f022bed9a"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.6/sdautologin-1.3.0-0.1.rc.6.armv7hl.rpm",
+        "created_at": "2026-11-06T06:59:40+08:00",
+        "id": 169,
+        "name": "sdautologin-1.3.0-0.1.rc.6.armv7hl.rpm",
+        "size": 3427958,
+        "uuid": "b0fadc8a-c1ab-4748-92f1-c35e75a6f6a3"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.6/sdautologin-1.3.0-0.1.rc.6.i686.rpm",
+        "created_at": "2026-11-06T06:59:40+08:00",
+        "id": 170,
+        "name": "sdautologin-1.3.0-0.1.rc.6.i686.rpm",
+        "size": 3453999,
+        "uuid": "ad3b5653-a8c2-4454-aca4-2ddfaf2ec26e"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.6/sdautologin-1.3.0-0.1.rc.6.x86_64.rpm",
+        "created_at": "2026-11-06T06:59:40+08:00",
+        "id": 171,
+        "name": "sdautologin-1.3.0-0.1.rc.6.x86_64.rpm",
+        "size": 3565958,
+        "uuid": "22bb0e9c-bd24-4615-b085-47ebdd01e7da"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.6/sdautologin-1.3.0rc.6-1-aarch64.pkg.tar.zst",
+        "created_at": "2026-11-06T06:59:41+08:00",
+        "id": 172,
+        "name": "sdautologin-1.3.0rc.6-1-aarch64.pkg.tar.zst",
+        "size": 2656428,
+        "uuid": "5ce1d9b3-66a3-4854-be4e-514fb7ed8198"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.6/sdautologin_1.3.0~rc.6-1_amd64.deb",
+        "created_at": "2026-11-06T06:59:41+08:00",
+        "id": 174,
+        "name": "sdautologin_1.3.0~rc.6-1_amd64.deb",
+        "size": 3570404,
+        "uuid": "fba8da3b-3324-4178-a7fe-a8cb2b8a8bc5"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.6/sdautologin_1.3.0~rc.6-1_arm64.deb",
+        "created_at": "2026-11-06T06:59:41+08:00",
+        "id": 175,
+        "name": "sdautologin_1.3.0~rc.6-1_arm64.deb",
+        "size": 3252222,
+        "uuid": "89ccfdf4-5414-4634-90ce-5777c1f08e9e"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.6/sdautologin_1.3.0~rc.6-1_armhf.deb",
+        "created_at": "2026-11-06T06:59:42+08:00",
+        "id": 176,
+        "name": "sdautologin_1.3.0~rc.6-1_armhf.deb",
+        "size": 3429354,
+        "uuid": "c8a786f1-cf0d-4057-bb58-aeabbbdb14e8"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.6/sdautologin_1.3.0~rc.6-1_i386.deb",
+        "created_at": "2026-11-06T06:59:42+08:00",
+        "id": 177,
+        "name": "sdautologin_1.3.0~rc.6-1_i386.deb",
+        "size": 3456598,
+        "uuid": "9be5f0d1-6996-4910-a7dd-f8da289b0318"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.6/sdautologin_1.3.0~rc.6-1_mips_24kc.ipk",
+        "created_at": "2026-11-06T06:59:42+08:00",
+        "id": 178,
+        "name": "sdautologin_1.3.0~rc.6-1_mips_24kc.ipk",
+        "size": 3255074,
+        "uuid": "e9e69921-1bef-48c3-bf88-d4f9a243f0d8"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.6/sdautologin_1.3.0~rc.6-1_mipsel_24kc.ipk",
+        "created_at": "2026-11-06T06:59:42+08:00",
+        "id": 179,
+        "name": "sdautologin_1.3.0~rc.6-1_mipsel_24kc.ipk",
+        "size": 3241276,
+        "uuid": "0653b0e8-ed16-422b-ab6d-388a26b31c91"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.6/sdautologin-1.3.0rc.6-1-x86_64.pkg.tar.zst",
+        "created_at": "2026-11-06T06:59:41+08:00",
+        "id": 173,
+        "name": "sdautologin-1.3.0rc.6-1-x86_64.pkg.tar.zst",
+        "size": 2970772,
+        "uuid": "988cb7a9-3daa-4ecf-9c3c-68325e657f82"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.6/SDAutoLogin-1.3.0-rc.6-windows-386.zip",
+        "created_at": "2026-11-06T06:59:40+08:00",
+        "id": 165,
+        "name": "SDAutoLogin-1.3.0-rc.6-windows-386.zip",
+        "size": 3631831,
+        "uuid": "cfae7554-fbab-4f99-b2a3-611e45f4e975"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.6/SDAutoLogin-1.3.0-rc.6-windows-amd64.zip",
+        "created_at": "2026-11-06T06:59:40+08:00",
+        "id": 166,
+        "name": "SDAutoLogin-1.3.0-rc.6-windows-amd64.zip",
+        "size": 3710954,
+        "uuid": "eec438bc-07c4-41ec-9a14-b9f5de2257b5"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.6/SDAutoLogin-1.3.0-rc.6-windows-arm64.zip",
+        "created_at": "2026-11-06T06:59:40+08:00",
+        "id": 167,
+        "name": "SDAutoLogin-1.3.0-rc.6-windows-arm64.zip",
+        "size": 3334027,
+        "uuid": "dfab8f48-e555-4dfe-82a2-ba14e1d9c920"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.6/SHA256SUMS",
+        "created_at": "2026-11-06T06:59:42+08:00",
+        "id": 180,
+        "name": "SHA256SUMS",
+        "size": 1569,
+        "uuid": "c69338b0-74ba-4639-9ce7-94df4a426ca9"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.6/SHA256SUMS.sig",
+        "created_at": "2026-11-06T06:59:42+08:00",
+        "id": 181,
+        "name": "SHA256SUMS.sig",
+        "size": 98,
+        "uuid": "9ac04217-cced-4da2-8779-50802bd789de"
+      }
+    ],
+    "author": {
+      "active": false,
+      "avatar_url": "https://git.zqlhub.com/avatars/ab47aba10026519169bed020a1e753c2",
+      "created": "2026-05-30T17:49:40+08:00",
+      "description": "",
+      "email": "1+zqlan@noreply.git.zqlhub.com",
+      "followers_count": 0,
+      "following_count": 0,
+      "full_name": "",
+      "html_url": "https://git.zqlhub.com/zqlan",
+      "id": 1,
+      "is_admin": false,
+      "language": "",
+      "last_login": "0001-01-01T00:00:00Z",
+      "location": "",
+      "login": "zqlan",
+      "login_name": "",
+      "prohibit_login": false,
+      "restricted": false,
+      "source_id": 0,
+      "starred_repos_count": 0,
+      "username": "zqlan",
+      "visibility": "public",
+      "website": ""
+    },
+    "body": "### Fixed\n\n- A reader without a mouse could not use parts of the settings page: fourteen\n  controls had a visible label and no accessible name, the status line changed\n  without being announced, cancelling a confirmation left the focus on the document,\n  and an answer still in flight after the program quit threw when it arrived.\n- A held Enter could answer the confirmation it had just opened, quitting the\n  program on one press.\n- The line the page shows while the first check runs was an English sentence on a\n  Chinese page, and would have been read aloud that way.\n- The idle-subscription guard compared processor time against an absolute budget, so\n  it failed on a busy machine and passed a regression that a count of wake-ups\n  catches. It now measures both arms in one run and counts wake-ups as well.",
+    "created_at": "2026-11-06T06:48:39+08:00",
+    "draft": false,
+    "html_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/tag/v1.3.0-rc.6",
+    "id": 77,
+    "name": "v1.3.0-rc.6",
+    "prerelease": true,
+    "published_at": "2026-11-06T06:48:39+08:00",
+    "tag_name": "v1.3.0-rc.6",
+    "tarball_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/archive/v1.3.0-rc.6.tar.gz",
+    "target_commitish": "",
+    "upload_url": "https://git.zqlhub.com/api/v1/repos/zqlan/SDAutoLogin/releases/77/assets",
+    "url": "https://git.zqlhub.com/api/v1/repos/zqlan/SDAutoLogin/releases/77",
+    "zipball_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/archive/v1.3.0-rc.6.zip"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.5/sdautologin-1.3.0-0.1.rc.5.aarch64.rpm",
+        "created_at": "2026-11-05T08:25:40+08:00",
+        "id": 151,
+        "name": "sdautologin-1.3.0-0.1.rc.5.aarch64.rpm",
+        "size": 3247617,
+        "uuid": "9a4ef3be-0136-43f6-af13-554bf9574d59"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.5/sdautologin-1.3.0-0.1.rc.5.armv7hl.rpm",
+        "created_at": "2026-11-05T08:25:40+08:00",
+        "id": 152,
+        "name": "sdautologin-1.3.0-0.1.rc.5.armv7hl.rpm",
+        "size": 3426811,
+        "uuid": "0741423a-9819-4797-a6e5-950d1addc5d3"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.5/sdautologin-1.3.0-0.1.rc.5.i686.rpm",
+        "created_at": "2026-11-05T08:25:41+08:00",
+        "id": 153,
+        "name": "sdautologin-1.3.0-0.1.rc.5.i686.rpm",
+        "size": 3453541,
+        "uuid": "cc27537e-1d5c-4f17-9a71-56e2b8a7f7c0"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.5/sdautologin-1.3.0-0.1.rc.5.x86_64.rpm",
+        "created_at": "2026-11-05T08:25:41+08:00",
+        "id": 154,
+        "name": "sdautologin-1.3.0-0.1.rc.5.x86_64.rpm",
+        "size": 3564958,
+        "uuid": "7bf31808-a228-4683-8c03-ac43b0a8453e"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.5/sdautologin-1.3.0rc.5-1-aarch64.pkg.tar.zst",
+        "created_at": "2026-11-05T08:25:41+08:00",
+        "id": 155,
+        "name": "sdautologin-1.3.0rc.5-1-aarch64.pkg.tar.zst",
+        "size": 2654729,
+        "uuid": "7a2bf7af-dfcd-4284-83a4-eb91861fdf83"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.5/sdautologin_1.3.0~rc.5-1_amd64.deb",
+        "created_at": "2026-11-05T08:25:41+08:00",
+        "id": 157,
+        "name": "sdautologin_1.3.0~rc.5-1_amd64.deb",
+        "size": 3568974,
+        "uuid": "e376734f-8773-46c1-86de-ed9c9f4744ff"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.5/sdautologin_1.3.0~rc.5-1_arm64.deb",
+        "created_at": "2026-11-05T08:25:41+08:00",
+        "id": 158,
+        "name": "sdautologin_1.3.0~rc.5-1_arm64.deb",
+        "size": 3251572,
+        "uuid": "75f2c7eb-e49a-499b-a3e2-076567e66ff6"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.5/sdautologin_1.3.0~rc.5-1_armhf.deb",
+        "created_at": "2026-11-05T08:25:41+08:00",
+        "id": 159,
+        "name": "sdautologin_1.3.0~rc.5-1_armhf.deb",
+        "size": 3428746,
+        "uuid": "5ced61a3-1343-47e5-8ef5-4798b365deac"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.5/sdautologin_1.3.0~rc.5-1_i386.deb",
+        "created_at": "2026-11-05T08:25:41+08:00",
+        "id": 160,
+        "name": "sdautologin_1.3.0~rc.5-1_i386.deb",
+        "size": 3457302,
+        "uuid": "6791aa51-2b56-4452-880b-2d8a6fa1255b"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.5/sdautologin_1.3.0~rc.5-1_mips_24kc.ipk",
+        "created_at": "2026-11-05T08:25:41+08:00",
+        "id": 161,
+        "name": "sdautologin_1.3.0~rc.5-1_mips_24kc.ipk",
+        "size": 3250586,
+        "uuid": "4e6e9d07-2064-4c12-9b27-046ece91f4e6"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.5/sdautologin_1.3.0~rc.5-1_mipsel_24kc.ipk",
+        "created_at": "2026-11-05T08:25:42+08:00",
+        "id": 162,
+        "name": "sdautologin_1.3.0~rc.5-1_mipsel_24kc.ipk",
+        "size": 3237320,
+        "uuid": "687f3dbf-50e8-4eb8-89b8-8b2c2dc9c98b"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.5/sdautologin-1.3.0rc.5-1-x86_64.pkg.tar.zst",
+        "created_at": "2026-11-05T08:25:41+08:00",
+        "id": 156,
+        "name": "sdautologin-1.3.0rc.5-1-x86_64.pkg.tar.zst",
+        "size": 2969202,
+        "uuid": "81a7c2d7-ba9d-4215-8fd3-cfd7879030dd"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.5/SDAutoLogin-1.3.0-rc.5-windows-386.zip",
+        "created_at": "2026-11-05T08:25:39+08:00",
+        "id": 148,
+        "name": "SDAutoLogin-1.3.0-rc.5-windows-386.zip",
+        "size": 3629798,
+        "uuid": "441c0aa7-a605-44a6-9ed4-7ce759b7246d"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.5/SDAutoLogin-1.3.0-rc.5-windows-amd64.zip",
+        "created_at": "2026-11-05T08:25:39+08:00",
+        "id": 149,
+        "name": "SDAutoLogin-1.3.0-rc.5-windows-amd64.zip",
+        "size": 3705938,
+        "uuid": "ed735d17-e6d7-45af-9b44-652b487461ab"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.5/SDAutoLogin-1.3.0-rc.5-windows-arm64.zip",
+        "created_at": "2026-11-05T08:25:39+08:00",
+        "id": 150,
+        "name": "SDAutoLogin-1.3.0-rc.5-windows-arm64.zip",
+        "size": 3328142,
+        "uuid": "0c9c6815-e6e9-4bcf-a3c1-5ed50b2feac9"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.5/SHA256SUMS",
+        "created_at": "2026-11-05T08:25:42+08:00",
+        "id": 163,
+        "name": "SHA256SUMS",
+        "size": 1569,
+        "uuid": "da6817e8-ab99-4682-856a-48c964af873e"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.5/SHA256SUMS.sig",
+        "created_at": "2026-11-05T08:25:42+08:00",
+        "id": 164,
+        "name": "SHA256SUMS.sig",
+        "size": 98,
+        "uuid": "0e4c5942-fea4-44fd-90cd-02155b1d5d07"
+      }
+    ],
+    "author": {
+      "active": false,
+      "avatar_url": "https://git.zqlhub.com/avatars/ab47aba10026519169bed020a1e753c2",
+      "created": "2026-05-30T17:49:40+08:00",
+      "description": "",
+      "email": "1+zqlan@noreply.git.zqlhub.com",
+      "followers_count": 0,
+      "following_count": 0,
+      "full_name": "",
+      "html_url": "https://git.zqlhub.com/zqlan",
+      "id": 1,
+      "is_admin": false,
+      "language": "",
+      "last_login": "0001-01-01T00:00:00Z",
+      "location": "",
+      "login": "zqlan",
+      "login_name": "",
+      "prohibit_login": false,
+      "restricted": false,
+      "source_id": 0,
+      "starred_repos_count": 0,
+      "username": "zqlan",
+      "visibility": "public",
+      "website": ""
+    },
+    "body": "### Upgrading\n\n- No setting is renamed and no file moves: a \\`config.json\\` written for any 1.3.0\n  candidate is read as it stands.\n\n### Changed\n\n- The settings page is one column of grouped cards instead of two column widths that\n  changed shape between tabs. The full width notice is gone - it repeated the status\n  pill - and the long reasoning sits folded under the field it explains.\n- A field the page can judge says so when it loses focus, and Save says what is\n  wrong instead of failing on the server.\n- The exit lives in About, where a page with nothing to save can still reach it.\n\n### Fixed\n\n- Tabbing to a control within 57px of the bottom of the window hid it behind the\n  save bar. The scrolling box reserves the bar and the tab strip, so a focus that\n  used to be covered is scrolled clear.",
+    "created_at": "2026-11-05T08:12:09+08:00",
+    "draft": false,
+    "html_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/tag/v1.3.0-rc.5",
+    "id": 75,
+    "name": "v1.3.0-rc.5",
+    "prerelease": true,
+    "published_at": "2026-11-05T08:12:09+08:00",
+    "tag_name": "v1.3.0-rc.5",
+    "tarball_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/archive/v1.3.0-rc.5.tar.gz",
+    "target_commitish": "",
+    "upload_url": "https://git.zqlhub.com/api/v1/repos/zqlan/SDAutoLogin/releases/75/assets",
+    "url": "https://git.zqlhub.com/api/v1/repos/zqlan/SDAutoLogin/releases/75",
+    "zipball_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/archive/v1.3.0-rc.5.zip"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.4/sdautologin-1.3.0-0.1.rc.4.aarch64.rpm",
+        "created_at": "2026-11-04T15:00:30+08:00",
+        "id": 134,
+        "name": "sdautologin-1.3.0-0.1.rc.4.aarch64.rpm",
+        "size": 3242851,
+        "uuid": "d7e19beb-5556-4a6b-ba13-dcc1f73fcec0"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.4/sdautologin-1.3.0-0.1.rc.4.armv7hl.rpm",
+        "created_at": "2026-11-04T15:00:30+08:00",
+        "id": 135,
+        "name": "sdautologin-1.3.0-0.1.rc.4.armv7hl.rpm",
+        "size": 3420582,
+        "uuid": "eac0c72d-aa46-474e-8a0a-8d75b4997890"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.4/sdautologin-1.3.0-0.1.rc.4.i686.rpm",
+        "created_at": "2026-11-04T15:00:30+08:00",
+        "id": 136,
+        "name": "sdautologin-1.3.0-0.1.rc.4.i686.rpm",
+        "size": 3447873,
+        "uuid": "233c515f-dad5-468c-8c38-756897744e02"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.4/sdautologin-1.3.0-0.1.rc.4.x86_64.rpm",
+        "created_at": "2026-11-04T15:00:30+08:00",
+        "id": 137,
+        "name": "sdautologin-1.3.0-0.1.rc.4.x86_64.rpm",
+        "size": 3558554,
+        "uuid": "a80b5164-ddf5-4e1a-aabc-e9bae6faecf9"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.4/sdautologin-1.3.0rc.4-1-aarch64.pkg.tar.zst",
+        "created_at": "2026-11-04T15:00:30+08:00",
+        "id": 138,
+        "name": "sdautologin-1.3.0rc.4-1-aarch64.pkg.tar.zst",
+        "size": 2650359,
+        "uuid": "3996824e-c85c-4e8a-a606-a50d6108866c"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.4/sdautologin_1.3.0~rc.4-1_amd64.deb",
+        "created_at": "2026-11-04T15:00:31+08:00",
+        "id": 140,
+        "name": "sdautologin_1.3.0~rc.4-1_amd64.deb",
+        "size": 3565302,
+        "uuid": "5df5e8b1-41ec-4a19-9879-b1a5d639dd1e"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.4/sdautologin_1.3.0~rc.4-1_arm64.deb",
+        "created_at": "2026-11-04T15:00:31+08:00",
+        "id": 141,
+        "name": "sdautologin_1.3.0~rc.4-1_arm64.deb",
+        "size": 3246706,
+        "uuid": "e8537121-c1b6-4655-aeb3-812462dedb7e"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.4/sdautologin_1.3.0~rc.4-1_armhf.deb",
+        "created_at": "2026-11-04T15:00:31+08:00",
+        "id": 142,
+        "name": "sdautologin_1.3.0~rc.4-1_armhf.deb",
+        "size": 3421822,
+        "uuid": "2d0b51fc-c4fa-4b58-af67-6d20f4a7bfdf"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.4/sdautologin_1.3.0~rc.4-1_i386.deb",
+        "created_at": "2026-11-04T15:00:31+08:00",
+        "id": 143,
+        "name": "sdautologin_1.3.0~rc.4-1_i386.deb",
+        "size": 3451842,
+        "uuid": "d9556b25-43d8-403d-9280-f36c423e28f9"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.4/sdautologin_1.3.0~rc.4-1_mips_24kc.ipk",
+        "created_at": "2026-11-04T15:00:31+08:00",
+        "id": 144,
+        "name": "sdautologin_1.3.0~rc.4-1_mips_24kc.ipk",
+        "size": 3243568,
+        "uuid": "47ff20ac-b4b3-40a1-a3e7-bec204f15720"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.4/sdautologin_1.3.0~rc.4-1_mipsel_24kc.ipk",
+        "created_at": "2026-11-04T15:00:31+08:00",
+        "id": 145,
+        "name": "sdautologin_1.3.0~rc.4-1_mipsel_24kc.ipk",
+        "size": 3231796,
+        "uuid": "298afc8d-44e6-4242-80e6-2351898f24df"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.4/sdautologin-1.3.0rc.4-1-x86_64.pkg.tar.zst",
+        "created_at": "2026-11-04T15:00:31+08:00",
+        "id": 139,
+        "name": "sdautologin-1.3.0rc.4-1-x86_64.pkg.tar.zst",
+        "size": 2964885,
+        "uuid": "4a66b782-cdc3-42c1-8265-9f975ec21ead"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.4/SDAutoLogin-1.3.0-rc.4-windows-386.zip",
+        "created_at": "2026-11-04T15:00:30+08:00",
+        "id": 131,
+        "name": "SDAutoLogin-1.3.0-rc.4-windows-386.zip",
+        "size": 3623685,
+        "uuid": "12a8847d-d799-4268-9d84-ae7f785ee71b"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.4/SDAutoLogin-1.3.0-rc.4-windows-amd64.zip",
+        "created_at": "2026-11-04T15:00:30+08:00",
+        "id": 132,
+        "name": "SDAutoLogin-1.3.0-rc.4-windows-amd64.zip",
+        "size": 3699878,
+        "uuid": "77fe19cf-b0e4-451d-8e06-576b78a6014e"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.4/SDAutoLogin-1.3.0-rc.4-windows-arm64.zip",
+        "created_at": "2026-11-04T15:00:30+08:00",
+        "id": 133,
+        "name": "SDAutoLogin-1.3.0-rc.4-windows-arm64.zip",
+        "size": 3323841,
+        "uuid": "b78dc254-55f3-49df-a9de-d524270ca729"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.4/SHA256SUMS",
+        "created_at": "2026-11-04T15:00:31+08:00",
+        "id": 146,
+        "name": "SHA256SUMS",
+        "size": 1569,
+        "uuid": "295935e6-8972-4a74-990a-4cdd1cde644d"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.4/SHA256SUMS.sig",
+        "created_at": "2026-11-04T15:00:31+08:00",
+        "id": 147,
+        "name": "SHA256SUMS.sig",
+        "size": 98,
+        "uuid": "16feb534-a6a5-4857-b9e6-19fcebaa827e"
+      }
+    ],
+    "author": {
+      "active": false,
+      "avatar_url": "https://git.zqlhub.com/avatars/ab47aba10026519169bed020a1e753c2",
+      "created": "2026-05-30T17:49:40+08:00",
+      "description": "",
+      "email": "1+zqlan@noreply.git.zqlhub.com",
+      "followers_count": 0,
+      "following_count": 0,
+      "full_name": "",
+      "html_url": "https://git.zqlhub.com/zqlan",
+      "id": 1,
+      "is_admin": false,
+      "language": "",
+      "last_login": "0001-01-01T00:00:00Z",
+      "location": "",
+      "login": "zqlan",
+      "login_name": "",
+      "prohibit_login": false,
+      "restricted": false,
+      "source_id": 0,
+      "starred_repos_count": 0,
+      "username": "zqlan",
+      "visibility": "public",
+      "website": ""
+    },
+    "body": "### Upgrading\n\n- No setting is renamed and no file moves, so a \\`config.json\\` written for\n  \\`1.3.0-rc.3\\` is read as it stands.\n\n### Fixed\n\n- The interface language could not be changed on a first run: an empty account list\n  fails the whole save, and the language rode on it. It now saves on its own, from\n  the file rather than from this run's configuration - which matters, because the\n  first cut of it wrote a password given on the command line into \\`config.json\\`,\n  and that is what this release was cut again to correct.\n- A field the page can already judge says so where it is, and Save says what is\n  wrong instead of failing on the server. Three readings a first round has not\n  filled yet are no longer drawn as dashes.\n- Six and seven lines of explanation under each numeric field are one line, with\n  the rest behind \"why\".\n- The usage block said the settings address was in the log. It is printed to the\n  console on purpose, since a one-time token in a file stays on disk.",
+    "created_at": "2026-11-04T14:48:43+08:00",
+    "draft": false,
+    "html_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/tag/v1.3.0-rc.4",
+    "id": 73,
+    "name": "v1.3.0-rc.4",
+    "prerelease": true,
+    "published_at": "2026-11-04T14:48:43+08:00",
+    "tag_name": "v1.3.0-rc.4",
+    "tarball_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/archive/v1.3.0-rc.4.tar.gz",
+    "target_commitish": "",
+    "upload_url": "https://git.zqlhub.com/api/v1/repos/zqlan/SDAutoLogin/releases/73/assets",
+    "url": "https://git.zqlhub.com/api/v1/repos/zqlan/SDAutoLogin/releases/73",
+    "zipball_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/archive/v1.3.0-rc.4.zip"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.3/sdautologin-1.3.0-0.1.rc.3.aarch64.rpm",
+        "created_at": "2026-11-04T09:12:51+08:00",
+        "id": 117,
+        "name": "sdautologin-1.3.0-0.1.rc.3.aarch64.rpm",
+        "size": 3235333,
+        "uuid": "272ce2af-e92f-4529-992c-fe51d3a9dbcf"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.3/sdautologin-1.3.0-0.1.rc.3.armv7hl.rpm",
+        "created_at": "2026-11-04T09:12:51+08:00",
+        "id": 118,
+        "name": "sdautologin-1.3.0-0.1.rc.3.armv7hl.rpm",
+        "size": 3415245,
+        "uuid": "5473a16f-7b5b-40f5-aa5e-b1080ef8bc9c"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.3/sdautologin-1.3.0-0.1.rc.3.i686.rpm",
+        "created_at": "2026-11-04T09:12:51+08:00",
+        "id": 119,
+        "name": "sdautologin-1.3.0-0.1.rc.3.i686.rpm",
+        "size": 3440067,
+        "uuid": "9f4416ba-f38f-4e00-92fb-c12017fdadaf"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.3/sdautologin-1.3.0-0.1.rc.3.x86_64.rpm",
+        "created_at": "2026-11-04T09:12:51+08:00",
+        "id": 120,
+        "name": "sdautologin-1.3.0-0.1.rc.3.x86_64.rpm",
+        "size": 3551451,
+        "uuid": "df5e3ca3-041d-40a5-809d-857849d50037"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.3/sdautologin-1.3.0rc.3-1-aarch64.pkg.tar.zst",
+        "created_at": "2026-11-04T09:12:51+08:00",
+        "id": 121,
+        "name": "sdautologin-1.3.0rc.3-1-aarch64.pkg.tar.zst",
+        "size": 2644575,
+        "uuid": "40a8a55a-5c69-47b8-bcfd-fc1565200fbd"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.3/sdautologin_1.3.0~rc.3-1_amd64.deb",
+        "created_at": "2026-11-04T09:12:51+08:00",
+        "id": 123,
+        "name": "sdautologin_1.3.0~rc.3-1_amd64.deb",
+        "size": 3558970,
+        "uuid": "7d2be838-81d0-4a10-8ae2-69f340d2990c"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.3/sdautologin_1.3.0~rc.3-1_arm64.deb",
+        "created_at": "2026-11-04T09:12:52+08:00",
+        "id": 124,
+        "name": "sdautologin_1.3.0~rc.3-1_arm64.deb",
+        "size": 3242170,
+        "uuid": "c71a13a2-89ec-468e-8ce6-fd47d67bd610"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.3/sdautologin_1.3.0~rc.3-1_armhf.deb",
+        "created_at": "2026-11-04T09:12:52+08:00",
+        "id": 125,
+        "name": "sdautologin_1.3.0~rc.3-1_armhf.deb",
+        "size": 3416464,
+        "uuid": "a51fe9f3-4bfa-40b2-a500-8c8b2d8c2157"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.3/sdautologin_1.3.0~rc.3-1_i386.deb",
+        "created_at": "2026-11-04T09:12:52+08:00",
+        "id": 126,
+        "name": "sdautologin_1.3.0~rc.3-1_i386.deb",
+        "size": 3444170,
+        "uuid": "037fe8ef-11fb-4fc2-8c4e-1798a7f79a6c"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.3/sdautologin_1.3.0~rc.3-1_mips_24kc.ipk",
+        "created_at": "2026-11-04T09:12:52+08:00",
+        "id": 127,
+        "name": "sdautologin_1.3.0~rc.3-1_mips_24kc.ipk",
+        "size": 3237676,
+        "uuid": "3a7a14bf-5da7-4919-9473-a35dea293449"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.3/sdautologin_1.3.0~rc.3-1_mipsel_24kc.ipk",
+        "created_at": "2026-11-04T09:12:54+08:00",
+        "id": 128,
+        "name": "sdautologin_1.3.0~rc.3-1_mipsel_24kc.ipk",
+        "size": 3226050,
+        "uuid": "2bd396f5-067b-4cd4-92ee-f28586173639"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.3/sdautologin-1.3.0rc.3-1-x86_64.pkg.tar.zst",
+        "created_at": "2026-11-04T09:12:51+08:00",
+        "id": 122,
+        "name": "sdautologin-1.3.0rc.3-1-x86_64.pkg.tar.zst",
+        "size": 2958825,
+        "uuid": "d5327a7c-22fa-435e-8c70-755159a7cd05"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.3/SDAutoLogin-1.3.0-rc.3-windows-386.zip",
+        "created_at": "2026-11-04T09:12:50+08:00",
+        "id": 114,
+        "name": "SDAutoLogin-1.3.0-rc.3-windows-386.zip",
+        "size": 3617232,
+        "uuid": "00acb375-cebd-4912-888b-a533a1c46fc6"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.3/SDAutoLogin-1.3.0-rc.3-windows-amd64.zip",
+        "created_at": "2026-11-04T09:12:50+08:00",
+        "id": 115,
+        "name": "SDAutoLogin-1.3.0-rc.3-windows-amd64.zip",
+        "size": 3694959,
+        "uuid": "6c840a01-3bb2-494c-9b39-a4eecfca199a"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.3/SDAutoLogin-1.3.0-rc.3-windows-arm64.zip",
+        "created_at": "2026-11-04T09:12:51+08:00",
+        "id": 116,
+        "name": "SDAutoLogin-1.3.0-rc.3-windows-arm64.zip",
+        "size": 3319589,
+        "uuid": "ba4a53f3-a89c-4ac6-b6ba-a95afdd25190"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.3/SHA256SUMS",
+        "created_at": "2026-11-04T09:12:54+08:00",
+        "id": 129,
+        "name": "SHA256SUMS",
+        "size": 1569,
+        "uuid": "87438b15-5c59-4e24-b662-c5469ca3ac3a"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-rc.3/SHA256SUMS.sig",
+        "created_at": "2026-11-04T09:12:54+08:00",
+        "id": 130,
+        "name": "SHA256SUMS.sig",
+        "size": 98,
+        "uuid": "73c9a93c-2d07-4b74-8dd8-3cd7e1814bba"
+      }
+    ],
+    "author": {
+      "active": false,
+      "avatar_url": "https://git.zqlhub.com/avatars/ab47aba10026519169bed020a1e753c2",
+      "created": "2026-05-30T17:49:40+08:00",
+      "description": "",
+      "email": "1+zqlan@noreply.git.zqlhub.com",
+      "followers_count": 0,
+      "following_count": 0,
+      "full_name": "",
+      "html_url": "https://git.zqlhub.com/zqlan",
+      "id": 1,
+      "is_admin": false,
+      "language": "",
+      "last_login": "0001-01-01T00:00:00Z",
+      "location": "",
+      "login": "zqlan",
+      "login_name": "",
+      "prohibit_login": false,
+      "restricted": false,
+      "source_id": 0,
+      "starred_repos_count": 0,
+      "username": "zqlan",
+      "visibility": "public",
+      "website": ""
+    },
+    "body": "### Upgrading\n\n- No setting is renamed and no file moves, so a `config.json` written for\n  `1.3.0-rc.2` is read as it stands.\n- Nothing the program does changed in this candidate: what changed is the checking\n  around it, so this is the release `1.3.0-rc.2` would have been.\n\n### Fixed\n\n- The Windows tests had never run: the job that runs them spent its whole budget\n  installing Wine, and once that was repaired it turned out that a test here read\n  a source file beside it and the runner started it from one directory for every\n  package. Both are fixed, and the suite now passes under Wine.\n- Ten tests about the away half read this machine's own interfaces, so what they\n  asserted depended on the host; they answer both questions from the test now.\n  Two assumptions of the suite itself also go: an uid of -1 neighbours root on\n  Windows, and a file still open cannot be removed there.",
+    "created_at": "2026-11-04T09:01:26+08:00",
+    "draft": false,
+    "html_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/tag/v1.3.0-rc.3",
+    "id": 72,
+    "name": "v1.3.0-rc.3",
+    "prerelease": true,
+    "published_at": "2026-11-04T09:01:26+08:00",
+    "tag_name": "v1.3.0-rc.3",
+    "tarball_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/archive/v1.3.0-rc.3.tar.gz",
+    "target_commitish": "",
+    "upload_url": "https://git.zqlhub.com/api/v1/repos/zqlan/SDAutoLogin/releases/72/assets",
+    "url": "https://git.zqlhub.com/api/v1/repos/zqlan/SDAutoLogin/releases/72",
+    "zipball_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/archive/v1.3.0-rc.3.zip"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.2/sdautologin-1.3.0-0.1.alpha.2.aarch64.rpm",
+        "created_at": "2026-10-13T11:18:57+08:00",
+        "id": 102,
+        "name": "sdautologin-1.3.0-0.1.alpha.2.aarch64.rpm",
+        "size": 3046909,
+        "uuid": "3c3134be-668c-4dc2-9fc8-62eb57b65fd0"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.2/sdautologin-1.3.0-0.1.alpha.2.armv7hl.rpm",
+        "created_at": "2026-10-13T11:18:57+08:00",
+        "id": 103,
+        "name": "sdautologin-1.3.0-0.1.alpha.2.armv7hl.rpm",
+        "size": 3220678,
+        "uuid": "1229e3e4-98ec-4422-9334-41c1d32718fe"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.2/sdautologin-1.3.0-0.1.alpha.2.i686.rpm",
+        "created_at": "2026-10-13T11:18:57+08:00",
+        "id": 104,
+        "name": "sdautologin-1.3.0-0.1.alpha.2.i686.rpm",
+        "size": 3250647,
+        "uuid": "fec5a21a-2917-40a5-8ee4-4a78a55a5121"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.2/sdautologin-1.3.0-0.1.alpha.2.x86_64.rpm",
+        "created_at": "2026-10-13T11:18:58+08:00",
+        "id": 105,
+        "name": "sdautologin-1.3.0-0.1.alpha.2.x86_64.rpm",
+        "size": 3349104,
+        "uuid": "e619eccb-9f84-47ed-afa3-6c55ecdeb09f"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.2/sdautologin-1.3.0alpha.2-1-aarch64.pkg.tar.zst",
+        "created_at": "2026-10-13T11:18:58+08:00",
+        "id": 106,
+        "name": "sdautologin-1.3.0alpha.2-1-aarch64.pkg.tar.zst",
+        "size": 2493868,
+        "uuid": "2ebf968a-0dad-49e0-a25a-1cb2ace31c59"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.2/sdautologin_1.3.0~alpha.2-1_amd64.deb",
+        "created_at": "2026-10-13T11:18:58+08:00",
+        "id": 108,
+        "name": "sdautologin_1.3.0~alpha.2-1_amd64.deb",
+        "size": 3354130,
+        "uuid": "8576935d-36f3-4b4e-9e1b-b2ac2ce85537"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.2/sdautologin_1.3.0~alpha.2-1_arm64.deb",
+        "created_at": "2026-10-13T11:18:58+08:00",
+        "id": 109,
+        "name": "sdautologin_1.3.0~alpha.2-1_arm64.deb",
+        "size": 3050410,
+        "uuid": "0e9202fb-596a-48a3-b66d-95236bdf339f"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.2/sdautologin_1.3.0~alpha.2-1_armhf.deb",
+        "created_at": "2026-10-13T11:18:58+08:00",
+        "id": 110,
+        "name": "sdautologin_1.3.0~alpha.2-1_armhf.deb",
+        "size": 3223112,
+        "uuid": "31177b63-340e-4a0e-9512-66ae53b71368"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.2/sdautologin_1.3.0~alpha.2-1_i386.deb",
+        "created_at": "2026-10-13T11:18:58+08:00",
+        "id": 111,
+        "name": "sdautologin_1.3.0~alpha.2-1_i386.deb",
+        "size": 3252948,
+        "uuid": "1a3f3400-31d4-4026-a57b-821684789fb4"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.2/sdautologin_1.3.0~alpha.2-1_mips_24kc.ipk",
+        "created_at": "2026-10-13T11:18:58+08:00",
+        "id": 112,
+        "name": "sdautologin_1.3.0~alpha.2-1_mips_24kc.ipk",
+        "size": 3068080,
+        "uuid": "98a4563d-a019-4ea3-b08d-a00f2b984a53"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.2/sdautologin_1.3.0~alpha.2-1_mipsel_24kc.ipk",
+        "created_at": "2026-10-13T11:18:59+08:00",
+        "id": 113,
+        "name": "sdautologin_1.3.0~alpha.2-1_mipsel_24kc.ipk",
+        "size": 3055532,
+        "uuid": "9ac1531c-35b3-4392-a94b-2c109fcde625"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.2/sdautologin-1.3.0alpha.2-1-x86_64.pkg.tar.zst",
+        "created_at": "2026-10-13T11:18:58+08:00",
+        "id": 107,
+        "name": "sdautologin-1.3.0alpha.2-1-x86_64.pkg.tar.zst",
+        "size": 2793814,
+        "uuid": "722fdb54-8dd9-49d3-a71f-1b3aaeda1565"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.2/SDAutoLogin-1.3.0-alpha.2-windows-386.zip",
+        "created_at": "2026-10-13T11:18:57+08:00",
+        "id": 97,
+        "name": "SDAutoLogin-1.3.0-alpha.2-windows-386.zip",
+        "size": 3431637,
+        "uuid": "6509a7d6-9314-45bd-93e4-aeb9393f2fdb"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.2/SDAutoLogin-1.3.0-alpha.2-windows-amd64.zip",
+        "created_at": "2026-10-13T11:18:57+08:00",
+        "id": 98,
+        "name": "SDAutoLogin-1.3.0-alpha.2-windows-amd64.zip",
+        "size": 3498861,
+        "uuid": "39312b32-987b-4232-9482-0161bb6baeac"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.2/SDAutoLogin-1.3.0-alpha.2-windows-arm64.zip",
+        "created_at": "2026-10-13T11:18:57+08:00",
+        "id": 99,
+        "name": "SDAutoLogin-1.3.0-alpha.2-windows-arm64.zip",
+        "size": 3140609,
+        "uuid": "cd6d5264-4a28-41dd-bf22-9f721cf699f6"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.2/SHA256SUMS",
+        "created_at": "2026-10-13T11:18:57+08:00",
+        "id": 100,
+        "name": "SHA256SUMS",
+        "size": 1614,
+        "uuid": "d73bdd5d-6403-4a4f-bbe8-d5dad411dedf"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.2/SHA256SUMS.sig",
+        "created_at": "2026-10-13T11:18:57+08:00",
+        "id": 101,
+        "name": "SHA256SUMS.sig",
+        "size": 98,
+        "uuid": "091aa653-5dfd-4bfd-9793-d119a7c4a00f"
+      }
+    ],
+    "author": {
+      "active": false,
+      "avatar_url": "https://git.zqlhub.com/avatars/ab47aba10026519169bed020a1e753c2",
+      "created": "2026-05-30T17:49:40+08:00",
+      "description": "",
+      "email": "1+zqlan@noreply.git.zqlhub.com",
+      "followers_count": 0,
+      "following_count": 0,
+      "full_name": "",
+      "html_url": "https://git.zqlhub.com/zqlan",
+      "id": 1,
+      "is_admin": false,
+      "language": "",
+      "last_login": "0001-01-01T00:00:00Z",
+      "location": "",
+      "login": "zqlan",
+      "login_name": "",
+      "prohibit_login": false,
+      "restricted": false,
+      "source_id": 0,
+      "starred_repos_count": 0,
+      "username": "zqlan",
+      "visibility": "public",
+      "website": ""
+    },
+    "body": "### A newer release\n\nThe program can look for a newer release of itself and, on Windows, replace\nitself with it. Both settings default to the value that changes nothing.\n\n- `checkForUpdates` is `false` unless it is turned on, and `updateChannel` is\n  `stable`, which passes over every release labelled a pre-release. Both are on\n  the settings page.\n- A check writes what it found to the log. A copy that can write the folder it\n  runs from, and that no package manager put there, replaces itself; one from a\n  package or an image reports the release and names the package manager as the\n  thing that updates it. The Linux service cannot write the file it runs from.\n- Nothing is installed unless the release is signed. `SHA256SUMS` is signed with\n  ed25519, and the signature is checked against a key compiled into the program;\n  the digest of the archive comes out of that verified list. Nothing is written\n  over the program before both hold.\n- A build with no signing key compiled in reports the release and installs\n  nothing, and says so in the log.\n- A release page that cannot be reached is a line in the log: the login check is\n  not affected.\n\nAn existing configuration needs nothing done to it.\n\n### Upgrading\n\n- This is a pre-release, so the `stable` channel passes over it. Turn on\n  `checkForUpdates` and set `updateChannel` to `prerelease`, or install it by\n  hand. The project's current release stays v1.2.0.\n- No earlier release can move to this one, because none of them can look for a\n  newer release at all. Install this one by hand, and later releases can be\n  installed over it.\n- This is the first release signed with a key, so it is the first one a later\n  release can be verified against. A release signed with any other key is\n  refused.\n\n### Defects\n\n- A login that timed out or could not be sent wrote the password into the log,\n  the settings page and the notification: the error the transport makes repeats\n  the address the request went to, and the password is in that address.\n- A portal that answered without saying anything usable about the client was\n  reported as an error. The session is neither known up nor known down, so the\n  state is its own now and the tray no longer paints it red.\n- The log measured the offline time from the last reading that found the session\n  online, so every round whose answer could not be read claimed an outage that\n  never happened, and the round that found the session again announced one.",
+    "created_at": "2026-10-13T11:08:51+08:00",
+    "draft": false,
+    "html_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/tag/v1.3.0-alpha.2",
+    "id": 68,
+    "name": "v1.3.0-alpha.2",
+    "prerelease": true,
+    "published_at": "2026-10-13T11:08:51+08:00",
+    "tag_name": "v1.3.0-alpha.2",
+    "tarball_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/archive/v1.3.0-alpha.2.tar.gz",
+    "target_commitish": "",
+    "upload_url": "https://git.zqlhub.com/api/v1/repos/zqlan/SDAutoLogin/releases/68/assets",
+    "url": "https://git.zqlhub.com/api/v1/repos/zqlan/SDAutoLogin/releases/68",
+    "zipball_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/archive/v1.3.0-alpha.2.zip"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.1/sdautologin-1.3.0-0.1.alpha.1.aarch64.rpm",
+        "created_at": "2026-10-08T08:51:07+08:00",
+        "id": 85,
+        "name": "sdautologin-1.3.0-0.1.alpha.1.aarch64.rpm",
+        "size": 2955508,
+        "uuid": "f45e0089-9741-4d1e-a6da-f16e904605c9"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.1/sdautologin-1.3.0-0.1.alpha.1.armv7hl.rpm",
+        "created_at": "2026-10-08T08:51:08+08:00",
+        "id": 86,
+        "name": "sdautologin-1.3.0-0.1.alpha.1.armv7hl.rpm",
+        "size": 3125190,
+        "uuid": "49542fed-7dbf-4d61-a644-16f53ced9ed0"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.1/sdautologin-1.3.0-0.1.alpha.1.i686.rpm",
+        "created_at": "2026-10-08T08:51:08+08:00",
+        "id": 87,
+        "name": "sdautologin-1.3.0-0.1.alpha.1.i686.rpm",
+        "size": 3152412,
+        "uuid": "945c1e8e-6b11-405a-9a03-0ece1a1b114e"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.1/sdautologin-1.3.0-0.1.alpha.1.x86_64.rpm",
+        "created_at": "2026-10-08T08:51:08+08:00",
+        "id": 88,
+        "name": "sdautologin-1.3.0-0.1.alpha.1.x86_64.rpm",
+        "size": 3245415,
+        "uuid": "af0051f9-d521-4b98-98a9-62136d36f9af"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.1/sdautologin-1.3.0alpha.1-1-aarch64.pkg.tar.zst",
+        "created_at": "2026-10-08T08:51:08+08:00",
+        "id": 89,
+        "name": "sdautologin-1.3.0alpha.1-1-aarch64.pkg.tar.zst",
+        "size": 2423551,
+        "uuid": "6da01d0c-4a97-4089-a071-310e5011191f"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.1/sdautologin_1.3.0~alpha.1-1_amd64.deb",
+        "created_at": "2026-10-08T08:51:08+08:00",
+        "id": 91,
+        "name": "sdautologin_1.3.0~alpha.1-1_amd64.deb",
+        "size": 3251512,
+        "uuid": "ab78f592-8810-491b-9458-2f354abe8872"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.1/sdautologin_1.3.0~alpha.1-1_arm64.deb",
+        "created_at": "2026-10-08T08:51:08+08:00",
+        "id": 92,
+        "name": "sdautologin_1.3.0~alpha.1-1_arm64.deb",
+        "size": 2958880,
+        "uuid": "a28888b2-5db6-4d68-8745-cc27e60154b1"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.1/sdautologin_1.3.0~alpha.1-1_armhf.deb",
+        "created_at": "2026-10-08T08:51:08+08:00",
+        "id": 93,
+        "name": "sdautologin_1.3.0~alpha.1-1_armhf.deb",
+        "size": 3126888,
+        "uuid": "c88f9013-bf7f-451e-882a-593eca936d39"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.1/sdautologin_1.3.0~alpha.1-1_i386.deb",
+        "created_at": "2026-10-08T08:51:09+08:00",
+        "id": 94,
+        "name": "sdautologin_1.3.0~alpha.1-1_i386.deb",
+        "size": 3155376,
+        "uuid": "4d58e52f-ce61-42a6-bac8-eb0918a42daa"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.1/sdautologin_1.3.0~alpha.1-1_mips_24kc.ipk",
+        "created_at": "2026-10-08T08:51:09+08:00",
+        "id": 95,
+        "name": "sdautologin_1.3.0~alpha.1-1_mips_24kc.ipk",
+        "size": 2975162,
+        "uuid": "9136a6f2-daa5-4b1e-8c83-959aca89f5a1"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.1/sdautologin_1.3.0~alpha.1-1_mipsel_24kc.ipk",
+        "created_at": "2026-10-08T08:51:09+08:00",
+        "id": 96,
+        "name": "sdautologin_1.3.0~alpha.1-1_mipsel_24kc.ipk",
+        "size": 2966870,
+        "uuid": "34f7cdd7-b641-4515-8dc2-edf3a4d6f773"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.1/sdautologin-1.3.0alpha.1-1-x86_64.pkg.tar.zst",
+        "created_at": "2026-10-08T08:51:08+08:00",
+        "id": 90,
+        "name": "sdautologin-1.3.0alpha.1-1-x86_64.pkg.tar.zst",
+        "size": 2711109,
+        "uuid": "2be3618c-1279-4e2c-8445-c24c8d3683c8"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.1/SDAutoLogin-1.3.0-alpha.1-windows-386.zip",
+        "created_at": "2026-10-08T08:51:07+08:00",
+        "id": 81,
+        "name": "SDAutoLogin-1.3.0-alpha.1-windows-386.zip",
+        "size": 3328119,
+        "uuid": "567c13f8-a736-4951-96cd-ae98ee7abc84"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.1/SDAutoLogin-1.3.0-alpha.1-windows-amd64.zip",
+        "created_at": "2026-10-08T08:51:07+08:00",
+        "id": 82,
+        "name": "SDAutoLogin-1.3.0-alpha.1-windows-amd64.zip",
+        "size": 3391102,
+        "uuid": "71a67bfb-a085-4f7a-81a7-67c9c4087d55"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.1/SDAutoLogin-1.3.0-alpha.1-windows-arm64.zip",
+        "created_at": "2026-10-08T08:51:07+08:00",
+        "id": 83,
+        "name": "SDAutoLogin-1.3.0-alpha.1-windows-arm64.zip",
+        "size": 3045977,
+        "uuid": "6e3e70ae-a961-4c60-9028-e2b70b7d4ea5"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.3.0-alpha.1/SHA256SUMS",
+        "created_at": "2026-10-08T08:51:07+08:00",
+        "id": 84,
+        "name": "SHA256SUMS",
+        "size": 1614,
+        "uuid": "f5b5d132-8f7a-4902-b881-a466cad896cf"
+      }
+    ],
+    "author": {
+      "active": false,
+      "avatar_url": "https://git.zqlhub.com/avatars/ab47aba10026519169bed020a1e753c2",
+      "created": "2026-05-30T17:49:40+08:00",
+      "description": "",
+      "email": "1+zqlan@noreply.git.zqlhub.com",
+      "followers_count": 0,
+      "following_count": 0,
+      "full_name": "",
+      "html_url": "https://git.zqlhub.com/zqlan",
+      "id": 1,
+      "is_admin": false,
+      "language": "",
+      "last_login": "0001-01-01T00:00:00Z",
+      "location": "",
+      "login": "zqlan",
+      "login_name": "",
+      "prohibit_login": false,
+      "restricted": false,
+      "source_id": 0,
+      "starred_repos_count": 0,
+      "username": "zqlan",
+      "visibility": "public",
+      "website": ""
+    },
+    "body": "The first pre-release: the new work can be tried before it becomes the release\neveryone gets.\n\n### The password file\n\nA configuration can name a file the passwords are read from, so they need not\nbe in `config.json`.\n\n- `passwordFile` names the file, and `--password-file=PATH` names one for a\n  single run. A systemd unit can hand the same file over as a credential.\n- A file with no colon on any line holds one password, for the first entry of\n  the login list.\n- A file with a colon holds one `account:password` per line, split on the first\n  colon, filling the entries it names. An entry it does not name keeps its\n  password in `config.json`.\n- A name no entry uses is reported in the log.\n- What the file gives is never written back. `--save` writes the path down.\n- The settings page has a field for the path, and a card whose password comes\n  from it names the file and closes its password field.\n\n### Defects\n\n- The portal's reply is masked before the log or the settings page sees it, so\n  a portal or a proxy that echoes the login request cannot put the password\n  there.\n- A save stops the check loop and waits for it. Two saves at once could leave\n  two loops, or lose the later one.\n- Saving creates the settings directory, so a fresh OpenWrt install starts. It\n  failed on a missing `/etc/sdautologin`, and procd gave up after five\n  restarts.\n- A timeout while the session is moved onto its preferred service type is\n  retried on the next check. The program reported it as a portal refusal, and a\n  refusal waits an hour.\n- A login the portal accepted and has not listed yet is unconfirmed, not a\n  failure. It counted toward the failure streak, and the recovery that followed\n  never happened.\n- `--save config` keeps the password it was given, and the wizard no longer\n  reports success over a configuration that cannot sign in.\n- The wizard takes the password without echoing it to the terminal.\n- The settings page reports a refused save, and asks before a reload discards\n  unsaved edits.\n- A check that fails raises one notification per outage, with a reminder every\n  five minutes. It raised one every fifteen seconds.\n- A program installed on the system path keeps its settings in the per-user\n  directory, not in `/usr/bin`.\n- The service and a copy started by hand take the same instance lock and find\n  the same socket, so two copies do not run at once.\n- The OpenWrt configuration can hold the password; it is `0600` now, and a\n  named password file wins over the `password` option.\n- Answers 9 and 10 are about a logout the program never performs, and no longer\n  drop an account from the rotation for ten minutes.\n\n### The log and the reload\n\n- `--quiet` leaves out the per-check detail and keeps the lines that report a\n  change of state. A check every fifteen seconds filled a router's log ring\n  within the hour.\n- `SIGHUP` re-reads `config.json` and restarts the check loop without stopping\n  the program. The systemd units carry `ExecReload`, so `systemctl reload\n  sdautologin` applies an edited file.\n- The OpenWrt package passes `--quiet` by default.\n\n### Upgrading\n\n- This release is marked as a pre-release, so it has to be opted into. The\n  project's current release stays v1.2.0.\n- An existing configuration needs nothing done to it. `password` in\n  `config.json` is still read, and a run that names no password file behaves as\n  before.\n- The program does not create a password file. Keep it `0600`; it is read and\n  never written back.",
+    "created_at": "2026-10-08T08:39:58+08:00",
+    "draft": false,
+    "html_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/tag/v1.3.0-alpha.1",
+    "id": 50,
+    "name": "v1.3.0-alpha.1",
+    "prerelease": true,
+    "published_at": "2026-10-08T08:39:58+08:00",
+    "tag_name": "v1.3.0-alpha.1",
+    "tarball_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/archive/v1.3.0-alpha.1.tar.gz",
+    "target_commitish": "",
+    "upload_url": "https://git.zqlhub.com/api/v1/repos/zqlan/SDAutoLogin/releases/50/assets",
+    "url": "https://git.zqlhub.com/api/v1/repos/zqlan/SDAutoLogin/releases/50",
+    "zipball_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/archive/v1.3.0-alpha.1.zip"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.2.0/sdautologin-1.2.0-1-aarch64.pkg.tar.zst",
+        "created_at": "2026-10-06T23:15:50+08:00",
+        "id": 69,
+        "name": "sdautologin-1.2.0-1-aarch64.pkg.tar.zst",
+        "size": 2413939,
+        "uuid": "8f314f45-9ef4-4aeb-9600-ed3b8ab7f1df"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.2.0/sdautologin-1.2.0-1.aarch64.rpm",
+        "created_at": "2026-10-06T23:15:50+08:00",
+        "id": 71,
+        "name": "sdautologin-1.2.0-1.aarch64.rpm",
+        "size": 2945051,
+        "uuid": "a8834d22-9aae-4535-9713-5c29688b8260"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.2.0/sdautologin_1.2.0-1_amd64.deb",
+        "created_at": "2026-10-06T23:15:50+08:00",
+        "id": 75,
+        "name": "sdautologin_1.2.0-1_amd64.deb",
+        "size": 3239966,
+        "uuid": "c68ae665-ba57-4fe4-945d-b7680b678b7d"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.2.0/sdautologin_1.2.0-1_arm64.deb",
+        "created_at": "2026-10-06T23:15:51+08:00",
+        "id": 76,
+        "name": "sdautologin_1.2.0-1_arm64.deb",
+        "size": 2949324,
+        "uuid": "f9eaf3f8-6510-44ff-9bc4-2069ddcef191"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.2.0/sdautologin_1.2.0-1_armhf.deb",
+        "created_at": "2026-10-06T23:15:51+08:00",
+        "id": 77,
+        "name": "sdautologin_1.2.0-1_armhf.deb",
+        "size": 3116448,
+        "uuid": "0a3b95b3-4ad9-40fa-b0b4-87ed3ea5f599"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.2.0/sdautologin-1.2.0-1.armv7hl.rpm",
+        "created_at": "2026-10-06T23:15:50+08:00",
+        "id": 72,
+        "name": "sdautologin-1.2.0-1.armv7hl.rpm",
+        "size": 3114694,
+        "uuid": "943228be-9c89-4f8f-8fd2-c767074e9e77"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.2.0/sdautologin_1.2.0-1_i386.deb",
+        "created_at": "2026-10-06T23:15:51+08:00",
+        "id": 78,
+        "name": "sdautologin_1.2.0-1_i386.deb",
+        "size": 3144086,
+        "uuid": "ca33ea21-f50f-4f56-b4a5-19607b8d09d0"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.2.0/sdautologin-1.2.0-1.i686.rpm",
+        "created_at": "2026-10-06T23:15:50+08:00",
+        "id": 73,
+        "name": "sdautologin-1.2.0-1.i686.rpm",
+        "size": 3142424,
+        "uuid": "5e25b743-6412-4ea6-8287-9d2a0c41ec22"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.2.0/sdautologin_1.2.0-1_mips_24kc.ipk",
+        "created_at": "2026-10-06T23:15:51+08:00",
+        "id": 79,
+        "name": "sdautologin_1.2.0-1_mips_24kc.ipk",
+        "size": 2957164,
+        "uuid": "89884a24-93e5-408e-a83f-3789f9b29deb"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.2.0/sdautologin_1.2.0-1_mipsel_24kc.ipk",
+        "created_at": "2026-10-06T23:15:51+08:00",
+        "id": 80,
+        "name": "sdautologin_1.2.0-1_mipsel_24kc.ipk",
+        "size": 2945904,
+        "uuid": "0e3a130a-bade-4691-90e2-906b85fffb93"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.2.0/sdautologin-1.2.0-1-x86_64.pkg.tar.zst",
+        "created_at": "2026-10-06T23:15:50+08:00",
+        "id": 70,
+        "name": "sdautologin-1.2.0-1-x86_64.pkg.tar.zst",
+        "size": 2702641,
+        "uuid": "4231e97d-7a58-4e36-bfcf-0dec2bba412f"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.2.0/sdautologin-1.2.0-1.x86_64.rpm",
+        "created_at": "2026-10-06T23:15:50+08:00",
+        "id": 74,
+        "name": "sdautologin-1.2.0-1.x86_64.rpm",
+        "size": 3233994,
+        "uuid": "f9a6ed43-14fc-4948-9b7a-3dd2a2fa1b7f"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.2.0/SDAutoLogin-1.2.0-windows-386.zip",
+        "created_at": "2026-10-06T23:15:49+08:00",
+        "id": 65,
+        "name": "SDAutoLogin-1.2.0-windows-386.zip",
+        "size": 3317493,
+        "uuid": "fbd49c7a-965f-4dec-907d-acbb23ffec6e"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.2.0/SDAutoLogin-1.2.0-windows-amd64.zip",
+        "created_at": "2026-10-06T23:15:49+08:00",
+        "id": 66,
+        "name": "SDAutoLogin-1.2.0-windows-amd64.zip",
+        "size": 3381106,
+        "uuid": "ccda1270-dbbc-4c85-adc8-60349f32316f"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.2.0/SDAutoLogin-1.2.0-windows-arm64.zip",
+        "created_at": "2026-10-06T23:15:49+08:00",
+        "id": 67,
+        "name": "SDAutoLogin-1.2.0-windows-arm64.zip",
+        "size": 3037786,
+        "uuid": "3f093f95-fc5d-4760-9d24-e6ccc51a3c38"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/download/v1.2.0/SHA256SUMS",
+        "created_at": "2026-10-06T23:15:49+08:00",
+        "id": 68,
+        "name": "SHA256SUMS",
+        "size": 1488,
+        "uuid": "010bf6ae-09b3-4a12-a61b-514b5cf99076"
+      }
+    ],
+    "author": {
+      "active": false,
+      "avatar_url": "https://git.zqlhub.com/avatars/ab47aba10026519169bed020a1e753c2",
+      "created": "2026-05-30T17:49:40+08:00",
+      "description": "",
+      "email": "1+zqlan@noreply.git.zqlhub.com",
+      "followers_count": 0,
+      "following_count": 0,
+      "full_name": "",
+      "html_url": "https://git.zqlhub.com/zqlan",
+      "id": 1,
+      "is_admin": false,
+      "language": "",
+      "last_login": "0001-01-01T00:00:00Z",
+      "location": "",
+      "login": "zqlan",
+      "login_name": "",
+      "prohibit_login": false,
+      "restricted": false,
+      "source_id": 0,
+      "starred_repos_count": 0,
+      "username": "zqlan",
+      "visibility": "public",
+      "website": ""
+    },
+    "body": "### The mark\n\nThe icon was a blue rounded badge. A university says who it is with a seal, so now\nit is one: two rings around a roundel, padlock inside. Nothing of any real emblem\nis copied — the rings and the padlock come out of primitives, there is no\nlettering, and the crimson is only roughly a university red.\n\n- Outer ring in a darker tone of the accent, a gap, the disc in the accent, the\n  padlock knocked out in white; proportions held to the 16 px tray icon, which is\n  the size that decides whether a mark works at all.\n- Fixed colour is a deep crimson under an ink ring, and the tray tints the same\n  mark by session state. Being offline no longer shares a colour with being signed\n  in, and the moment before the first check answers has a grey of its own.\n- The settings page takes the crimson as its accent too — as it is in the light\n  palette, brightened in the dark one, since a crimson that carries white text\n  cannot be read as text on a dark surface.\n- The artwork stays generated: `go run ./tools/build icon` redraws the Windows\n  icon and `resources` rebuilds the resource files from it.\n\n### The page\n\nThe settings page was a form with a skin on it: warm grey, a crimson rule across\nthe top, cards with shadows, one column of fields pinned to 1040 px. It is an\napplication now — a sidebar naming its three parts, a header and a strip of\nreadings across the top, and a content column that fills the window.\n\n- Fields flow into one, two or three columns as the window has room; each field is\n  a label with its control under it, which is what makes that possible. One\n  breakpoint is left, and only where the sidebar has to become a strip.\n- Grey page, white panels, hairlines between them, and the crimson spent only on\n  the primary action, links, focus rings and the current sidebar entry. The top\n  rule, the tick before every section title and the coloured pill tabs are gone: a\n  control panel is read by its numbers.\n- Attention is said with size and weight instead of more colour: four text sizes,\n  and a field and a button are both 32 px tall so they line up on a row.\n- General is two columns — the accounts, which are a list and want the width,\n  beside the two panels of settings.\n- Every button keeps its box. Secondary ones drawn as bare words left the test\n  buttons reading like part of the sentence they sat in.\n- The header pill says what the session is doing and who it is doing it as:\n  \"online · 23D001 (China Mobile)\", taken from the entry in use.\n- The action bar is the end of the form rather than a bar floating over it, so a\n  panel that has been saved is not covered by the buttons that saved it.\n- Small misses are in as well: placeholder and selected text take colours from the\n  palette, the scrollbars are thin and tinted, a long path wraps inside its field,\n  and a system that asks for less motion gets none.\n- The first-run wizard can be left for later: a second button closes it onto the\n  settings page behind it. Finishing it closes as soon as the server has taken what\n  was typed, and no step saves on its own any more.\n\n### The service type a session is on\n\nA session that was already up when the program started — signed in by hand, or by\nan earlier run with another order — was left where it was, so the order of an\nentry's service types was a wish rather than what happened, on exactly the machine\nthat had been set up by hand.\n\n- Such a session is signed in again as the first service type of its entry. The\n  portal keeps one session per client address, so a login that replaces it is the\n  only way onto another type. Turning the option off leaves the session alone, and\n  so does automatic login being off, since moving a session is a sign-in like any\n  other.\n- Moving is best effort and never a failure: the session is left as it was, the\n  entry is not taken out of the running for it (the account was not what was\n  refused), and the move is asked about again an hour later — a login every check\n  against a session the portal is happy with is not worth it. A new session or a\n  save starts the wait over.\n- A refusal is said where the session is, not only in the log: the portal's own\n  answer on the card of the account in use (\"this IP is already online\", not a\n  ret_code), \"needs attention\" on the header pill and the strip of readings, and a\n  line in the tray tooltip plus one balloon tip when it arrives. The wording says\n  what to do about it, since the program has stopped trying.\n- That card signs the session in again as any of the other service types the entry\n  lists, not only the first one. Once a refusal has been reported it also offers\n  the portal's own page in a browser: a portal that refuses any second sign-in\n  while a session is up has to be answered there, by signing the session out. The\n  address is the configured portal home page, never one the page asks for.\n- Which service type a session is on comes from the account the portal echoes,\n  which is the account the login was submitted with. An account with no suffix used\n  to be read as the entry's first service type, which named a campus-network\n  session \"China Mobile\" on the page.\n\n### The password\n\nUnattended login needs a password the program can read by itself, so it sits in\n`config.json` in clear text. What can be done is to close the other places it\nappears.\n\n- The settings page writes that field and never reads it: it is told whether a\n  password is stored, never the value. Saving with the field empty keeps the stored\n  one; an entry with nothing to keep — new, or renamed — is asked for a password.\n- The file is kept to its owner: written `0600`, and a file an older version or a\n  copy left group- or world-readable is tightened at startup, with a log line\n  saying what was found and what was done. Windows has no mode bits, so there the\n  file gets an access list naming only the account the program runs as.\n- The password does not have to be in the file at all. `--password-file=PATH` reads\n  the first line of a file, and a systemd unit can hand it over as a credential\n  (`LoadCredential=password:/path`), which the program picks up from\n  `$CREDENTIALS_DIRECTORY/password` on its own — a command line is in the process\n  list of every user on the machine.\n\n### Continuous integration\n\nCI runs on a tag now, and nothing else. Every push used to build the program, pack\nall four formats and verify them by packing a second time, which is a lot of the\nrunner's time for a change that is often one line of prose. A branch is checked\nfrom the checkout with the same tasks: `go run ./tools/build test`, `packages`,\n`verify`.\n\n- What a release says is read out of `CHANGELOG.md`: the section for the tag becomes\n  its body, and a tag with no section is refused rather than published with nothing\n  to read.\n- The wiki is written from the repository on every release. The manual and the\n  changelog are copied into it with their relative links pointed at the repository,\n  which is what a page outside it can resolve, and the landing page and the sidebar\n  come from `docs/wiki/`.\n\n### Defects\n\nA pass over the ways the program can fail, rather than over what it does, turned up\na set of faults that had been shipping.\n\n- A login the portal accepted is no longer reported as failed. The login endpoint\n  and the online list are written a moment apart, so the session is read back over\n  the following second and a half now, and a portal that cannot be read at all is\n  told apart from one that says the client is not signed in — the first leaves the\n  state at \"signing in\" for the next check to settle.\n- The account the command line writes always has a service type.\n  `--account=user:pass` and `--username` without `--isp` both left the entry with\n  none, which made `run` refuse to start with \"no account configured\" and crashed\n  the program on a machine whose session was already online.\n- Stopping the check loop waits for it to finish, so saving the settings cannot\n  leave two loops talking to the portal at once, one of them with the old passwords\n  and the new endpoints.\n- The log no longer gives up quietly: a rotation it cannot do is reported once\n  instead of being retried for every single line, and a log file that cannot be\n  opened at all is no longer claimed by the About tab, the log tail and \"open log\".\n- The page's first run works: the wizard's account goes into the list before the\n  save that sends it, and a refused save is shown inside the wizard. On a fresh\n  installation the button did nothing at all.\n- A password typed into a card stays in it when the card is rebuilt — a drag, a new\n  entry, a language change, a refused save — and the stored password is still never\n  sent to the page.\n- A dropped account keeps its place: the order is read back out of the page rather\n  than through the position each card came from, which applied the move a second\n  time.\n- The shortcuts are held to the rules of the commands they stand for: `-cli --json`\n  used to start the background mode with the option dropped, where `run --json` is\n  a usage error.\n- A background run asks nothing on stdin, so `run --settings` with no account brings\n  up the page rather than a wizard nobody is there to answer, and `config` reports a\n  failed save with a non-zero status instead of success.\n- The message the portal sends back is cut to length before it reaches the log and\n  the page, and `login` masks the credentials in the raw reply it prints.\n- On Linux the tray runs without an icon when there is no session bus to put one on,\n  rather than starting and waiting for a quit that nothing can ask for. A tray whose\n  icon cannot be made at all hands the run to the background mode on the settings\n  server it had already built, so the page stays the way in and its exit button ends\n  the run.\n- An autostart entry carries the option that says where the settings live, so a run\n  started that way finds the account. No password is written into it, which outlives\n  the run in a place anyone can read.\n- The instance lock is taken in the user's cache directory when nothing can be\n  written to the temporary one, and a run that cannot take it at all says so.\n- A check interval or a request timeout large enough to wrap the duration negative\n  is held to a day and to a quarter of an hour, rather than turning the loop hot\n  against the portal.\n- Every packaging task refreshes `SHA256SUMS`, so a package written on its own\n  cannot be at odds with the checksums, and `verify` fails on a manifest it cannot\n  find rather than passing over it.\n- The Windows resources are held to the version of the sources, so a tag that moved\n  without the `resources` task cannot leave Explorer naming the release before it.",
+    "created_at": "2026-09-24T22:19:07+08:00",
+    "draft": false,
+    "html_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/tag/v1.2.0",
+    "id": 43,
+    "name": "v1.2.0",
+    "prerelease": false,
+    "published_at": "2026-09-24T22:19:07+08:00",
+    "tag_name": "v1.2.0",
+    "tarball_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/archive/v1.2.0.tar.gz",
+    "target_commitish": "",
+    "upload_url": "https://git.zqlhub.com/api/v1/repos/zqlan/SDAutoLogin/releases/43/assets",
+    "url": "https://git.zqlhub.com/api/v1/repos/zqlan/SDAutoLogin/releases/43",
+    "zipball_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/archive/v1.2.0.zip"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/e9190c53-8093-46e8-877a-45b883f4e481",
+        "created_at": "2026-09-24T09:10:29+08:00",
+        "id": 5,
+        "name": "sdautologin-1.1.0-1-aarch64.pkg.tar.zst",
+        "size": 2385406,
+        "uuid": "e9190c53-8093-46e8-877a-45b883f4e481"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/bcd5a36a-4c5c-4e04-91dc-2e4078f9c671",
+        "created_at": "2026-09-24T09:22:08+08:00",
+        "id": 21,
+        "name": "sdautologin-1.1.0-1-aarch64.pkg.tar.zst",
+        "size": 2385406,
+        "uuid": "bcd5a36a-4c5c-4e04-91dc-2e4078f9c671"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/1a25c763-425e-437d-b31a-2e28cbf1ac3d",
+        "created_at": "2026-10-06T23:09:53+08:00",
+        "id": 53,
+        "name": "sdautologin-1.1.0-1-aarch64.pkg.tar.zst",
+        "size": 2385500,
+        "uuid": "1a25c763-425e-437d-b31a-2e28cbf1ac3d"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/2e15019e-9171-4123-ad79-c5d0c0c7df18",
+        "created_at": "2026-10-06T23:09:53+08:00",
+        "id": 55,
+        "name": "sdautologin-1.1.0-1.aarch64.rpm",
+        "size": 2910203,
+        "uuid": "2e15019e-9171-4123-ad79-c5d0c0c7df18"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/d4c38446-da77-434e-a554-c48776361825",
+        "created_at": "2026-09-24T09:10:29+08:00",
+        "id": 7,
+        "name": "sdautologin-1.1.0-1.aarch64.rpm",
+        "size": 2910201,
+        "uuid": "d4c38446-da77-434e-a554-c48776361825"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/a22ea486-fece-4cbf-9e7d-2ced75649b43",
+        "created_at": "2026-09-24T09:22:08+08:00",
+        "id": 23,
+        "name": "sdautologin-1.1.0-1.aarch64.rpm",
+        "size": 2910201,
+        "uuid": "a22ea486-fece-4cbf-9e7d-2ced75649b43"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/86a02594-e108-4a0c-a3b0-8a3643257147",
+        "created_at": "2026-09-24T09:10:30+08:00",
+        "id": 11,
+        "name": "sdautologin_1.1.0-1_amd64.deb",
+        "size": 3203630,
+        "uuid": "86a02594-e108-4a0c-a3b0-8a3643257147"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/60f42b74-bb88-4bfe-8063-641640db67d9",
+        "created_at": "2026-09-24T09:22:08+08:00",
+        "id": 27,
+        "name": "sdautologin_1.1.0-1_amd64.deb",
+        "size": 3203630,
+        "uuid": "60f42b74-bb88-4bfe-8063-641640db67d9"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/2626d39c-695b-402b-9ec2-6d6b8c6d4b32",
+        "created_at": "2026-10-06T23:09:54+08:00",
+        "id": 59,
+        "name": "sdautologin_1.1.0-1_amd64.deb",
+        "size": 3203624,
+        "uuid": "2626d39c-695b-402b-9ec2-6d6b8c6d4b32"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/76f8b243-9f62-4023-b111-765a46b8f89f",
+        "created_at": "2026-09-24T09:10:30+08:00",
+        "id": 12,
+        "name": "sdautologin_1.1.0-1_arm64.deb",
+        "size": 2915568,
+        "uuid": "76f8b243-9f62-4023-b111-765a46b8f89f"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/fe03b159-f88e-4668-a2b0-d013a57c37c8",
+        "created_at": "2026-09-24T09:22:08+08:00",
+        "id": 28,
+        "name": "sdautologin_1.1.0-1_arm64.deb",
+        "size": 2915568,
+        "uuid": "fe03b159-f88e-4668-a2b0-d013a57c37c8"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/52bd3228-a7d5-47a1-ab7a-ddf317e399ec",
+        "created_at": "2026-10-06T23:09:54+08:00",
+        "id": 60,
+        "name": "sdautologin_1.1.0-1_arm64.deb",
+        "size": 2915564,
+        "uuid": "52bd3228-a7d5-47a1-ab7a-ddf317e399ec"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/8f4730a5-41ba-408e-a373-45c9aeccddaa",
+        "created_at": "2026-09-24T09:22:08+08:00",
+        "id": 29,
+        "name": "sdautologin_1.1.0-1_armhf.deb",
+        "size": 3081646,
+        "uuid": "8f4730a5-41ba-408e-a373-45c9aeccddaa"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/8ea789f4-6de4-48f8-ba38-5d1b286b33aa",
+        "created_at": "2026-09-24T09:10:30+08:00",
+        "id": 13,
+        "name": "sdautologin_1.1.0-1_armhf.deb",
+        "size": 3081646,
+        "uuid": "8ea789f4-6de4-48f8-ba38-5d1b286b33aa"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/638ad644-ab72-4cf4-aa04-afa3e823ed30",
+        "created_at": "2026-10-06T23:09:54+08:00",
+        "id": 61,
+        "name": "sdautologin_1.1.0-1_armhf.deb",
+        "size": 3081642,
+        "uuid": "638ad644-ab72-4cf4-aa04-afa3e823ed30"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/869e8764-1f92-4e05-9eae-4534746c3f8f",
+        "created_at": "2026-09-24T09:22:08+08:00",
+        "id": 24,
+        "name": "sdautologin-1.1.0-1.armv7hl.rpm",
+        "size": 3080662,
+        "uuid": "869e8764-1f92-4e05-9eae-4534746c3f8f"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/9abd1fc8-73fd-4e22-a341-1b538786de23",
+        "created_at": "2026-09-24T09:10:29+08:00",
+        "id": 8,
+        "name": "sdautologin-1.1.0-1.armv7hl.rpm",
+        "size": 3080662,
+        "uuid": "9abd1fc8-73fd-4e22-a341-1b538786de23"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/d53174f7-5f6e-4e84-8f33-0077faa8e822",
+        "created_at": "2026-10-06T23:09:53+08:00",
+        "id": 56,
+        "name": "sdautologin-1.1.0-1.armv7hl.rpm",
+        "size": 3080659,
+        "uuid": "d53174f7-5f6e-4e84-8f33-0077faa8e822"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/1c1ec015-cd65-4f56-ab7b-1b365ba6f734",
+        "created_at": "2026-09-24T09:22:08+08:00",
+        "id": 30,
+        "name": "sdautologin_1.1.0-1_i386.deb",
+        "size": 3109984,
+        "uuid": "1c1ec015-cd65-4f56-ab7b-1b365ba6f734"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/bf7a5b0b-d152-4ea1-b9fe-1eda2d86c975",
+        "created_at": "2026-10-06T23:09:54+08:00",
+        "id": 62,
+        "name": "sdautologin_1.1.0-1_i386.deb",
+        "size": 3109980,
+        "uuid": "bf7a5b0b-d152-4ea1-b9fe-1eda2d86c975"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/a7750c70-1914-41fa-bee2-b9692aa75b8d",
+        "created_at": "2026-09-24T09:10:30+08:00",
+        "id": 14,
+        "name": "sdautologin_1.1.0-1_i386.deb",
+        "size": 3109984,
+        "uuid": "a7750c70-1914-41fa-bee2-b9692aa75b8d"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/27aa5e66-8f80-4bb8-81fe-0d500c94f60b",
+        "created_at": "2026-10-06T23:09:54+08:00",
+        "id": 57,
+        "name": "sdautologin-1.1.0-1.i686.rpm",
+        "size": 3107697,
+        "uuid": "27aa5e66-8f80-4bb8-81fe-0d500c94f60b"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/5f0f3d07-1659-40c5-90ac-347adde46523",
+        "created_at": "2026-09-24T09:10:29+08:00",
+        "id": 9,
+        "name": "sdautologin-1.1.0-1.i686.rpm",
+        "size": 3107701,
+        "uuid": "5f0f3d07-1659-40c5-90ac-347adde46523"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/598d6e64-b723-4caf-908c-101fa9085adc",
+        "created_at": "2026-09-24T09:22:08+08:00",
+        "id": 25,
+        "name": "sdautologin-1.1.0-1.i686.rpm",
+        "size": 3107701,
+        "uuid": "598d6e64-b723-4caf-908c-101fa9085adc"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/c244e9ee-b1f2-4136-af79-1478b9caa992",
+        "created_at": "2026-09-24T09:22:09+08:00",
+        "id": 31,
+        "name": "sdautologin_1.1.0-1_mips_24kc.ipk",
+        "size": 2923528,
+        "uuid": "c244e9ee-b1f2-4136-af79-1478b9caa992"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/30c24dd8-2eea-44fb-8cfb-2bf3d4bcc0e9",
+        "created_at": "2026-09-24T09:10:30+08:00",
+        "id": 15,
+        "name": "sdautologin_1.1.0-1_mips_24kc.ipk",
+        "size": 2923528,
+        "uuid": "30c24dd8-2eea-44fb-8cfb-2bf3d4bcc0e9"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/df80446d-453a-4ac0-b205-0ea5419ff4ef",
+        "created_at": "2026-10-06T23:09:54+08:00",
+        "id": 63,
+        "name": "sdautologin_1.1.0-1_mips_24kc.ipk",
+        "size": 2923366,
+        "uuid": "df80446d-453a-4ac0-b205-0ea5419ff4ef"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/0cbecfc0-3e00-4ed7-8553-6b5254e308ca",
+        "created_at": "2026-09-24T09:22:09+08:00",
+        "id": 32,
+        "name": "sdautologin_1.1.0-1_mipsel_24kc.ipk",
+        "size": 2911862,
+        "uuid": "0cbecfc0-3e00-4ed7-8553-6b5254e308ca"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/f68252ae-4ee2-43e6-a124-213b422d994a",
+        "created_at": "2026-10-06T23:09:54+08:00",
+        "id": 64,
+        "name": "sdautologin_1.1.0-1_mipsel_24kc.ipk",
+        "size": 2911818,
+        "uuid": "f68252ae-4ee2-43e6-a124-213b422d994a"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/ee1cc15c-99fa-4791-b64d-69e639c92ac2",
+        "created_at": "2026-09-24T09:10:30+08:00",
+        "id": 16,
+        "name": "sdautologin_1.1.0-1_mipsel_24kc.ipk",
+        "size": 2911862,
+        "uuid": "ee1cc15c-99fa-4791-b64d-69e639c92ac2"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/7f283e25-5fa8-4d6d-bb59-43c0b4473382",
+        "created_at": "2026-09-24T09:22:08+08:00",
+        "id": 22,
+        "name": "sdautologin-1.1.0-1-x86_64.pkg.tar.zst",
+        "size": 2671299,
+        "uuid": "7f283e25-5fa8-4d6d-bb59-43c0b4473382"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/80235ebd-c3c4-47f0-ac2f-00f6daa35fbf",
+        "created_at": "2026-10-06T23:09:53+08:00",
+        "id": 54,
+        "name": "sdautologin-1.1.0-1-x86_64.pkg.tar.zst",
+        "size": 2671324,
+        "uuid": "80235ebd-c3c4-47f0-ac2f-00f6daa35fbf"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/a5ddfadb-19e6-4161-be48-3d5ce8a99922",
+        "created_at": "2026-09-24T09:10:29+08:00",
+        "id": 6,
+        "name": "sdautologin-1.1.0-1-x86_64.pkg.tar.zst",
+        "size": 2671299,
+        "uuid": "a5ddfadb-19e6-4161-be48-3d5ce8a99922"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/a8c1cd8b-6058-489b-b867-3f539f365d47",
+        "created_at": "2026-09-24T09:10:29+08:00",
+        "id": 10,
+        "name": "sdautologin-1.1.0-1.x86_64.rpm",
+        "size": 3196149,
+        "uuid": "a8c1cd8b-6058-489b-b867-3f539f365d47"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/a4d6f5d9-e05b-4e71-930e-ec162e945296",
+        "created_at": "2026-09-24T09:22:08+08:00",
+        "id": 26,
+        "name": "sdautologin-1.1.0-1.x86_64.rpm",
+        "size": 3196149,
+        "uuid": "a4d6f5d9-e05b-4e71-930e-ec162e945296"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/5af86543-4198-413a-ac90-5a6c01fde868",
+        "created_at": "2026-10-06T23:09:54+08:00",
+        "id": 58,
+        "name": "sdautologin-1.1.0-1.x86_64.rpm",
+        "size": 3196148,
+        "uuid": "5af86543-4198-413a-ac90-5a6c01fde868"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/c71c8f73-45cc-45bc-9ac1-9641b19f13c9",
+        "created_at": "2026-10-06T23:09:53+08:00",
+        "id": 49,
+        "name": "SDAutoLogin-1.1.0-windows-386.zip",
+        "size": 3259973,
+        "uuid": "c71c8f73-45cc-45bc-9ac1-9641b19f13c9"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/043720fc-6483-409a-9cc2-e4f3be6ad756",
+        "created_at": "2026-09-24T09:22:03+08:00",
+        "id": 17,
+        "name": "SDAutoLogin-1.1.0-windows-386.zip",
+        "size": 3259970,
+        "uuid": "043720fc-6483-409a-9cc2-e4f3be6ad756"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/38eeed28-a976-489c-8a93-36fbf3559d57",
+        "created_at": "2026-09-24T09:10:28+08:00",
+        "id": 1,
+        "name": "SDAutoLogin-1.1.0-windows-386.zip",
+        "size": 3259970,
+        "uuid": "38eeed28-a976-489c-8a93-36fbf3559d57"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/6f2cac52-dc40-42a9-9e87-109a7e282a13",
+        "created_at": "2026-09-24T09:22:03+08:00",
+        "id": 18,
+        "name": "SDAutoLogin-1.1.0-windows-amd64.zip",
+        "size": 3318644,
+        "uuid": "6f2cac52-dc40-42a9-9e87-109a7e282a13"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/38e887c3-c19b-4b89-bb23-8431988fc148",
+        "created_at": "2026-09-24T09:10:28+08:00",
+        "id": 2,
+        "name": "SDAutoLogin-1.1.0-windows-amd64.zip",
+        "size": 3318644,
+        "uuid": "38e887c3-c19b-4b89-bb23-8431988fc148"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/7b16bdc0-0740-40d0-ad44-9c9ff9ab517a",
+        "created_at": "2026-10-06T23:09:53+08:00",
+        "id": 50,
+        "name": "SDAutoLogin-1.1.0-windows-amd64.zip",
+        "size": 3318645,
+        "uuid": "7b16bdc0-0740-40d0-ad44-9c9ff9ab517a"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/63373b50-1413-4f60-9137-673d43de58a3",
+        "created_at": "2026-09-24T09:22:08+08:00",
+        "id": 19,
+        "name": "SDAutoLogin-1.1.0-windows-arm64.zip",
+        "size": 2979694,
+        "uuid": "63373b50-1413-4f60-9137-673d43de58a3"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/0e172bf3-45c5-4fb5-8ff5-359ca9c418a8",
+        "created_at": "2026-10-06T23:09:53+08:00",
+        "id": 51,
+        "name": "SDAutoLogin-1.1.0-windows-arm64.zip",
+        "size": 2979696,
+        "uuid": "0e172bf3-45c5-4fb5-8ff5-359ca9c418a8"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/37e70fea-fd8b-49cb-9c4a-4afdd3816148",
+        "created_at": "2026-09-24T09:10:28+08:00",
+        "id": 3,
+        "name": "SDAutoLogin-1.1.0-windows-arm64.zip",
+        "size": 2979694,
+        "uuid": "37e70fea-fd8b-49cb-9c4a-4afdd3816148"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/9c678765-15c0-4258-9203-e35a3ad9792d",
+        "created_at": "2026-09-24T09:10:28+08:00",
+        "id": 4,
+        "name": "SHA256SUMS",
+        "size": 1488,
+        "uuid": "9c678765-15c0-4258-9203-e35a3ad9792d"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/13e54e7a-2f33-46eb-8da2-bfdf26031d38",
+        "created_at": "2026-09-24T09:22:08+08:00",
+        "id": 20,
+        "name": "SHA256SUMS",
+        "size": 1488,
+        "uuid": "13e54e7a-2f33-46eb-8da2-bfdf26031d38"
+      },
+      {
+        "browser_download_url": "https://git.zqlhub.com/attachments/28e0f58f-a04b-46ae-b6ba-3a99d34db5d6",
+        "created_at": "2026-10-06T23:09:53+08:00",
+        "id": 52,
+        "name": "SHA256SUMS",
+        "size": 1488,
+        "uuid": "28e0f58f-a04b-46ae-b6ba-3a99d34db5d6"
+      }
+    ],
+    "author": {
+      "active": false,
+      "avatar_url": "https://git.zqlhub.com/avatars/ab47aba10026519169bed020a1e753c2",
+      "created": "2026-05-30T17:49:40+08:00",
+      "description": "",
+      "email": "1+zqlan@noreply.git.zqlhub.com",
+      "followers_count": 0,
+      "following_count": 0,
+      "full_name": "",
+      "html_url": "https://git.zqlhub.com/zqlan",
+      "id": 1,
+      "is_admin": false,
+      "language": "",
+      "last_login": "0001-01-01T00:00:00Z",
+      "location": "",
+      "login": "zqlan",
+      "login_name": "",
+      "prohibit_login": false,
+      "restricted": false,
+      "source_id": 0,
+      "starred_repos_count": 0,
+      "username": "zqlan",
+      "visibility": "public",
+      "website": ""
+    },
+    "body": "See CHANGELOG.md in the repository for what changed.",
+    "created_at": "2026-09-24T09:01:39+08:00",
+    "draft": false,
+    "html_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/releases/tag/v1.1.0",
+    "id": 40,
+    "name": "v1.1.0",
+    "prerelease": false,
+    "published_at": "2026-09-24T09:01:39+08:00",
+    "tag_name": "v1.1.0",
+    "tarball_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/archive/v1.1.0.tar.gz",
+    "target_commitish": "",
+    "upload_url": "https://git.zqlhub.com/api/v1/repos/zqlan/SDAutoLogin/releases/40/assets",
+    "url": "https://git.zqlhub.com/api/v1/repos/zqlan/SDAutoLogin/releases/40",
+    "zipball_url": "https://git.zqlhub.com/zqlan/SDAutoLogin/archive/v1.1.0.zip"
+  }
+]

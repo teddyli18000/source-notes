@@ -1,0 +1,1370 @@
+/* The settings page: one stylesheet, no framework, no build step, no remote font or
+   image. Every colour comes from the properties below and both themes define every one
+   of them, so a rule written once works in light and in dark.
+
+   The page is a console. A sidebar pinned to the left says who the program is and which
+   part of the settings is showing; the column beside it is held to one width and carries
+   that part - a head with the readings of the last round, then the cards. Inside a card a
+   row of fields is a grid that decides for itself how many fit, and a field that is read
+   whole (a URL, a path, a list) is marked wide and takes the row.
+
+   One accent, and it is the brand's dark red: the icons of the sidebar, the chosen entry,
+   the one filled button. Everything else is neutral grey, because an accent spent
+   everywhere is an accent nowhere. Green, amber and red are left to the three states that
+   mean something. */
+
+:root {
+  color-scheme: light dark;
+
+  /* Six greys and no more: the page, the fill, one hairline, and three steps of text.
+     The page and the card are the same white now - a card is a section of one page rather
+     than a box on it - so the surface the old palette spent on a box is spent on a fill. */
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f4f4f5;
+  --surface-3: #f4f4f5;
+  --border: #f0f0f1;
+  --border-strong: #f0f0f1;
+
+  --text: #09090b;
+  --text-dim: #52525b;
+  --text-mute: #71717a;
+
+  /* The brand, and the carrot from the mark. The band uses both; the page spends the red
+     on the one digit it is read for and nothing else. */
+  --accent: #8c1d2c;
+  --accent-ink: #ffffff;
+  --accent-weak: #f9ecee;
+  --accent-hover: #741726;
+  --ring: rgba(140, 29, 44, .15);
+  --brand-1: #8c1d2c;
+  --brand-2: #e8622a;
+
+  --ok: #17703d;
+  --ok-weak: #e7f4ec;
+  --warn: #86530a;
+  --warn-weak: #fdf4e3;
+  --err: #b42318;
+  --err-weak: #fdecea;
+
+  /* The type scale is in rem, so a browser set to a larger default font size is
+     followed: 12.5/13/14/15/20px at the usual 16px root. A page title, a card title, a
+     body line, a label and a footnote - five steps and no fudging between them. */
+  --fs-2xs: 0.65625rem;
+  --fs-xs: 0.78125rem;
+  --fs-sm: 0.8125rem;
+  --fs-base: 0.875rem;
+  --fs-lg: 0.9375rem;
+  --fs-xl: 1.3125rem;
+
+  /* One spacing scale on the 8pt grid: 4/8/12/16/24/32/40. A card is padded 24, two
+     cards are 32 apart, the page is 40 in from the edge of the column. */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 40px;
+
+  /* Every control is the same height and its text sits in the same line box:
+     18 + 8 + 8 + the two borders = 36. */
+  --row-line: 18px;
+
+  /* The one width the column is held to: 880 of content and a 40 gutter on either side.
+     Past this a line of settings is harder to read, not easier. */
+  --content-w: 960px;
+
+  /* The sidebar is one width whether or not it is showing, and the strip it becomes in a
+     narrow window is the height a control scrolled to by the keyboard keeps clear of. */
+  --sidebar-w: 232px;
+  --sticky-h: 53px;
+
+  /* The bar that saves floats over the foot of the window while the form is changed:
+     12 + 36 + 12 for its contents and the rule above them. */
+  --bar-h: 61px;
+
+  --radius: 10px;
+  --radius-sm: 6px;
+  --radius-pill: 999px;
+
+  --shadow-1: 0 1px 2px rgba(16, 24, 40, .06), 0 1px 3px rgba(16, 24, 40, .10);
+  --shadow-2: 0 24px 48px rgba(16, 24, 40, .18), 0 2px 8px rgba(16, 24, 40, .08);
+  --shadow-bar: 0 -1px 0 rgba(16, 24, 40, .04), 0 -8px 24px rgba(16, 24, 40, .06);
+
+  --font: "Segoe UI", -apple-system, BlinkMacSystemFont, "Noto Sans SC", "PingFang SC",
+          "Microsoft YaHei", Roboto, Helvetica, Arial, sans-serif;
+  --mono: ui-monospace, "Cascadia Mono", Consolas, "SF Mono", Menlo, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b0c0e;
+    --surface: #0b0c0e;
+    --surface-2: #14161a;
+    --surface-3: #14161a;
+    --border: #1e2024;
+    --border-strong: #1e2024;
+
+    --text: #eceef0;
+    --text-dim: #b9bcc2;
+    --text-mute: #8a8d94;
+
+    /* The red is re-derived for a near-black page: #8c1d2c vanishes into it (2.0:1), so
+       the dark theme keeps the hue and lifts the value until the digit it colours clears
+       4.5:1 on the page it sits on. */
+    --accent: #d4697a;
+    --accent-ink: #14060a;
+    --accent-weak: #2c151a;
+    --accent-hover: #e0838f;
+    --ring: rgba(212, 105, 122, .34);
+    --brand-1: #d4697a;
+    --brand-2: #e8622a;
+
+    --ok: #5ec389;
+    --ok-weak: #12251a;
+    --warn: #dfb45c;
+    --warn-weak: #2a2315;
+    --err: #f08a80;
+    --err-weak: #2b1a18;
+
+    /* On a dark page a shadow cannot make a card stand out; the border does that here,
+       and the shadow is only kept deep enough to lift a dialog. */
+    --shadow-1: 0 1px 2px rgba(0, 0, 0, .40), 0 1px 3px rgba(0, 0, 0, .28);
+    --shadow-2: 0 24px 48px rgba(0, 0, 0, .60), 0 2px 8px rgba(0, 0, 0, .40);
+    --shadow-bar: 0 -1px 0 rgba(255, 255, 255, .05), 0 -8px 24px rgba(0, 0, 0, .45);
+  }
+}
+
+* { box-sizing: border-box; }
+
+/* The hidden attribute has to win over the display rules further down: without this, a
+   modal marked hidden is still laid out, because .modal { display: flex } beats the
+   browser's own [hidden] rule. */
+[hidden] { display: none !important; }
+
+html, body { margin: 0; min-height: 100%; }
+
+/* scrollbar-color and scrollbar-width are inherited, so these two reach the page, the
+   log box and the request dump at once. */
+html { scrollbar-width: thin; scrollbar-color: var(--border-strong) transparent; }
+
+/* The bar that saves floats over the foot of the page and is not in the flow, so the
+   browser has no idea it is there: an element it counts as already in view can be
+   exactly underneath it. scroll-padding reserves its height inside the scroll container,
+   so everything the page scrolls to stops clear of it. */
+html { scroll-padding-bottom: var(--bar-h); }
+
+::selection { background: color-mix(in srgb, var(--accent) 22%, transparent); }
+
+/* The one piece of decoration on the page: three pixels of the brand across the top of
+   the window, dark red running into the carrot of the mark. It is paid for by everything
+   that used to be decoration and is gone - the edge and the shadow under every card, the
+   border around every button, the tint behind the readings. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--brand-1) 0%, var(--brand-1) 58%, var(--brand-2) 100%);
+  z-index: 30;
+  pointer-events: none;
+}
+
+/* ---------- the shell ---------- */
+
+/* Two bands: the sidebar, pinned, and the column. The column is three rows - the head,
+   the cards and the bar that saves - and the cards take the height the others leave. */
+body {
+  display: grid;
+  grid-template-columns: var(--sidebar-w) minmax(0, 1fr);
+  grid-template-rows: 1fr auto;
+  grid-template-areas:
+    "side main"
+    "side foot";
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: var(--fs-base);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* The one gutter: every band of the column is centred on the same width and is held off
+   the window edge by the same amount. */
+.wrap {
+  width: 100%;
+  max-width: var(--content-w);
+  margin: 0 auto;
+  padding-left: var(--sp-7);
+  padding-right: var(--sp-7);
+}
+
+.spacer { flex: 1; }
+
+h1 { margin: 0; }
+h2 { margin: 0; }
+code, pre { font-family: var(--mono); font-size: var(--fs-sm); }
+a { color: var(--text-dim); text-decoration: none; transition: color .14s ease-out; }
+a:hover { text-decoration: underline; }
+
+/* For a label that names a control a sighted reader already reads from the card heading
+   above it: present for a screen reader, out of the way for the eye. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- the sidebar ---------- */
+
+/* Who the program is at the top, the three parts of the settings under it. It is pinned
+   to the window rather than scrolled with the cards, so which part is showing stays in
+   reach of the reader on a column that is longer than a screen. */
+.sidebar {
+  grid-area: side;
+  position: sticky;
+  top: 0;
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-5);
+  height: 100vh;
+  height: 100dvh;
+  padding: var(--sp-6) var(--sp-5) var(--sp-5);
+  background: var(--bg);
+  overflow: auto;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-width: 0;
+  padding-bottom: var(--sp-4);
+  border-bottom: 1px solid var(--border);
+}
+.brand-mark { flex: none; width: 30px; height: 30px; }
+.brand-text { min-width: 0; }
+.brand-name {
+  display: block;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  letter-spacing: -.008em;
+  line-height: 1.3;
+  color: var(--text);
+  white-space: nowrap;
+}
+/* The foot of the sidebar: what this page is, and the address the program was built
+   from. It is pushed down by margin-top:auto, so the three entries stay at the top and
+   the column reads from the top of the window to its foot rather than stopping halfway.
+   The address is one line with an ellipsis: the column is 200px wide inside the padding,
+   and a URL broken at the last fitting character split the repository's name across two
+   lines, which read as two things. The whole value stays in the element for a reader and
+   for a copy, and the fold below it names what the address is. */
+.side-foot {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  margin-top: var(--sp-2);
+}
+.side-note {
+  margin: 0;
+  font-size: var(--fs-xs);
+  line-height: 1.5;
+  color: var(--text-mute);
+}
+.side-label {
+  margin: var(--sp-2) 0 0;
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--text-mute);
+}
+.side-repo {
+  display: block;
+  margin-top: 2px;
+  font-size: var(--fs-xs);
+  line-height: 1.5;
+  color: var(--text-dim);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: color .14s ease-out;
+}
+.side-repo:hover { color: var(--accent); }
+
+/* Three entries, one per part of the settings. A word with an icon, a quiet grey until
+   it is the one showing: then the brand colour, on the tint the brand is made of. */
+.tablist { display: flex; flex-direction: column; gap: 2px; }
+.tab {
+  appearance: none;
+  font: inherit;
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  width: 100%;
+  padding: 7px var(--sp-3);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-dim);
+  text-align: left;
+  cursor: pointer;
+  transition: background-color .14s ease-out, color .14s ease-out;
+}
+.tab-icon { flex: none; width: 16px; height: 16px; color: var(--text-mute); transition: color .14s ease-out; }
+.tab:hover { background: var(--surface-2); color: var(--text); }
+.tab:hover .tab-icon { color: var(--text-dim); }
+.tab.active {
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 600;
+}
+.tab.active .tab-icon { color: var(--accent-ink); }
+
+/* A focus ring that is a ring: two pixels of the accent, held off the control, so a
+   keyboard reader can see where they are on a page whose buttons change nothing until
+   they are pressed. */
+.tab:focus-visible, .btn:focus-visible, .icon:focus-visible, .chip:focus-visible,
+.switch input:focus-visible, .check input:focus-visible, .chip-x:focus-visible,
+.account-expand:focus-visible, summary:focus-visible, .status-detail:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Everything a keyboard can land on keeps clear of the two bands that float over the
+   page, so a control brought into view is not brought in under one of them. */
+a, button, input, select, textarea, summary, [tabindex] {
+  scroll-margin-top: var(--sp-4);
+  scroll-margin-bottom: var(--bar-h);
+}
+
+/* ---------- the head of the column ---------- */
+
+/* The title of the part of the settings that is showing, and what this copy is: the
+   first block of the column, above the cards and inside the same gutter. */
+.pagehead {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+  padding-top: var(--sp-6);
+  padding-bottom: var(--sp-5);
+}
+
+.pagehead-in {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3) var(--sp-4);
+  flex-wrap: wrap;
+}
+.pagehead-title { min-width: 0; }
+/* One title per panel, and the stylesheet draws the one whose panel is showing: the row
+   of entries beside it says the same thing, so neither can drift from the other. */
+.page-title { display: none; font-size: var(--fs-xl); font-weight: 600; letter-spacing: -0.022em; line-height: 1.2; }
+.page-title-general { display: block; }
+body:has(#panel-advanced.active) .page-title-general,
+body:has(#panel-about.active) .page-title-general { display: none; }
+body:has(#panel-advanced.active) .page-title-advanced { display: block; }
+body:has(#panel-about.active) .page-title-about { display: block; }
+
+/* The readings of the last round are the first row of the status card: the state, how
+   old the reading behind it is, and - folded away, because it is a sentence for a bug
+   report - the program's own words. Three segments with a rule between them, a strip
+   inside the card and not a card of its own, so the page states what it read in one
+   place and says it once. The strip runs the full width of the card: it is a band of
+   the page and not a box in the padding. */
+.statusband {
+  display: grid;
+  grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr) auto;
+  align-items: stretch;
+  gap: var(--sp-4) var(--sp-6);
+  width: auto;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  background: none;
+}
+.band-cell { display: flex; flex-direction: column; justify-content: center; gap: 2px; min-width: 0; }
+.band-cell + .band-cell { padding-left: 0; border-left: 0; }
+/* The heading above names the first segment, so its label is a blank of the same height:
+   the three values then stand on one line and the strip is three equal parts. */
+.band-label {
+  display: block;
+  min-height: 1.6em;
+  font-size: var(--fs-2xs);
+  font-weight: 600;
+  letter-spacing: .085em;
+  text-transform: uppercase;
+  line-height: 1.6;
+  color: var(--text-mute);
+}
+/* A reading, not a headline: the numbers are the size of the state word beside them and
+   in the secondary colour, so the dash of a reading that has not happened yet reads as a
+   placeholder rather than as a number that failed to load. */
+.band-value {
+  font-size: var(--fs-lg);
+  font-weight: 500;
+  letter-spacing: -.012em;
+  line-height: 1.35;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+
+/* The state is a word and a dot, and the dot is the second carrier of it: a reader who
+   cannot tell the colours apart still reads the word. */
+.state-pill {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-width: 0;
+  font-size: var(--fs-lg);
+  font-weight: 500;
+  letter-spacing: -.012em;
+  line-height: 1.35;
+  color: var(--text);
+}
+.state-pill > span:last-child { overflow-wrap: anywhere; }
+.state-pill .dot {
+  flex: none;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--text-mute);
+}
+.state-pill[data-state="online"] .dot { background: var(--ok); }
+.state-pill[data-state="loggingIn"] .dot { background: var(--warn); }
+.state-pill[data-state="error"] .dot { background: var(--err); }
+/* Away from the campus network the program is not failing, it is waiting: the dot asks
+   for no hand, and the word says which wait it is. */
+.state-pill[data-state="offCampus"] .dot { background: var(--warn); }
+/* A session that is up and could not be moved where the login list says it should be:
+   it colours the dot of the state rules above. */
+.state-pill.attention .dot { background: var(--warn); }
+
+/* The program's own sentence, folded: the third segment of the strip while it is closed,
+   and a row of its own across the card once it is open, so the sentence is read at the
+   width of the card and not in a column of a strip. */
+.status-detail {
+  align-self: center;
+  justify-self: end;
+  font-size: var(--fs-xs);
+  line-height: 1.4;
+  color: var(--text-mute);
+}
+.status-detail summary { cursor: pointer; list-style: none; }
+.status-detail summary::-webkit-details-marker { display: none; }
+/* The marker is drawn here rather than by the browser, so the fold and the stand-in below
+   it are the same width and the segment does not widen when a sentence arrives. */
+.status-detail summary::before { content: "▸"; margin-right: var(--sp-1); }
+.status-detail summary:hover { color: var(--text-dim); }
+.status-detail[open] {
+  grid-column: 1 / -1;
+  justify-self: stretch;
+  margin-top: var(--sp-2);
+  padding-top: var(--sp-3);
+  padding-left: 0;
+  border-top: 1px solid var(--border);
+  border-left: 0;
+}
+.status-detail[open] summary::before { content: "▾"; }
+
+/* The stand-in the strip draws while there is nothing to fold: the same words, the same
+   place, a disabled control rather than an empty column - a segment that comes and goes
+   changes the shape of the strip between two readings, which is worse than a quiet one.
+   The script still owns the fold, so this is drawn only while the fold is hidden. */
+.band-more {
+  display: none;
+  align-self: center;
+  justify-self: end;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: var(--fs-xs);
+  line-height: 1.4;
+  color: var(--text-mute);
+  opacity: .62;
+  cursor: default;
+}
+.band-more::before { content: "▸"; margin-right: var(--sp-1); visibility: hidden; }
+.status-detail[hidden] + .band-more { display: block; }
+.status-detail pre {
+  margin: var(--sp-2) 0 0;
+  padding: var(--sp-2) var(--sp-3);
+  max-height: 200px;
+  overflow: auto;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text-dim);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- the column of cards ---------- */
+
+main {
+  grid-area: main;
+  padding-top: var(--sp-4);
+  padding-bottom: var(--sp-7);
+}
+
+.panel { display: none; }
+/* One card under the next, the same gap between all of them. The cards are a column and
+   not a mosaic: the width is spent on two fields per row inside a card, never on two
+   cards side by side. */
+.panel.active {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+/* One hairline between two sections of one tab: the only rule drawn inside the column,
+   and the only thing that says where a card ends and the next begins now that no card is
+   a box. */
+.panel.active > .card + .card {
+  margin-top: var(--sp-6);
+  padding-top: var(--sp-6);
+  border-top: 1px solid var(--border);
+}
+
+/* One line around a card and nothing under it: the border draws the edge, and a shadow
+   under a bordered box was the second edge of the same box. */
+.card {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+}
+
+/* A card says what it is about once: a title, and - when the title is not enough - one
+   line under it in the secondary colour. */
+.card-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sp-2) var(--sp-5);
+  flex-wrap: wrap;
+  margin-bottom: var(--sp-4);
+}
+.card-title { min-width: 0; display: flex; align-items: baseline; gap: var(--sp-3) var(--sp-4); flex-wrap: wrap; }
+.card-title h2 { font-size: var(--fs-2xs); font-weight: 600; letter-spacing: .085em; text-transform: uppercase; line-height: 1.6; color: var(--text-mute); }
+.card-note {
+  margin: 0;
+  max-width: 64ch;
+  font-size: var(--fs-xs);
+  line-height: 1.5;
+  color: var(--text-mute);
+}
+.card-actions { display: flex; align-items: center; gap: var(--sp-2); flex-wrap: wrap; }
+/* The one-line summary of the list beside its title. */
+.summary { font-size: var(--fs-xs); color: var(--text-mute); font-variant-numeric: tabular-nums; }
+
+/* ---------- one label and its control ---------- */
+
+/* A pair stacks its label over its field, so the fields flow into two columns as soon as
+   the card is wide enough for two readable ones. 300px is that width; below it a cell
+   takes the whole row rather than overflowing it. */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: var(--sp-4) var(--sp-5);
+  align-items: start;
+}
+.pair { display: flex; flex-direction: column; gap: var(--sp-2); min-width: 0; }
+/* A field that is read whole - a URL, a path, a list - takes the whole row. */
+.pair.wide { grid-column: 1 / -1; }
+.pair > label, .pair-label {
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--text-dim);
+}
+
+/* A label that names a reading or a fact, and not a box to type in: the overline. */
+.pair-label,
+.status-item label,
+.side-label {
+  font-size: var(--fs-2xs);
+  font-weight: 600;
+  letter-spacing: .085em;
+  text-transform: uppercase;
+  line-height: 1.6;
+  color: var(--text-mute);
+}
+
+/* The two numbers the page is read for, and the only two places the brand colours one. */
+#stChecked,
+#abVersion {
+  color: var(--accent);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.field { min-width: 0; font-size: var(--fs-base); }
+/* A path can be longer than the cell it is given. */
+.field code { word-break: break-all; }
+.field.bad { color: var(--err); }
+
+/* One control size for the whole page: 36 high, an 8 corner, a hairline that is a shade
+   darker than the card so the box reads as something to type in. */
+input[type=text], input[type=password], input[type=number], input:not([type]), select {
+  width: 100%;
+  height: 36px;
+  padding: 0 var(--sp-3);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  color: var(--text);
+  font: inherit;
+  font-size: var(--fs-base);
+  line-height: var(--row-line);
+  transition: background-color .14s ease-out, box-shadow .14s ease-out;
+}
+select { padding-right: var(--sp-6); }
+input:hover, select:hover { background: var(--surface-3); }
+input::placeholder { color: var(--text-dim); opacity: 1; }
+/* The ring the brand makes when a field is the one being typed into: two pixels of the
+   accent on the box itself, and three of the brand's tint around it. */
+input:focus, select:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+  background: var(--bg);
+  box-shadow: 0 0 0 3px var(--ring);
+}
+/* A field has no border to colour, so a refused value is drawn inside it. */
+input.invalid, select.invalid { box-shadow: inset 0 0 0 2px var(--err); }
+input:disabled, select:disabled { opacity: .55; }
+
+/* The hint and the message under a field are read, not skimmed: they take the step below
+   the label, and no smaller. */
+.hint { margin: var(--sp-1) 0 0; font-size: var(--fs-xs); line-height: 1.5; color: var(--text-mute); }
+/* The reason a rule exists, folded under the one line of it: the hint is what a reader
+   needs before typing, and this is what they open when they want to know why. Same
+   control as the head's Details, so a reader meets one fold and not two. */
+.why { margin: var(--sp-2) 0 0; font-size: var(--fs-xs); line-height: 1.5; color: var(--text-dim); }
+.why summary { cursor: pointer; color: var(--text-mute); }
+.why summary:hover { color: var(--text); }
+.why p { margin: var(--sp-1) 0 0; }
+.error { margin: var(--sp-1) 0 0; font-size: var(--fs-xs); line-height: 1.5; color: var(--err); }
+.error:empty { display: none; }
+.error.block { margin: var(--sp-2) 0 0; }
+
+/* A column of switches, or of switches and their hints. The stack owns the gap, so a
+   hint does not add a margin on top of it. */
+.checks { display: flex; flex-direction: column; gap: var(--sp-2); }
+.checks > .hint, .checks > .why { margin-top: 0; }
+.check {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-2);
+  font-size: var(--fs-base);
+  line-height: 1.5;
+  color: var(--text);
+  cursor: pointer;
+}
+.check input { flex: none; width: 16px; height: 16px; margin: 2px 0 0; accent-color: var(--text); }
+.check span { min-width: 0; }
+
+/* The reveal of the password is inside the field: a word at its right edge rather than a
+   button beside it, so the field and its action are one line and one height. */
+.input-row { position: relative; display: block; }
+.input-row input { width: 100%; padding-right: 64px; }
+.input-row [data-act="show"] {
+  position: absolute;
+  top: 50%;
+  right: 2px;
+  transform: translateY(-50%);
+  height: 30px;
+  padding: 0 var(--sp-2);
+  border: 0;
+  background: transparent;
+  color: var(--text-mute);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+}
+.input-row [data-act="show"]:hover { background: var(--surface-2); color: var(--text); }
+
+.warn {
+  margin: 0 0 var(--sp-3);
+  padding: var(--sp-2) var(--sp-3);
+  background: var(--warn-weak);
+  border: 0;
+  border-radius: var(--radius-sm);
+  color: var(--warn);
+  font-size: var(--fs-xs);
+}
+/* One line of text in a box that is one line high: an empty list is not a panel waiting
+   to be filled. 64px is the floor the dash keeps, and a wrapped line grows past it. */
+.empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 64px;
+  margin: 0;
+  padding: var(--sp-2) var(--sp-3);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-sm);
+  text-align: center;
+  color: var(--text-mute);
+  font-size: var(--fs-xs);
+}
+/* The empty state and the button that fills it are one row: a reader who sees the box
+   sees what to do about it without looking elsewhere. */
+.empty-row {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  flex-wrap: wrap;
+  margin-top: var(--sp-3);
+}
+.empty-row .empty { flex: 1 1 220px; }
+.empty-row .btn { flex: none; }
+
+/* ---------- buttons ---------- */
+
+/* Three weights and no more: a primary action is filled with the accent, a secondary one
+   is a bordered word, and one that only looks like a word is drawn as one. Every button
+   keeps the same height. */
+.btn {
+  appearance: none;
+  font: inherit;
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-2);
+  height: 36px;
+  padding: 0 var(--sp-3);
+  line-height: var(--row-line);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-dim);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color .14s ease-out, color .14s ease-out, opacity .14s ease-out;
+}
+.btn:hover { background: var(--surface-2); color: var(--text); }
+
+/* The one filled button on the page is the one that writes the settings. */
+.btn.primary {
+  background: var(--text);
+  color: var(--bg);
+  font-weight: 600;
+  letter-spacing: -.01em;
+}
+.btn.primary:hover { opacity: .88; }
+
+/* A secondary action: the same box, drawn quieter. */
+.btn.ghost { background: transparent; color: var(--text-dim); }
+.btn.ghost:hover { background: var(--surface-2); color: var(--text); }
+
+/* An action that is a word: the exit, which sits apart from the buttons beside it. */
+.btn.text {
+  padding-left: var(--sp-2);
+  padding-right: var(--sp-2);
+  border-color: transparent;
+  background: transparent;
+  color: var(--text-mute);
+}
+.btn.text:hover { background: var(--surface-2); color: var(--text); border-color: transparent; }
+
+.btn.danger { color: var(--err); }
+.btn.danger:hover { background: var(--err-weak); border-color: var(--err); color: var(--err); }
+.btn.text.danger { border-color: transparent; background: transparent; color: var(--err); }
+.btn.text.danger:hover { background: var(--err-weak); border-color: transparent; }
+
+.btn:disabled { opacity: .5; cursor: default; }
+.btn:disabled:hover { background: transparent; color: var(--text-dim); }
+
+/* A tool is a glyph and a hit area: no box around it, so a row of them is three small
+   marks rather than three more bordered rectangles on the page. */
+.icon {
+  appearance: none;
+  font: inherit;
+  font-size: var(--fs-sm);
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-mute);
+  cursor: pointer;
+  transition: background-color .14s ease-out, color .14s ease-out;
+}
+.icon:hover { background: var(--surface-3); color: var(--text); }
+.icon.danger:hover { background: var(--err-weak); color: var(--err); }
+
+/* ---------- the accounts ---------- */
+
+/* The list is a column of rows and not a card of cards, and the rows are separated by
+   space rather than by a rule: a list of three had three hairlines, which is three lines
+   for one boundary the card already draws around all of them. */
+.accounts { display: flex; flex-direction: column; gap: 2px; }
+.accounts:empty { display: none; }
+.account { padding: 0; }
+.account.dragging { opacity: .6; }
+
+/* A closed entry is one row: the number, the name, the badges, the switch, the chevron.
+   The fields are behind the chevron, so three entries read as three lines instead of
+   three forms. */
+.account-head {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  flex-wrap: wrap;
+  min-height: 40px;
+  padding: 0 var(--sp-2);
+  border-radius: var(--radius-sm);
+  transition: background-color .14s ease-out;
+}
+.account-head:hover { background: var(--surface-2); }
+.account-head .spacer { flex: 1; }
+.account-expand {
+  appearance: none;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-mute);
+  cursor: pointer;
+  transition: background-color .14s ease-out, color .14s ease-out;
+}
+.account-expand:hover { background: var(--surface-3); color: var(--text); }
+.account-expand .chev {
+  display: block;
+  font-size: var(--fs-xs);
+  line-height: 1;
+  transition: transform .14s ease-out;
+}
+.account-expand[aria-expanded="true"] .chev { transform: rotate(90deg); }
+.grip {
+  flex: none;
+  color: var(--text-mute);
+  font-size: var(--fs-base);
+  line-height: 1;
+  letter-spacing: -2px;
+  padding: 0 2px;
+  cursor: grab;
+  user-select: none;
+}
+.grip:active { cursor: grabbing; }
+.account-no {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 6px;
+  background: var(--surface-3);
+  color: var(--text-dim);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.account-title {
+  font-size: var(--fs-base);
+  font-weight: 600;
+  color: var(--text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.account-tools { display: flex; gap: 0; }
+
+.badge {
+  flex: none;
+  padding: 1px var(--sp-2);
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.badge.active { background: var(--ok-weak); color: var(--ok); }
+.badge.skipped {
+  background: var(--warn-weak);
+  color: var(--warn);
+  max-width: 240px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.badge.off { background: var(--surface-3); color: var(--text-mute); }
+
+/* A switch is a box with a knob, and the knob is the second carrier of what it says: the
+   colour is the first. */
+.switch {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  font-size: var(--fs-sm);
+  color: var(--text-mute);
+  cursor: pointer;
+  user-select: none;
+}
+.switch input {
+  appearance: none;
+  position: relative;
+  flex: none;
+  width: 34px;
+  height: 20px;
+  margin: 0;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--text) 16%, transparent);
+  transition: background-color .15s ease-out;
+  cursor: pointer;
+}
+.switch input::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--bg);
+  transition: transform .15s ease-out;
+}
+.switch input:checked { background: var(--text); }
+.switch input:checked::after { transform: translateX(14px); }
+.switch input:disabled { opacity: .5; }
+
+/* The three fields of an account: 300px is the width at which the picker for the service
+   types still fits, and what lets two fields share a row. */
+.account-body {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: var(--sp-4) var(--sp-5);
+  padding: var(--sp-3) var(--sp-2) var(--sp-2);
+}
+.row { display: flex; flex-direction: column; gap: var(--sp-2); min-width: 0; }
+/* The service types are a list with a picker under it and not a one-line value, so the
+   row they sit in takes the width the two fields above it do; the picker is held to a
+   width a dropdown reads at. */
+.account-body > .row:nth-child(3) { grid-column: 1 / -1; }
+.service-add .picker { flex: 0 1 280px; }
+.row-label { font-size: var(--fs-sm); font-weight: 500; line-height: 1.4; color: var(--text-dim); }
+.row-body { min-width: 0; }
+/* The test button and what it answered belong to the whole entry, not to the cell under
+   the service types: they take the row rather than half of it. */
+.account-foot {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  flex-wrap: wrap;
+}
+/* The test of one entry, and the two moves of it, are words and glyphs at the foot of the
+   fields they belong to: the row a reader scans keeps one control, the chevron. */
+.account-foot [data-act="test"] {
+  height: auto;
+  padding: 0 var(--sp-1);
+  border: 0;
+  background: transparent;
+  color: var(--accent);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+}
+.account-foot [data-act="test"]:hover { background: transparent; color: var(--accent-hover); text-decoration: underline; }
+.account-foot .account-tools { margin-left: auto; }
+
+.services { display: flex; flex-direction: column; gap: var(--sp-2); }
+.chips { display: flex; flex-wrap: wrap; gap: var(--sp-1); }
+.chips:empty::before { content: "—"; color: var(--text-mute); font-size: var(--fs-sm); }
+/* A refused list of service types has no input to mark, so the row of chips carries the
+   mark instead. */
+.chips.invalid .chip { border-color: var(--err); }
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1);
+  padding: 2px var(--sp-1) 2px var(--sp-2);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-pill);
+  background: var(--surface-2);
+  font-size: var(--fs-xs);
+  color: var(--text-dim);
+  cursor: grab;
+  transition: background-color .14s ease-out, border-color .14s ease-out;
+}
+.chip:hover { background: var(--surface-3); border-color: var(--text-mute); }
+.chip.dragging { opacity: .55; }
+/* Small padding keeps the chip height; the ::after ring is the hit area. */
+.chip-x {
+  appearance: none;
+  position: relative;
+  border: none;
+  background: transparent;
+  color: var(--text-mute);
+  font: inherit;
+  line-height: 1;
+  padding: 2px 4px;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+}
+.chip-x::after { content: ""; position: absolute; inset: -4px; }
+.chip-x:hover { background: var(--err-weak); color: var(--err); }
+
+.service-add { display: flex; flex-wrap: wrap; gap: var(--sp-2); align-items: center; }
+.picker, .custom-suffix { flex: 1 1 160px; }
+
+.test-result {
+  flex: 1;
+  min-width: 220px;
+  padding: var(--sp-2) var(--sp-3);
+  border: 0;
+  border-radius: var(--radius-sm);
+  font-size: var(--fs-xs);
+  line-height: 1.5;
+}
+.test-result.ok { background: var(--ok-weak); }
+.test-result.bad { background: var(--err-weak); }
+.test-line { display: flex; gap: var(--sp-3); flex-wrap: wrap; }
+.test-entry { color: var(--text-dim); }
+.test-verdict { font-weight: 600; }
+.test-result.ok .test-verdict { color: var(--ok); }
+.test-result.bad .test-verdict { color: var(--err); }
+.test-result details { margin-top: var(--sp-2); }
+.test-result summary { cursor: pointer; color: var(--text-mute); }
+.test-result pre {
+  margin: var(--sp-2) 0 0;
+  max-height: 160px;
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-all;
+  color: var(--text-dim);
+}
+
+/* The line of the account the session is on, while its entry lists another service type
+   to move it to. It takes a row under the test button. */
+.account-preferred { flex: 1 1 100%; }
+.preferred-line { margin: 0 0 var(--sp-2); }
+/* The line the portal's refusal is reported on. The session is up, so this is not an
+   error, but it is the one thing on the card that asks for a reader. */
+.preferred-line.attention { color: var(--warn); font-weight: 500; }
+.preferred-actions { display: flex; align-items: center; gap: var(--sp-2); flex-wrap: wrap; }
+.preferred-target { font-size: var(--fs-xs); color: var(--text-mute); }
+.preferred-actions .preferred-isp { flex: 0 1 200px; width: auto; min-width: 0; }
+
+/* ---------- probes and ranges ---------- */
+
+.probe-list { display: flex; flex-direction: column; gap: var(--sp-2); margin-bottom: var(--sp-2); }
+.probe-row { display: flex; gap: var(--sp-2); align-items: center; }
+.probe-row input { flex: 1; min-width: 0; }
+
+/* ---------- the readings ---------- */
+
+/* Label over value, as many per row as the card holds. */
+.status-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
+  gap: var(--sp-4) var(--sp-5);
+  margin-top: var(--sp-4);
+}
+/* The row is drawn only while one of the readings has something to say. The script hides
+   an unknown reading one at a time, and a row with every one of them hidden would be a
+   gap the card keeps for a reading it does not have. */
+.status-items:not(:has(> :not([hidden]))) { display: none; }
+.status-item { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.status-item label { font-size: var(--fs-xs); line-height: 1.4; color: var(--text-mute); }
+.status-item span {
+  font-size: var(--fs-base);
+  font-weight: 500;
+  /* IPs, durations and timestamps: lining figures stop the row from shifting as the
+     values change. */
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+/* Shown instead of the readings while none of them is known: a row of dashes reads as a
+   page that has nothing to say, and this says which nothing it is. */
+.status-none {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: var(--fs-xs);
+  color: var(--text-mute);
+}
+
+/* What the round amounted to, in one line under the three cells it is about: a row of
+   the strip itself, so the conclusion the card states is one block and not a second
+   paragraph under it. */
+.status-notice {
+  grid-column: 1 / -1;
+  margin: var(--sp-3) 0 0;
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  line-height: 1.5;
+  /* The state line above carries the colour; this one is the way out of it, and a way
+     out is written in the second grey rather than in a second red. A round that failed
+     says so in ink instead of in the quiet grey. */
+  color: var(--text-dim);
+}
+/* Why the program reports an error belongs in the error colour, not the one that asks for
+   a hand. */
+
+
+/* A line of its own for news the readings cannot carry: the session is up while the login
+   list asked for another service type, and this is the way back. A line and not a dialog -
+   nothing is stopped while it is shown. */
+.degraded {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  margin-top: var(--sp-4);
+  padding: var(--sp-2) var(--sp-3);
+  background: var(--warn-weak);
+  border: 0;
+  border-radius: var(--radius-sm);
+  color: var(--warn);
+  font-size: var(--fs-xs);
+}
+.degraded-text { flex: 1; min-width: 0; margin: 0; }
+.degraded .btn { flex: none; }
+
+/* ---------- about ---------- */
+
+/* The facts of the card are label and value, two to a row: a path is read whole and takes
+   the row it is on. */
+.facts .pair { gap: var(--sp-1); }
+.facts .field { font-weight: 500; color: var(--text); }
+.about-actions {
+  justify-content: flex-start;
+  margin-top: var(--sp-4);
+}
+
+/* The exit sits under the card, behind a rule of its own: it is a fact about the program
+   rather than a step of the form, and it must stay reachable on a page whose bar has
+   nothing to save and is therefore not drawn. */
+.about-exit {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--sp-2) var(--sp-4);
+  flex-wrap: wrap;
+  margin-top: var(--sp-5);
+}
+.exit-hint {
+  flex: 1 1 320px;
+  margin: 0;
+  font-size: var(--fs-xs);
+  color: var(--text-mute);
+}
+
+.log {
+  margin: 0;
+  padding: var(--sp-3) var(--sp-4);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  max-height: 320px;
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-all;
+  font-size: var(--fs-xs);
+  line-height: 1.6;
+  color: var(--text-dim);
+}
+
+/* ---------- the bar that saves ---------- */
+
+/* The end of the form, where the button that saves it sits. It is worth a bar only while
+   there is something to save: an unchanged page has nothing to write, so the bar is not
+   drawn and the page keeps the height. Nothing else lives down here - the way out of the
+   program is in About, where a page with nothing to save can still reach it.
+
+   Two halves say the same sentence. syncActionbar() in app.js is the one that runs; the
+   :has() rule below is the fallback for a page whose script never ran or whose engine
+   does not know the selector, so it reads the same two facts - the badge the form raises,
+   and the toast - and nothing else. Both may stay: a disagreement between them is a bug
+   in one of them, not a reason to delete the other. */
+.actionbar {
+  grid-area: foot;
+  position: sticky;
+  bottom: 0;
+  z-index: 6;
+  min-height: var(--bar-h);
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+  box-shadow: var(--shadow-bar);
+}
+.actionbar-in {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  flex-wrap: wrap;
+  padding-top: var(--sp-3);
+  padding-bottom: var(--sp-3);
+}
+body:has(#dirtyBadge[hidden]):not(:has(#toast:not([hidden]))) .actionbar { display: none; }
+
+.dirty { font-size: var(--fs-xs); font-weight: 500; color: var(--warn); }
+.toast { font-size: var(--fs-xs); font-weight: 500; color: var(--ok); }
+.toast.bad { color: var(--err); }
+
+/* ---------- dialogs ---------- */
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--sp-5);
+  background: rgba(16, 24, 40, .48);
+}
+.modal-box {
+  width: min(460px, 100%);
+  max-height: 100%;
+  overflow: auto;
+  padding: var(--sp-5);
+  background: var(--surface);
+  border: 0;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-2);
+}
+.modal-box.small { width: min(400px, 100%); }
+.modal-box h2 { font-size: var(--fs-lg); font-weight: 600; letter-spacing: -0.01em; margin: 0 0 var(--sp-4); }
+.modal-step { margin-top: var(--sp-4); }
+.step-label { margin: 0 0 var(--sp-2); font-size: var(--fs-sm); font-weight: 500; color: var(--text-dim); }
+.modal-step input, .modal-step select { margin-bottom: var(--sp-2); }
+.modal-actions { display: flex; justify-content: flex-end; gap: var(--sp-2); margin-top: var(--sp-5); }
+.confirm-text { margin: 0; }
+
+.gone {
+  padding: var(--sp-6);
+  font-family: var(--font);
+  color: var(--text-dim);
+}
+
+/* ---------- narrow windows ---------- */
+
+/* The sidebar becomes the strip along the top of the window: the same brand, the same
+   three entries, one row. Everything else keeps its shape - the column was already one
+   column - and what shrinks is the gutter and the padding inside a card. */
+@media (max-width: 900px) {
+  body {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+      "side"
+      "main"
+      "foot";
+  }
+  html { scroll-padding-top: var(--sticky-h); }
+  a, button, input, select, textarea, summary, [tabindex] {
+    scroll-margin-top: var(--sticky-h);
+  }
+  .sidebar {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    align-self: stretch;
+    flex-direction: row;
+    align-items: center;
+    gap: var(--sp-4);
+    width: 100%;
+    height: auto;
+    padding: var(--sp-2) var(--sp-4);
+    border-right: 0;
+    border-bottom: 1px solid var(--border);
+    overflow: visible;
+  }
+  .brand { flex: none; padding-bottom: 0; border-bottom: 0; }
+  .brand-mark { width: 26px; height: 26px; }
+  .brand-name { font-size: var(--fs-sm); }
+  .tablist { flex-direction: row; margin-left: auto; }
+  .tab { width: auto; }
+  .tab-icon { display: none; }
+  /* The foot of the sidebar is one line of the strip: the address, without the sentence
+     that would push the three entries off it. */
+  .side-foot {
+    flex: none;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 0;
+    padding-top: 0;
+    padding-left: var(--sp-4);
+    border-top: 0;
+    border-left: 1px solid var(--border);
+    max-width: 32ch;
+  }
+  .side-note, .side-label { display: none; }
+  .side-repo {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+  .wrap { padding-left: var(--sp-4); padding-right: var(--sp-4); }
+  .pagehead { padding-top: var(--sp-4); }
+  .page-title { font-size: 1.125rem; }
+  main { padding-top: var(--sp-3); padding-bottom: var(--sp-6); }
+  .statusband {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+    gap: var(--sp-3) var(--sp-4);
+    margin-left: calc(-1 * var(--sp-4));
+    margin-right: calc(-1 * var(--sp-4));
+    padding-left: var(--sp-4);
+    padding-right: var(--sp-4);
+  }
+  .band-cell + .band-cell, .status-detail, .band-more { padding-left: var(--sp-4); }
+}
+
+@media (max-width: 640px) {
+  .card { padding: var(--sp-4); }
+  .panel.active { gap: var(--sp-5); }
+  .brand-text { display: none; }
+  .pagehead-in { gap: var(--sp-2); }
+  .statusband { grid-template-columns: minmax(0, 1fr); }
+  .band-cell + .band-cell, .status-detail, .band-more {
+    border-left: 0;
+    padding-left: 0;
+    border-top: 1px solid var(--border);
+    padding-top: var(--sp-2);
+  }
+  .status-detail, .band-more { justify-self: stretch; }
+  .card-actions { width: 100%; }
+  .degraded { align-items: flex-start; flex-direction: column; gap: var(--sp-2); }
+  .actionbar-in { gap: var(--sp-2); }
+  .actionbar-in .btn { flex: 1 1 auto; }
+  /* An account's name and the badges and tools beside it do not fit one line at this
+     width, and the name - the thing a reader looks for - is what the ellipsis was eating:
+     "Disabled" is longer than 已停用, so the title was cut to 202208040… in English only.
+     The bar wraps instead, the name keeps its width, and the switch and the tools move to
+     a line of their own when they must. */
+  .account-head { flex-wrap: wrap; }
+  .account-title { flex: 1 1 120px; white-space: normal; overflow-wrap: anywhere; }
+  .about-exit { justify-content: flex-start; }
+}
+
+/* ---------- motion ---------- */
+
+/* The only movement is the handful of hover and focus transitions; someone who asked for
+   less gets none. */
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}

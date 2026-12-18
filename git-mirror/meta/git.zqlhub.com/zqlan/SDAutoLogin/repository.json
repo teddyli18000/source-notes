@@ -1,0 +1,40 @@
+{
+  "archived": false,
+  "created_at": "2026-09-20T07:39:21+08:00",
+  "default_branch": "main",
+  "description": "Soochow Wi-Fi /Ethernet keeps ghosting you? This auto network guard & login buddy has your back.\r\n\r\nFor Soochow University buddies cursed by periodic disconnects: auto network guard & login sidekick.",
+  "full_name": "zqlan/SDAutoLogin",
+  "html_url": "https://git.zqlhub.com/zqlan/SDAutoLogin",
+  "id": 36,
+  "language": "Go",
+  "name": "SDAutoLogin",
+  "owner": {
+    "active": false,
+    "avatar_url": "https://git.zqlhub.com/avatars/ab47aba10026519169bed020a1e753c2",
+    "created": "2026-05-30T17:49:40+08:00",
+    "description": "",
+    "email": "zqlan@suda.edu.cn",
+    "followers_count": 0,
+    "following_count": 0,
+    "full_name": "",
+    "html_url": "https://git.zqlhub.com/zqlan",
+    "id": 1,
+    "is_admin": false,
+    "language": "",
+    "last_login": "0001-01-01T00:00:00Z",
+    "location": "",
+    "login": "zqlan",
+    "login_name": "",
+    "prohibit_login": false,
+    "restricted": false,
+    "source_id": 0,
+    "starred_repos_count": 0,
+    "username": "zqlan",
+    "visibility": "public",
+    "website": ""
+  },
+  "topics": [
+    "toys"
+  ],
+  "website": ""
+}
