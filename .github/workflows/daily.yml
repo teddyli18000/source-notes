@@ -1,0 +1,49 @@
+name: AIHOT
+on:
+  schedule:
+    - cron: '37 23 * * *'
+    - cron: '53 23 * * *'
+    - cron: '19 0 * * *'
+    - cron: '3 2 * * *'
+    - cron: '37 8 * * *'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: Beijing date YYYY-MM-DD (blank for today)
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: aihot
+  queue: max
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 32
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout: ai-daily
+      - name: Check and publish both originals
+        env:
+          CRON: ${{ github.event.schedule }}
+          DAY: ${{ inputs.date }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python3 -u ai-daily/collect.py 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
+          git add -- ai-daily/data
+          git diff --cached --quiet && exit 0
+          git commit -m "Archive AIHOT $(git diff --cached --name-only | head -1 | cut -d/ -f3-5)"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              echo "Published $(date -u -Iseconds) $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            git fetch origin main
+            git rebase FETCH_HEAD
+          done
+          exit 1
+        shell: bash
