@@ -40,17 +40,17 @@ class ImportTest(unittest.TestCase):
                     get.return_value.__enter__.return_value.iter_content.return_value = [b"abc"]
                     self.assertEqual(mirror.snapshot(key), "added")
                     self.assertEqual(mirror.snapshot(key), "unchanged")
-                    self.assertEqual(git("show", f"HEAD:git-mirror/meta/{key}/assets/1/5/one.bin"), "abc")
+                    self.assertEqual(git("show", f"HEAD:git-mirror/project/releases/1/one.bin"), "abc")
                     Path("src/README.md").unlink()
                     upstream("LICENSE", "new")
                     asset["size"] = 4
                     with self.assertRaises(ValueError):
                         mirror.snapshot(key)
-                    self.assertEqual(git("show", f"HEAD:git-mirror/data/{key}/README.md"), "original")
+                    self.assertEqual(git("show", f"HEAD:git-mirror/project/source/README.md"), "original")
                     asset["size"] = 3
                     self.assertEqual(mirror.snapshot("github.com/other/repo"), "added")
                     self.assertEqual(mirror.snapshot(key), "updated")
-                    self.assertNotIn("README.md", git("ls-tree", "-r", "HEAD"))
+                    self.assertNotIn("/source/README.md", git("ls-tree", "-r", "HEAD"))
                     self.assertEqual(git("rev-list", "--count", "HEAD"), "4")
             finally:
                 os.chdir(original)

@@ -1,0 +1,1780 @@
+[
+  {
+    "digest": "sha256:566a0893ca41b33d91c0a576f81b9ed7a0f92310faffbe802f2d5685dea2b162",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.4/sdautologin-1.3.4-1-aarch64.pkg.tar.zst"
+    ],
+    "size": 2664504
+  },
+  {
+    "digest": "sha256:c206a2b559136f4ac38adddbc514ebb5fa0cac67404f73a3e997db71dbfdc429",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.4/sdautologin-1.3.4-1.aarch64.rpm"
+    ],
+    "size": 3257159
+  },
+  {
+    "digest": "sha256:52bad81a1ff88361b3be82e24c0f0f55ca6882fe1270fe2c331fb33829d24a4c",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.4/sdautologin_1.3.4-1_amd64.deb"
+    ],
+    "size": 3582764
+  },
+  {
+    "digest": "sha256:b8b75171d6aadf9d577438acb118eb8d497cb5f3f1f04000adeaaf360492edb5",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.4/sdautologin_1.3.4-1_arm64.deb"
+    ],
+    "size": 3263838
+  },
+  {
+    "digest": "sha256:81484d5f102f16207e807eb2a659bada652cad7e9d485ca20083d9d2d7770028",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.4/sdautologin_1.3.4-1_armhf.deb"
+    ],
+    "size": 3441320
+  },
+  {
+    "digest": "sha256:7a0f7f6d07637381dff18faf29bff9af4f561a8a350baa60aa1029c461efc601",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.4/sdautologin-1.3.4-1.armv7hl.rpm"
+    ],
+    "size": 3437878
+  },
+  {
+    "digest": "sha256:483387cb5b99926a9d2686676a46e2c3086c0fc1b613daa46ae6aca60a5ea6cf",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.4/sdautologin_1.3.4-1_i386.deb"
+    ],
+    "size": 3466532
+  },
+  {
+    "digest": "sha256:dd46173058dd5ec38f10d8d4045e49fd7f79774ffb189baa16a3b5343a66086a",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.4/sdautologin-1.3.4-1.i686.rpm"
+    ],
+    "size": 3463096
+  },
+  {
+    "digest": "sha256:f8e0ca8baa97121810458807cfa289f1ac8413f2c9d660b02693c6e4ad5b7e8c",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.4/sdautologin_1.3.4-1_mips_24kc.ipk"
+    ],
+    "size": 3263146
+  },
+  {
+    "digest": "sha256:59b9d2030730c41f14fa20915c2ed77bf6eef8472edeb20ffae23fbb86a9c240",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.4/sdautologin_1.3.4-1_mipsel_24kc.ipk"
+    ],
+    "size": 3248266
+  },
+  {
+    "digest": "sha256:5c0963a2fbf4224f36364cb278e606b5bc4a9ece2c97a6bfb2b72576585b74f4",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.4/sdautologin-1.3.4-1-x86_64.pkg.tar.zst"
+    ],
+    "size": 2979403
+  },
+  {
+    "digest": "sha256:4e71d1282de274e53c23ee799a71241e295467bd10214c82dc9ead8781bd52cd",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.4/sdautologin-1.3.4-1.x86_64.rpm"
+    ],
+    "size": 3576148
+  },
+  {
+    "digest": "sha256:4cba6460dae4443015ffe5c7e3336f3df00e8f74cbde7a97e8a509c5e8b6442d",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.4/SDAutoLogin-1.3.4-windows-386.zip"
+    ],
+    "size": 3652655
+  },
+  {
+    "digest": "sha256:21200a718e89a0a27b8a732e5eae1d872b0af0e4d88ecad32b85aa166e9dbca0",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.4/SDAutoLogin-1.3.4-windows-amd64.zip"
+    ],
+    "size": 3729967
+  },
+  {
+    "digest": "sha256:e59be99db0b6c6c778b48fe993ea43e411afc17dbf8f0644059a9d8db22d9c47",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.4/SDAutoLogin-1.3.4-windows-arm64.zip"
+    ],
+    "size": 3350898
+  },
+  {
+    "digest": "sha256:b4250b6010d6cc92a1e711d81c2cc3f6c54b6af82f08945e6e49d364e80d11e3",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.4/SDAutoLogin-app-linux-amd64"
+    ],
+    "size": 10744888
+  },
+  {
+    "digest": "sha256:9679e68498eb93aa352f61bc56cd7f1711794a300b8af6bc6ee68a5960d42769",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.4/SDAutoLogin-app-windows-amd64.exe"
+    ],
+    "size": 9116672
+  },
+  {
+    "digest": "sha256:b0bedbb046dfb1f7ccc75be23381887c76db124b9651d78654f69961e54297fa",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.4/SHA256SUMS"
+    ],
+    "size": 1682
+  },
+  {
+    "digest": "sha256:717942bb40d0f6888a6f43d10388c4da8ec9a137accd67437682f9f684a81075",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.4/SHA256SUMS.sig"
+    ],
+    "size": 98
+  },
+  {
+    "digest": "sha256:e83864666b28f34e75de4d7a7bf4979c15704c89c9bd83ed616436272e8a152c",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.3/sdautologin-1.3.3-1-aarch64.pkg.tar.zst"
+    ],
+    "size": 2664175
+  },
+  {
+    "digest": "sha256:682e8508ec53037ddd8181cc2feae8ce2331f63dfc7497f1a66e9a03aeb29516",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.3/sdautologin-1.3.3-1.aarch64.rpm"
+    ],
+    "size": 3256931
+  },
+  {
+    "digest": "sha256:b0618156f486227934a0bcda2654edf8ca6ae7081178630191fabaff59de2887",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.3/sdautologin_1.3.3-1_amd64.deb"
+    ],
+    "size": 3582538
+  },
+  {
+    "digest": "sha256:309bfaaadbafecabef414fcab9e4a471fef4972272b2ce6ac5d3a5ab34aaf362",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.3/sdautologin_1.3.3-1_arm64.deb"
+    ],
+    "size": 3263616
+  },
+  {
+    "digest": "sha256:1976660e18ecd6e4a2e86b2bf5b5ea00817276c296b4c02312e9664630dc1deb",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.3/sdautologin_1.3.3-1_armhf.deb"
+    ],
+    "size": 3441104
+  },
+  {
+    "digest": "sha256:eed123a73487a087aac50f7f08eb5e5522cbc9002a9f4e519c83461f7956f9a1",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.3/sdautologin-1.3.3-1.armv7hl.rpm"
+    ],
+    "size": 3437664
+  },
+  {
+    "digest": "sha256:dd03add9107c8cb5820e46250bf4d083b71ed90738ba41e816e582a825e2773e",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.3/sdautologin_1.3.3-1_i386.deb"
+    ],
+    "size": 3466320
+  },
+  {
+    "digest": "sha256:4c61a58c62b0d8c8f2d97e5aff3bbbb199ff4256ab4b3badbd09f6840c213e83",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.3/sdautologin-1.3.3-1.i686.rpm"
+    ],
+    "size": 3462863
+  },
+  {
+    "digest": "sha256:b0bbbf9d9b84e4bf0b1166a403759af2a8957677e2ba6e7a37d5b30293b5e0dc",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.3/sdautologin_1.3.3-1_mips_24kc.ipk"
+    ],
+    "size": 3263172
+  },
+  {
+    "digest": "sha256:8c21b75b6ba4cd20f436e564bb676b3dfe7f1e0642236a9751ae4509ba6443fa",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.3/sdautologin_1.3.3-1_mipsel_24kc.ipk"
+    ],
+    "size": 3248314
+  },
+  {
+    "digest": "sha256:cdb3174619742383d8c299c23469ae5fdae2358c7bb9b100b1fb863e1072c86c",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.3/sdautologin-1.3.3-1-x86_64.pkg.tar.zst"
+    ],
+    "size": 2979119
+  },
+  {
+    "digest": "sha256:ff36731c3403cf87ae29f51a88fa45429cbd56ba291803d73dc8ea67c961e59f",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.3/sdautologin-1.3.3-1.x86_64.rpm"
+    ],
+    "size": 3575930
+  },
+  {
+    "digest": "sha256:5a15d62a9f767138e67cc84fdadce2cfdcf4bd514fa1d6c66e06e27eb74bfaec",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.3/SDAutoLogin-1.3.3-windows-386.zip"
+    ],
+    "size": 3652613
+  },
+  {
+    "digest": "sha256:b2162d4dc73b7487cb384c616ddd00dda587b327f321bb50d41039a03faa52d5",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.3/SDAutoLogin-1.3.3-windows-amd64.zip"
+    ],
+    "size": 3729925
+  },
+  {
+    "digest": "sha256:0d654066be0f0ad70fdb1857f38fdd61d9a18c47342d0dbec84ab72496b9ae3c",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.3/SDAutoLogin-1.3.3-windows-arm64.zip"
+    ],
+    "size": 3350858
+  },
+  {
+    "digest": "sha256:6cd153db3e0336a3e9f18bdd20a7da6ce97407cdbfda39efefa0fa7eda3961c7",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.3/SDAutoLogin-app-linux-amd64"
+    ],
+    "size": 10744888
+  },
+  {
+    "digest": "sha256:024ccc3a81728373a9dfe0bfdf1f1c75e0078fa7092636b8a2eb711a2d4a8357",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.3/SDAutoLogin-app-windows-amd64.exe"
+    ],
+    "size": 9116672
+  },
+  {
+    "digest": "sha256:3b9973f5cd27c64d148c39bb6e8b9deaac5ef73c826638494f02decb89821535",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.3/SHA256SUMS"
+    ],
+    "size": 1488
+  },
+  {
+    "digest": "sha256:d5f545b3f8ac8673e77faf9d9075f2f69e7bc0b231156ae64e2c2575cd77a92c",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.3/SHA256SUMS.sig"
+    ],
+    "size": 98
+  },
+  {
+    "digest": "sha256:45ef33cc95af30329ed094b3b591f399892bcc12a7d50ef7c33f6f98e5cc06d7",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.2/sdautologin-1.3.2-1-aarch64.pkg.tar.zst"
+    ],
+    "size": 2662977
+  },
+  {
+    "digest": "sha256:3c7c498cfb7e9acce99a2fd66d6683e0a858193167cb98cfa6cea9713cba3ebf",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.2/sdautologin-1.3.2-1.aarch64.rpm"
+    ],
+    "size": 3255901
+  },
+  {
+    "digest": "sha256:758daa788623c38dfdf5b29d45d6d808ab918b00fedd1fb77173080916fea26a",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.2/sdautologin_1.3.2-1_amd64.deb"
+    ],
+    "size": 3581444
+  },
+  {
+    "digest": "sha256:4a536e5a58eea060c3f34966862303db57f4e13ceb2e3a24d1d78eb2110928a4",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.2/sdautologin_1.3.2-1_arm64.deb"
+    ],
+    "size": 3262644
+  },
+  {
+    "digest": "sha256:8b54a6ec9eebc48e7c16e08124842d2aa56ddaac6a9e18309de7e912b0c99282",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.2/sdautologin_1.3.2-1_armhf.deb"
+    ],
+    "size": 3440302
+  },
+  {
+    "digest": "sha256:650f4ee4b6bee9896884c5db3119c53474f77ba495468808fcb944f9cc192aa6",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.2/sdautologin-1.3.2-1.armv7hl.rpm"
+    ],
+    "size": 3436791
+  },
+  {
+    "digest": "sha256:62656650625408e5bbb6bb5d66faf26f58615d2a2fd06e97752d733dcb58dca8",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.2/sdautologin_1.3.2-1_i386.deb"
+    ],
+    "size": 3465326
+  },
+  {
+    "digest": "sha256:9e4b6a8f6cead3c1eaa4199f2f85f590711d60a79d113848aba736d1cb7303d9",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.2/sdautologin-1.3.2-1.i686.rpm"
+    ],
+    "size": 3461847
+  },
+  {
+    "digest": "sha256:74a539d43b1300a278144c05ccd7f453d16067a8fe876dd672644babb43bbe1c",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.2/sdautologin_1.3.2-1_mips_24kc.ipk"
+    ],
+    "size": 3263160
+  },
+  {
+    "digest": "sha256:50a9cda1da344e3301804745a868fa6e4334d3f8ac61f06c645c80849f89d6b2",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.2/sdautologin_1.3.2-1_mipsel_24kc.ipk"
+    ],
+    "size": 3247880
+  },
+  {
+    "digest": "sha256:35bfc5d1f2c70ddea45d2e36495a6e0b3fdc265ed08c1c9ae4be683943e5b20c",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.2/sdautologin-1.3.2-1-x86_64.pkg.tar.zst"
+    ],
+    "size": 2978733
+  },
+  {
+    "digest": "sha256:2160c70d757f04d1246e62248ad5c10569bb19510937648025c0d620755599b4",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.2/sdautologin-1.3.2-1.x86_64.rpm"
+    ],
+    "size": 3574986
+  },
+  {
+    "digest": "sha256:37f1d1fc45db4d094905609829665425c3a8bfe65bd9ea8f2869c20393f7361a",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.2/SDAutoLogin-1.3.2-windows-386.zip"
+    ],
+    "size": 3650876
+  },
+  {
+    "digest": "sha256:c605e6572f49a0ef8071a0ba8306e332eff665c814f90d3669cfec8ab420770e",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.2/SDAutoLogin-1.3.2-windows-amd64.zip"
+    ],
+    "size": 3726723
+  },
+  {
+    "digest": "sha256:769a98769f6b83614a70d9ce75e3165968c150e8d04706ed9275f2d98bf122f9",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.2/SDAutoLogin-1.3.2-windows-arm64.zip"
+    ],
+    "size": 3346404
+  },
+  {
+    "digest": "sha256:bee83194ae59fa76cac814147b2b4d100ac6eebd4355191c0a0369e5e248f5e3",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.2/SHA256SUMS"
+    ],
+    "size": 1488
+  },
+  {
+    "digest": "sha256:8884ab14639466bf53ad9f8ae87f1200a03a940f37a6a12c342d4c03a6d0a33b",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.2/SHA256SUMS.sig"
+    ],
+    "size": 98
+  },
+  {
+    "digest": "sha256:86c701b6023a60ce7bcb6410cd1ca91d411dc5c1e45c32a107923822c836080d",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.1/sdautologin-1.3.1-1-aarch64.pkg.tar.zst"
+    ],
+    "size": 2662242
+  },
+  {
+    "digest": "sha256:6261a8a34c16b704bf8cfb8a71fe14955f5af64b2fbed7a45f60453a1ee18317",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.1/sdautologin-1.3.1-1.aarch64.rpm"
+    ],
+    "size": 3255193
+  },
+  {
+    "digest": "sha256:34d5eae7e9274420c068962b6244fa8b77938ab734b69d66e25229d2c46d7547",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.1/sdautologin_1.3.1-1_amd64.deb"
+    ],
+    "size": 3580790
+  },
+  {
+    "digest": "sha256:cf5a530d8191bc262d666ec0e4dbafcfc90e973e741a93320bd50c2807bdc3e4",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.1/sdautologin_1.3.1-1_arm64.deb"
+    ],
+    "size": 3261878
+  },
+  {
+    "digest": "sha256:2431c27d38b8471dec31a78bc81603d2c33a6e6a8ab624a409690b4918bf1f0c",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.1/sdautologin_1.3.1-1_armhf.deb"
+    ],
+    "size": 3439826
+  },
+  {
+    "digest": "sha256:da121c9805f7f99ac25aa0ee33b16b4f17e395a3c972074ccdd03aa9f72b2999",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.1/sdautologin-1.3.1-1.armv7hl.rpm"
+    ],
+    "size": 3436309
+  },
+  {
+    "digest": "sha256:f1d408e2fa0f25c620ac525b4c33e227d80804514b1148b1ab79b2f68f8461cb",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.1/sdautologin_1.3.1-1_i386.deb"
+    ],
+    "size": 3464862
+  },
+  {
+    "digest": "sha256:ed1bdead30be2fba1dd8eac8b590107befce45cc6358998e21aa727f9286ba72",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.1/sdautologin-1.3.1-1.i686.rpm"
+    ],
+    "size": 3461455
+  },
+  {
+    "digest": "sha256:a5a059322b5c9ecedf9575ca08cd51d9e6f9974e59c401c70be6647884cb22c4",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.1/sdautologin_1.3.1-1_mips_24kc.ipk"
+    ],
+    "size": 3263018
+  },
+  {
+    "digest": "sha256:a871395db0dcd6c51e5e9797d62cf4edf2382fa1a94153e2c0edb2fff76dd923",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.1/sdautologin_1.3.1-1_mipsel_24kc.ipk"
+    ],
+    "size": 3247852
+  },
+  {
+    "digest": "sha256:b9ef88e35161d05ce419c72e0058054c1fd8b56bcc69f648d4a94df4de8b85a0",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.1/sdautologin-1.3.1-1-x86_64.pkg.tar.zst"
+    ],
+    "size": 2978008
+  },
+  {
+    "digest": "sha256:819b261ebbcb2320e7b92a5fc12b486eb27bec2ec3085c92ff371ab479014de0",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.1/sdautologin-1.3.1-1.x86_64.rpm"
+    ],
+    "size": 3574536
+  },
+  {
+    "digest": "sha256:a8cf0a4d2cfd6ee9f7cdc87b19d3b0be83f01122050a920666a7172592f5bfed",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.1/SDAutoLogin-1.3.1-windows-386.zip"
+    ],
+    "size": 3643072
+  },
+  {
+    "digest": "sha256:13eaf9b2e2bda37db21ed61266da0a0ef2653ed5f88786abef5ea1d1a7b5ce93",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.1/SDAutoLogin-1.3.1-windows-amd64.zip"
+    ],
+    "size": 3720155
+  },
+  {
+    "digest": "sha256:d181a520e4c2f1dbdb02831e14daac7bb22aa42496f351ff47f61537c5632258",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.1/SDAutoLogin-1.3.1-windows-arm64.zip"
+    ],
+    "size": 3343921
+  },
+  {
+    "digest": "sha256:8f69a1044ded820f439bffc7d3da9deec037da49c4f4510a999156f9001bda3e",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.1/SHA256SUMS"
+    ],
+    "size": 1488
+  },
+  {
+    "digest": "sha256:6e14f15f86fe880bddadb641508ce9745bb613d2f662dd9c51d402fcf9bdba17",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.1/SHA256SUMS.sig"
+    ],
+    "size": 98
+  },
+  {
+    "digest": "sha256:819b4d2c09b922409b1860a8abed8e25e2c5b73d63fcb3618d95a11bd6ccd98f",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0/sdautologin-1.3.0-1-aarch64.pkg.tar.zst"
+    ],
+    "size": 2656494
+  },
+  {
+    "digest": "sha256:7670b1b6963bb93523ca8e87365581d6df137f4040167ffd173c65b961c9a269",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0/sdautologin-1.3.0-1.aarch64.rpm"
+    ],
+    "size": 3248659
+  },
+  {
+    "digest": "sha256:40b9bf12bf5b129f5d816242e60c4cbccf45ede9fd01e0370aed6fdef0f285dc",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0/sdautologin_1.3.0-1_amd64.deb"
+    ],
+    "size": 3570798
+  },
+  {
+    "digest": "sha256:594f20be4c9f3831705e757602ff659e49d7cc1d4e28da2121ed575b8ae7b15e",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0/sdautologin_1.3.0-1_arm64.deb"
+    ],
+    "size": 3252650
+  },
+  {
+    "digest": "sha256:b790bce68b9c6b7e41bfbdfba52c69ec523606c5a8a20a5740ca78b3edcdc4e0",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0/sdautologin_1.3.0-1_armhf.deb"
+    ],
+    "size": 3429982
+  },
+  {
+    "digest": "sha256:781d2100dd330ce9815f31aea1ba26ed08d7f21c1455044119208351c54df45b",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0/sdautologin-1.3.0-1.armv7hl.rpm"
+    ],
+    "size": 3428564
+  },
+  {
+    "digest": "sha256:d40410da4f2be6931b7b22126f559acd82d791981b545a60ae53095a5b2a111e",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0/sdautologin_1.3.0-1_i386.deb"
+    ],
+    "size": 3456972
+  },
+  {
+    "digest": "sha256:9bc1b85bceb6da9392400343cc88bc62cee5c4c8c9a4abd66e5f9712c44a650b",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0/sdautologin-1.3.0-1.i686.rpm"
+    ],
+    "size": 3454401
+  },
+  {
+    "digest": "sha256:0182b345cd60addbf9548aa95ca2f319b5683b66798d113d0e0f3c64729a25f6",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0/sdautologin_1.3.0-1_mips_24kc.ipk"
+    ],
+    "size": 3255048
+  },
+  {
+    "digest": "sha256:8cbfb368a51c8e5eac604b3cdd6112565fc7cd9d2def3dfdf73811f089940aca",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0/sdautologin_1.3.0-1_mipsel_24kc.ipk"
+    ],
+    "size": 3241136
+  },
+  {
+    "digest": "sha256:c64b3280f760815023ebead874d7c3462feb15fc558ed5fab3f149d5345edc9b",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0/sdautologin-1.3.0-1-x86_64.pkg.tar.zst"
+    ],
+    "size": 2971024
+  },
+  {
+    "digest": "sha256:9f118bd118d9e3543adda8491bd7def17644518717c9acb77959d98e3fe1132e",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0/sdautologin-1.3.0-1.x86_64.rpm"
+    ],
+    "size": 3566430
+  },
+  {
+    "digest": "sha256:6887f1cbbe34c0f52108395879beab7ce3aaeebb8fd144488e8ebc72d1f71d81",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0/SDAutoLogin-1.3.0-windows-386.zip"
+    ],
+    "size": 3631799
+  },
+  {
+    "digest": "sha256:f8f88cce278a618a1ed807e7bef3a53e81c75492ec721c5a0230df5ecd971296",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0/SDAutoLogin-1.3.0-windows-amd64.zip"
+    ],
+    "size": 3711078
+  },
+  {
+    "digest": "sha256:7c8915049e154a6307315a3537e5976c2a85f9e85132648c4cf38580db3be886",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0/SDAutoLogin-1.3.0-windows-arm64.zip"
+    ],
+    "size": 3333664
+  },
+  {
+    "digest": "sha256:f15a43ef6ffa2cef3b80018870464da6b6745af9a99dc6d8c50a79d2d7557715",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0/SHA256SUMS"
+    ],
+    "size": 1488
+  },
+  {
+    "digest": "sha256:2e316a95207ec048ce78e8b96b869248acb653c13c6716bcdd6d9ac784fab3e8",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0/SHA256SUMS.sig"
+    ],
+    "size": 98
+  },
+  {
+    "digest": "sha256:3a77dd6a70c581756118663a88422246acfb675b58aa5434436a364fe0daf601",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.6/sdautologin-1.3.0-0.1.rc.6.aarch64.rpm"
+    ],
+    "size": 3248185
+  },
+  {
+    "digest": "sha256:6bb6992462297d992aee973226a4f59f48ee9d15ed42987a191105cec2eb4b11",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.6/sdautologin-1.3.0-0.1.rc.6.armv7hl.rpm"
+    ],
+    "size": 3427958
+  },
+  {
+    "digest": "sha256:8bdd59936b286e9ee4c704f9048c785b7a095ebac5f1f563c2149d9295421cc0",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.6/sdautologin-1.3.0-0.1.rc.6.i686.rpm"
+    ],
+    "size": 3453999
+  },
+  {
+    "digest": "sha256:00eab4d5dd760b2313b7fd5300c0d654addefc425f2772dc111542c9bc4c0299",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.6/sdautologin-1.3.0-0.1.rc.6.x86_64.rpm"
+    ],
+    "size": 3565958
+  },
+  {
+    "digest": "sha256:b0ddb7abbf4c4b8dcd31b1b5b9ce365111d7f616ac0cd175e938878fc1996c92",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.6/sdautologin-1.3.0rc.6-1-aarch64.pkg.tar.zst"
+    ],
+    "size": 2656428
+  },
+  {
+    "digest": "sha256:4c6ea0c87e51396d6e7fa58372bfcdec5bfaee61b69d96b571de850687c02b09",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.6/sdautologin_1.3.0~rc.6-1_amd64.deb"
+    ],
+    "size": 3570404
+  },
+  {
+    "digest": "sha256:302baeae36793317acc5c002319f3e62a2cd3cff7af89d8c5754aed0cf334821",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.6/sdautologin_1.3.0~rc.6-1_arm64.deb"
+    ],
+    "size": 3252222
+  },
+  {
+    "digest": "sha256:736f569f799f794c7be599e41c00ba2fb3ec98a6f29de96cc018c6634b92c671",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.6/sdautologin_1.3.0~rc.6-1_armhf.deb"
+    ],
+    "size": 3429354
+  },
+  {
+    "digest": "sha256:57a24c5eeb6b50310841dceb3199ab799a2d4a220e01e5f6eaaee86618286285",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.6/sdautologin_1.3.0~rc.6-1_i386.deb"
+    ],
+    "size": 3456598
+  },
+  {
+    "digest": "sha256:b0c1f516ba7c45be2eb4fa1847dabfb1a865ccff89e5536ae28e12ae661ec070",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.6/sdautologin_1.3.0~rc.6-1_mips_24kc.ipk"
+    ],
+    "size": 3255074
+  },
+  {
+    "digest": "sha256:43d6f4210c8b602d7963428371527d99c534d653a4367ecb4f7fdbb88760d134",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.6/sdautologin_1.3.0~rc.6-1_mipsel_24kc.ipk"
+    ],
+    "size": 3241276
+  },
+  {
+    "digest": "sha256:8920fbbc7c1ec15cd53cb34cdba5c95f2113117a89549bdb7da5cf8f073ce9b5",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.6/sdautologin-1.3.0rc.6-1-x86_64.pkg.tar.zst"
+    ],
+    "size": 2970772
+  },
+  {
+    "digest": "sha256:4cf6915819433e57cdd5979cf7027056c23a5302776b1a347eb15519fa3932ab",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.6/SDAutoLogin-1.3.0-rc.6-windows-386.zip"
+    ],
+    "size": 3631831
+  },
+  {
+    "digest": "sha256:891186f8e545746c7ec2672c730c0e51156ae4090025ee54c8a6151e24da774b",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.6/SDAutoLogin-1.3.0-rc.6-windows-amd64.zip"
+    ],
+    "size": 3710954
+  },
+  {
+    "digest": "sha256:68a80ba996ec23c44d77a893dccfcb9805c6e597b4c0efcbfd4926ea4a99a510",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.6/SDAutoLogin-1.3.0-rc.6-windows-arm64.zip"
+    ],
+    "size": 3334027
+  },
+  {
+    "digest": "sha256:f5a5c013244030cb06e34329051a91e8571d790c25422227391deacf9600b57e",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.6/SHA256SUMS"
+    ],
+    "size": 1569
+  },
+  {
+    "digest": "sha256:632f341c892aa5380af23de2131d6028306d27eb09ca8ef3898741e87ddbd9c7",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.6/SHA256SUMS.sig"
+    ],
+    "size": 98
+  },
+  {
+    "digest": "sha256:174ae0ef1f5457cbd1d1ffba2eb2186ebc7e52270326355782abdda99ab8d047",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.5/sdautologin-1.3.0-0.1.rc.5.aarch64.rpm"
+    ],
+    "size": 3247617
+  },
+  {
+    "digest": "sha256:5c2fbe0223e7c9f9561fc36bb17c1f4836fc6fc7b7bc92d08a1cabbeb4c761ee",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.5/sdautologin-1.3.0-0.1.rc.5.armv7hl.rpm"
+    ],
+    "size": 3426811
+  },
+  {
+    "digest": "sha256:fcea541ee014e9052a9a847514d5d8521ef4db2076cbe63ddde31d39d48703ee",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.5/sdautologin-1.3.0-0.1.rc.5.i686.rpm"
+    ],
+    "size": 3453541
+  },
+  {
+    "digest": "sha256:3c2295c5be9fa18ddc37489725efc095f450e25eaa17117d569f6fe14fcdb127",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.5/sdautologin-1.3.0-0.1.rc.5.x86_64.rpm"
+    ],
+    "size": 3564958
+  },
+  {
+    "digest": "sha256:ff5c76297991649797aa97ee339eceb21fc56715bf3e04cdcfcda9cb59cc3fac",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.5/sdautologin-1.3.0rc.5-1-aarch64.pkg.tar.zst"
+    ],
+    "size": 2654729
+  },
+  {
+    "digest": "sha256:524e06a04cbecc181306782e8ee6a8f6d24c0216ab763c6bd5ea459b8e607551",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.5/sdautologin_1.3.0~rc.5-1_amd64.deb"
+    ],
+    "size": 3568974
+  },
+  {
+    "digest": "sha256:8ab5a3773c50f678b7605f59c6b90786089865f91b2de5dc46df9f4a77acb547",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.5/sdautologin_1.3.0~rc.5-1_arm64.deb"
+    ],
+    "size": 3251572
+  },
+  {
+    "digest": "sha256:c90e0cabcdc281529bc05d06737ad96e629b72e1fe123e34ad3295e0ce78ed8e",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.5/sdautologin_1.3.0~rc.5-1_armhf.deb"
+    ],
+    "size": 3428746
+  },
+  {
+    "digest": "sha256:e49edcd90e648ae262c85d1ffb823145d2b7d8c149033430578583143981ece3",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.5/sdautologin_1.3.0~rc.5-1_i386.deb"
+    ],
+    "size": 3457302
+  },
+  {
+    "digest": "sha256:4a4dd0f0dbb6865a15979f6013d359e08c3e624d73c93c91ac5542e38be75856",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.5/sdautologin_1.3.0~rc.5-1_mips_24kc.ipk"
+    ],
+    "size": 3250586
+  },
+  {
+    "digest": "sha256:b0d124f3df70bd81734d1a996c81957d9d199eecbb6d81afd42adb33f0be6965",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.5/sdautologin_1.3.0~rc.5-1_mipsel_24kc.ipk"
+    ],
+    "size": 3237320
+  },
+  {
+    "digest": "sha256:38a878c8fd665735dab43750d94a8de03507578edbe53fa45f19f7ac8c5a95b6",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.5/sdautologin-1.3.0rc.5-1-x86_64.pkg.tar.zst"
+    ],
+    "size": 2969202
+  },
+  {
+    "digest": "sha256:08c0bbf16fccadac4fea35029ab2361ea25f85b3cd7578cce917e779d9a1c6dc",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.5/SDAutoLogin-1.3.0-rc.5-windows-386.zip"
+    ],
+    "size": 3629798
+  },
+  {
+    "digest": "sha256:761e9a60461f5a9de9a00d2436a9994a1255d1391e8073692a0df25c773cca50",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.5/SDAutoLogin-1.3.0-rc.5-windows-amd64.zip"
+    ],
+    "size": 3705938
+  },
+  {
+    "digest": "sha256:292245d9ca9839c65bb4aa24907349f46e25051bfe0db8b83f3335dd6aad5ad3",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.5/SDAutoLogin-1.3.0-rc.5-windows-arm64.zip"
+    ],
+    "size": 3328142
+  },
+  {
+    "digest": "sha256:f504203dcfb514d74d797d86495926346da99e6c4c6b275cbb86790eb41ce245",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.5/SHA256SUMS"
+    ],
+    "size": 1569
+  },
+  {
+    "digest": "sha256:4703ad50276bcc16aaf21392310a4dbf9a52e23d8bc4ada0ece43e7f6e43c174",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.5/SHA256SUMS.sig"
+    ],
+    "size": 98
+  },
+  {
+    "digest": "sha256:43b5a7130deab2a09e32228e83e02ee4dde78c80811743797b64dd24c443ed67",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.4/sdautologin-1.3.0-0.1.rc.4.aarch64.rpm"
+    ],
+    "size": 3242851
+  },
+  {
+    "digest": "sha256:590106ba68af67c05bf30b9528cf64608cde1e6257c291d29a1d11056ae3172e",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.4/sdautologin-1.3.0-0.1.rc.4.armv7hl.rpm"
+    ],
+    "size": 3420582
+  },
+  {
+    "digest": "sha256:dd6d5c988dc7fc7612c222263412946f7a90b468b1370b4df6106224886dbad6",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.4/sdautologin-1.3.0-0.1.rc.4.i686.rpm"
+    ],
+    "size": 3447873
+  },
+  {
+    "digest": "sha256:0ed77654446f66998252908237713d724f294631f0075d24a963694cfaabe501",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.4/sdautologin-1.3.0-0.1.rc.4.x86_64.rpm"
+    ],
+    "size": 3558554
+  },
+  {
+    "digest": "sha256:b736271ad1aa4e291e955469a7a22658d463f63efc001676aa4fcf80c9501e61",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.4/sdautologin-1.3.0rc.4-1-aarch64.pkg.tar.zst"
+    ],
+    "size": 2650359
+  },
+  {
+    "digest": "sha256:e341084cfc97d5f8d6fa61da47e17c4fbdbcfc334008e1fd02f8796d04a713fb",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.4/sdautologin_1.3.0~rc.4-1_amd64.deb"
+    ],
+    "size": 3565302
+  },
+  {
+    "digest": "sha256:b5e5c9820db91a61bd716b7def2ba5e750942ebf87d99cb1df5061b7bd545138",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.4/sdautologin_1.3.0~rc.4-1_arm64.deb"
+    ],
+    "size": 3246706
+  },
+  {
+    "digest": "sha256:f35ea4610d9759d03cae5961f946bf005b14fae44daa1fc5656a752b7fc7bbbd",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.4/sdautologin_1.3.0~rc.4-1_armhf.deb"
+    ],
+    "size": 3421822
+  },
+  {
+    "digest": "sha256:f44a4fe8a72f352c6a942f76a76a172465eb0927775b715c05f7ccdf9d2b2eff",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.4/sdautologin_1.3.0~rc.4-1_i386.deb"
+    ],
+    "size": 3451842
+  },
+  {
+    "digest": "sha256:f1e4d12df2b44e433a9abc28176c6f274d75b8dd2c973752ff0bd1878f131a15",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.4/sdautologin_1.3.0~rc.4-1_mips_24kc.ipk"
+    ],
+    "size": 3243568
+  },
+  {
+    "digest": "sha256:f745c9b120075936872ecc3cea0c735839a166b769363beaf14609d325bc242a",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.4/sdautologin_1.3.0~rc.4-1_mipsel_24kc.ipk"
+    ],
+    "size": 3231796
+  },
+  {
+    "digest": "sha256:c5f879bc144c28183530d30a3990fe7eaef4f9e2e7c453a04dc974d4ed65f93c",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.4/sdautologin-1.3.0rc.4-1-x86_64.pkg.tar.zst"
+    ],
+    "size": 2964885
+  },
+  {
+    "digest": "sha256:7ec0fa45044ee5daab4a2293dbefa999d16e937d24c275a66966e34e94672465",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.4/SDAutoLogin-1.3.0-rc.4-windows-386.zip"
+    ],
+    "size": 3623685
+  },
+  {
+    "digest": "sha256:7f5f05e9f47d4b7dc5fc1f7851b4f80225f81f29ea4421253c552138e17315e2",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.4/SDAutoLogin-1.3.0-rc.4-windows-amd64.zip"
+    ],
+    "size": 3699878
+  },
+  {
+    "digest": "sha256:f732b9d947818221d81abfcfa1aa4b981f193f8158144ac9ffee6fbdc5434d20",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.4/SDAutoLogin-1.3.0-rc.4-windows-arm64.zip"
+    ],
+    "size": 3323841
+  },
+  {
+    "digest": "sha256:0c42634754b451b6805ff5fc3f0dac43b68a5e8187e81064b33ce09c42745c79",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.4/SHA256SUMS"
+    ],
+    "size": 1569
+  },
+  {
+    "digest": "sha256:db1ddac6a3727af9907ddfd40002fb2dbbfb32090bd0729b9854c9547c57fa9b",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.4/SHA256SUMS.sig"
+    ],
+    "size": 98
+  },
+  {
+    "digest": "sha256:75a67984544ea413329230cf83ab2844faa05ac207a4d13e2100b154465e94df",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.3/sdautologin-1.3.0-0.1.rc.3.aarch64.rpm"
+    ],
+    "size": 3235333
+  },
+  {
+    "digest": "sha256:aded0f7988e5d19f8b33382e158515a16c98f8612a4612ee37d6650ee364d9db",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.3/sdautologin-1.3.0-0.1.rc.3.armv7hl.rpm"
+    ],
+    "size": 3415245
+  },
+  {
+    "digest": "sha256:a8a8e3a800e34de6f2bf9744de7737d18ee3bc1feb190367c1dbce0d4af05e9c",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.3/sdautologin-1.3.0-0.1.rc.3.i686.rpm"
+    ],
+    "size": 3440067
+  },
+  {
+    "digest": "sha256:ca4c6acfe98ade4bf2f572c63d4b2d75277f709ad66eb66315dbded32e0ef7e2",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.3/sdautologin-1.3.0-0.1.rc.3.x86_64.rpm"
+    ],
+    "size": 3551451
+  },
+  {
+    "digest": "sha256:fda18f756257009d093b8fac4edd5814ff28333071370d02bc5fca746cab9e20",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.3/sdautologin-1.3.0rc.3-1-aarch64.pkg.tar.zst"
+    ],
+    "size": 2644575
+  },
+  {
+    "digest": "sha256:b43418bd9e3e225d0323fe9e5ea8d69be02a51cd0deac8a4d953a54c7a42e1e6",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.3/sdautologin_1.3.0~rc.3-1_amd64.deb"
+    ],
+    "size": 3558970
+  },
+  {
+    "digest": "sha256:9a30a72cc650521833304ef18df7d0599f24c661e849fead357462d1f2d57454",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.3/sdautologin_1.3.0~rc.3-1_arm64.deb"
+    ],
+    "size": 3242170
+  },
+  {
+    "digest": "sha256:258bcdb82610569cfa1bcce6b7522a548f3e80bad477ca3c5e77e9eed8a4f0b5",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.3/sdautologin_1.3.0~rc.3-1_armhf.deb"
+    ],
+    "size": 3416464
+  },
+  {
+    "digest": "sha256:dcca03a80aa92c6ef56d1deab70f0a43a6e68200dace4a86db17045e57b1b37e",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.3/sdautologin_1.3.0~rc.3-1_i386.deb"
+    ],
+    "size": 3444170
+  },
+  {
+    "digest": "sha256:0ea75d013f6ab26d2ac1bb0159d222ddfda36a8c8e6f55fc071446cf67106361",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.3/sdautologin_1.3.0~rc.3-1_mips_24kc.ipk"
+    ],
+    "size": 3237676
+  },
+  {
+    "digest": "sha256:97d601dc53793a5f89bc49cea60c78332026c41c4f6c9122d9bba115b592627f",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.3/sdautologin_1.3.0~rc.3-1_mipsel_24kc.ipk"
+    ],
+    "size": 3226050
+  },
+  {
+    "digest": "sha256:3aa46a6ea9a1cfe9ae1274eeee7bb02a1336720316a1d1bf3f201ec84a0483e4",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.3/sdautologin-1.3.0rc.3-1-x86_64.pkg.tar.zst"
+    ],
+    "size": 2958825
+  },
+  {
+    "digest": "sha256:d61c753e24a3a9143ead636e1139022fc0c0831f3586585dcfa9f579b628cdfb",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.3/SDAutoLogin-1.3.0-rc.3-windows-386.zip"
+    ],
+    "size": 3617232
+  },
+  {
+    "digest": "sha256:fc0f51bddef1cd9f0ec41d7f543fb10a968314296603fd4616bcc1af11bea138",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.3/SDAutoLogin-1.3.0-rc.3-windows-amd64.zip"
+    ],
+    "size": 3694959
+  },
+  {
+    "digest": "sha256:aeb183bee96e880d51cedf1c27601c4510896e9898536abea3cdba33c32d849d",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.3/SDAutoLogin-1.3.0-rc.3-windows-arm64.zip"
+    ],
+    "size": 3319589
+  },
+  {
+    "digest": "sha256:f033dabc2d3d0df2d00edb89e33213864ffc38c12017b9e8f5298652326fb870",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.3/SHA256SUMS"
+    ],
+    "size": 1569
+  },
+  {
+    "digest": "sha256:3b65ad5181e2ff7e0d9f60308291b605b6a396c07113a9242180d5c13d0dafb5",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-rc.3/SHA256SUMS.sig"
+    ],
+    "size": 98
+  },
+  {
+    "digest": "sha256:54ddda0019b94d7ef79f735a15247bf7ab937317994bcf54a8b114bac86bb00a",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.2/sdautologin-1.3.0-0.1.alpha.2.aarch64.rpm"
+    ],
+    "size": 3046909
+  },
+  {
+    "digest": "sha256:c80d3dac85a2d1a281ed1e15216e4349b94891c764ff34b9a74c049551efe4e5",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.2/sdautologin-1.3.0-0.1.alpha.2.armv7hl.rpm"
+    ],
+    "size": 3220678
+  },
+  {
+    "digest": "sha256:60a2d4408d861c3ae3021594fe6182c41f370d905ec8da8e987405475ad22d44",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.2/sdautologin-1.3.0-0.1.alpha.2.i686.rpm"
+    ],
+    "size": 3250647
+  },
+  {
+    "digest": "sha256:1df3fad5839cb192cd04971827c530ff61a337890bf076f59310be0fcf079104",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.2/sdautologin-1.3.0-0.1.alpha.2.x86_64.rpm"
+    ],
+    "size": 3349104
+  },
+  {
+    "digest": "sha256:6c49831822bdafd1987f80c293e35eafa12d4f7711e8fa51a963dd981aa98fe8",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.2/sdautologin-1.3.0alpha.2-1-aarch64.pkg.tar.zst"
+    ],
+    "size": 2493868
+  },
+  {
+    "digest": "sha256:834ebbbf1b4da22ce7bd148e70b72561be3091c2fcf82cf526373d3a362e8a8b",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.2/sdautologin_1.3.0~alpha.2-1_amd64.deb"
+    ],
+    "size": 3354130
+  },
+  {
+    "digest": "sha256:8a28f78c2dd2534ecd1746b91824e5fc4cecb7163960772b5ba8b7639df8fa4a",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.2/sdautologin_1.3.0~alpha.2-1_arm64.deb"
+    ],
+    "size": 3050410
+  },
+  {
+    "digest": "sha256:5dfc4d8af4888caa1b320c53d524febc135e40914c86fa4bc56dec8d5ea40112",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.2/sdautologin_1.3.0~alpha.2-1_armhf.deb"
+    ],
+    "size": 3223112
+  },
+  {
+    "digest": "sha256:ace832f8e57721f19d5b04037d6b314fb0324812cdea58c7c9ed7c5e137f96e8",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.2/sdautologin_1.3.0~alpha.2-1_i386.deb"
+    ],
+    "size": 3252948
+  },
+  {
+    "digest": "sha256:985e4607aed547dd5b1494e1668719c13be9fc16c45a321812e6fb6cf2738f30",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.2/sdautologin_1.3.0~alpha.2-1_mips_24kc.ipk"
+    ],
+    "size": 3068080
+  },
+  {
+    "digest": "sha256:21e91c50c8a496500251231d883aebec55109eb1fb6f06058d4a6091b221b095",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.2/sdautologin_1.3.0~alpha.2-1_mipsel_24kc.ipk"
+    ],
+    "size": 3055532
+  },
+  {
+    "digest": "sha256:98e3f3a44ef709681035aa941ca61c5c2b0437fd449a6557d09164acc8d588ea",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.2/sdautologin-1.3.0alpha.2-1-x86_64.pkg.tar.zst"
+    ],
+    "size": 2793814
+  },
+  {
+    "digest": "sha256:2a52370f293875bf795fa0d1cc0e368403d82d4fc24ccaf07b3c12d850f45cf5",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.2/SDAutoLogin-1.3.0-alpha.2-windows-386.zip"
+    ],
+    "size": 3431637
+  },
+  {
+    "digest": "sha256:b0a28db17e1ec541290766ab3c1370f0ca204139cf6325de5af455fef8e937fb",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.2/SDAutoLogin-1.3.0-alpha.2-windows-amd64.zip"
+    ],
+    "size": 3498861
+  },
+  {
+    "digest": "sha256:307442d4468fa5ced2f785c5814f20a8bbf3e1eb5459124ca4419596d7ad8c33",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.2/SDAutoLogin-1.3.0-alpha.2-windows-arm64.zip"
+    ],
+    "size": 3140609
+  },
+  {
+    "digest": "sha256:3c38922d650fdeef60c44d514987be81c6ee57f76c00c4b601a2f8f308377ccc",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.2/SHA256SUMS"
+    ],
+    "size": 1614
+  },
+  {
+    "digest": "sha256:44ac31b9a92e93ccf9b286c37c5b4da82a88f2130a2ab39a42acc46a69601383",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.2/SHA256SUMS.sig"
+    ],
+    "size": 98
+  },
+  {
+    "digest": "sha256:be667e82b6120f675d95942d83beeeda8698644c5667b4d2411b9125c2ff5731",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.1/sdautologin-1.3.0-0.1.alpha.1.aarch64.rpm"
+    ],
+    "size": 2955508
+  },
+  {
+    "digest": "sha256:b3bba6487aa672141d34627c8e1691c1ffad8b6ad13e1b298256525a8b810484",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.1/sdautologin-1.3.0-0.1.alpha.1.armv7hl.rpm"
+    ],
+    "size": 3125190
+  },
+  {
+    "digest": "sha256:f44c2e7fca1409edb67e0918326ac3c3b4c2486d41e4947b3340a46d3631e5e6",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.1/sdautologin-1.3.0-0.1.alpha.1.i686.rpm"
+    ],
+    "size": 3152412
+  },
+  {
+    "digest": "sha256:6f55acef648f1d38309999227d6bfc0c929665f9c1def98bb19a60e15021c5fd",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.1/sdautologin-1.3.0-0.1.alpha.1.x86_64.rpm"
+    ],
+    "size": 3245415
+  },
+  {
+    "digest": "sha256:6f49ba96e8863f4da79bf28143c10372fee84d1b0921108b33b4fca06c82748c",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.1/sdautologin-1.3.0alpha.1-1-aarch64.pkg.tar.zst"
+    ],
+    "size": 2423551
+  },
+  {
+    "digest": "sha256:f95eed1ea133801a08d5d6b86e11f069c164a722787f903755d1ed1e241b6cc8",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.1/sdautologin_1.3.0~alpha.1-1_amd64.deb"
+    ],
+    "size": 3251512
+  },
+  {
+    "digest": "sha256:f661521ab6ce0f4afda8e88b066ab890cdf930d2f77a40b2d95d678f78d5bf99",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.1/sdautologin_1.3.0~alpha.1-1_arm64.deb"
+    ],
+    "size": 2958880
+  },
+  {
+    "digest": "sha256:32667ca47a00028da0916478c10a12557b94c6449a2faa30f467b20d5ff62ea9",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.1/sdautologin_1.3.0~alpha.1-1_armhf.deb"
+    ],
+    "size": 3126888
+  },
+  {
+    "digest": "sha256:8b66d27f92887427b32f7d7a84711c099a05343ab1411b36e3a90aec072a9581",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.1/sdautologin_1.3.0~alpha.1-1_i386.deb"
+    ],
+    "size": 3155376
+  },
+  {
+    "digest": "sha256:d4f36ed82d8eed75884533732f7e74854563e0b1d9eed21544db37a5df74f1a9",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.1/sdautologin_1.3.0~alpha.1-1_mips_24kc.ipk"
+    ],
+    "size": 2975162
+  },
+  {
+    "digest": "sha256:1efa8472e2ae330dc3cb15274d894a405146f38effaae94d1add2336f15396cc",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.1/sdautologin_1.3.0~alpha.1-1_mipsel_24kc.ipk"
+    ],
+    "size": 2966870
+  },
+  {
+    "digest": "sha256:16aafa5594a331180371e4fe3b5ff4eaf9d1bd690aaafdbc9f31edb07542c143",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.1/sdautologin-1.3.0alpha.1-1-x86_64.pkg.tar.zst"
+    ],
+    "size": 2711109
+  },
+  {
+    "digest": "sha256:b74af868ad066cb9f077c33a2e484951eb97d42d0de694bb81afc9b8be3ad859",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.1/SDAutoLogin-1.3.0-alpha.1-windows-386.zip"
+    ],
+    "size": 3328119
+  },
+  {
+    "digest": "sha256:26d3a50beda423c55e72e377cea1946e8554ee361cafc5822d3f510b100bda1a",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.1/SDAutoLogin-1.3.0-alpha.1-windows-amd64.zip"
+    ],
+    "size": 3391102
+  },
+  {
+    "digest": "sha256:e401628d55d41a014337c2d9b806519634a20bfdcccc55b7cd5a6b309f55a378",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.1/SDAutoLogin-1.3.0-alpha.1-windows-arm64.zip"
+    ],
+    "size": 3045977
+  },
+  {
+    "digest": "sha256:2951a4ddb9fe4534a0deff07f7259622f8b34a2e11bf6af19d7f92c614ffbbac",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.3.0-alpha.1/SHA256SUMS"
+    ],
+    "size": 1614
+  },
+  {
+    "digest": "sha256:5205111881bca7614f0b35be54993fad1420eea351e9d5f6dcbec2fed69f75fc",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.2.0/sdautologin-1.2.0-1-aarch64.pkg.tar.zst"
+    ],
+    "size": 2413939
+  },
+  {
+    "digest": "sha256:943e6c782653205c914ddce13e170fbd6982ea5c0a5e3033418db14afd5fee16",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.2.0/sdautologin-1.2.0-1.aarch64.rpm"
+    ],
+    "size": 2945051
+  },
+  {
+    "digest": "sha256:8a979f124255dde4812af06a162cf62d006ba73a0ffb62af38eee33f6b50f657",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.2.0/sdautologin_1.2.0-1_amd64.deb"
+    ],
+    "size": 3239966
+  },
+  {
+    "digest": "sha256:4e77fb4072234593067bbb680f5fdda2c473fe3cc22a175fc7be2ca12078a186",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.2.0/sdautologin_1.2.0-1_arm64.deb"
+    ],
+    "size": 2949324
+  },
+  {
+    "digest": "sha256:916743528963a6694c0708bc1fd3e81b734d6f0ccc79a438c893167811752d78",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.2.0/sdautologin_1.2.0-1_armhf.deb"
+    ],
+    "size": 3116448
+  },
+  {
+    "digest": "sha256:ceac2ee6b20226717e75e5892718443a6b074a5845c7c88691c51a1817d1a3fb",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.2.0/sdautologin-1.2.0-1.armv7hl.rpm"
+    ],
+    "size": 3114694
+  },
+  {
+    "digest": "sha256:ea647f9058db956c0939d90b6f651e8ded4b4c2dedba7ec591a6295236e75efb",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.2.0/sdautologin_1.2.0-1_i386.deb"
+    ],
+    "size": 3144086
+  },
+  {
+    "digest": "sha256:f5338bea682be685a6fa751af400c007e229a079def467acb8d7be795e240ba8",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.2.0/sdautologin-1.2.0-1.i686.rpm"
+    ],
+    "size": 3142424
+  },
+  {
+    "digest": "sha256:c30627cbf7d17bd8ec8a29261463592be442df5859cc16534f487fd9c6fdb12a",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.2.0/sdautologin_1.2.0-1_mips_24kc.ipk"
+    ],
+    "size": 2957164
+  },
+  {
+    "digest": "sha256:fc9e36ed0ec887af7a125a6c3c612ef6c90a40049597aa746b134677b39ed91a",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.2.0/sdautologin_1.2.0-1_mipsel_24kc.ipk"
+    ],
+    "size": 2945904
+  },
+  {
+    "digest": "sha256:b3a09fa1dbec16b64f5a129c5eb0afc7db6ac3f91bb04ce46c8afdf4ebe7667e",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.2.0/sdautologin-1.2.0-1-x86_64.pkg.tar.zst"
+    ],
+    "size": 2702641
+  },
+  {
+    "digest": "sha256:18aee4ed17f92bb7b027c7509c0122cec777e59659195e0d26de1a8e97f890c2",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.2.0/sdautologin-1.2.0-1.x86_64.rpm"
+    ],
+    "size": 3233994
+  },
+  {
+    "digest": "sha256:11e799927b37c98f239bbd55689b924ba79b7fb81c8657d2fbf88d43b0f863c8",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.2.0/SDAutoLogin-1.2.0-windows-386.zip"
+    ],
+    "size": 3317493
+  },
+  {
+    "digest": "sha256:18361a1e42d1c5cac53b2123a3f3901a576a38f46b332848c0e077d975728435",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.2.0/SDAutoLogin-1.2.0-windows-amd64.zip"
+    ],
+    "size": 3381106
+  },
+  {
+    "digest": "sha256:428924be80cc7bb92057a39719c0fbf216abafdc6f65aaaa731ea0b64417059b",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.2.0/SDAutoLogin-1.2.0-windows-arm64.zip"
+    ],
+    "size": 3037786
+  },
+  {
+    "digest": "sha256:f1be876301fc2e9bf951614a422ae25cd02297955f0aede4230d994430bcea95",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.2.0/SHA256SUMS"
+    ],
+    "size": 1488
+  },
+  {
+    "digest": "sha256:70b21cb6af05e39ace08620b2948b74a892e3933567054a446b01a54fd74e39b",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/sdautologin-1.1.0-1-aarch64.pkg.tar.zst"
+    ],
+    "size": 2385406
+  },
+  {
+    "digest": "sha256:70b21cb6af05e39ace08620b2948b74a892e3933567054a446b01a54fd74e39b",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/21-sdautologin-1.1.0-1-aarch64.pkg.tar.zst"
+    ],
+    "size": 2385406
+  },
+  {
+    "digest": "sha256:34a65dcd1f95271180704620941fa3e9fdfa588b707e1388c0dd76f980d49c86",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/53-sdautologin-1.1.0-1-aarch64.pkg.tar.zst"
+    ],
+    "size": 2385500
+  },
+  {
+    "digest": "sha256:22c9b33f386b1d77996ae0606bba55bffa539a5ef69139f83025ce6588466ece",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/sdautologin-1.1.0-1.aarch64.rpm"
+    ],
+    "size": 2910203
+  },
+  {
+    "digest": "sha256:3bee2ae51524a70226873c792f290f6861c3653759ba6f2ef31825166e7c2970",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/7-sdautologin-1.1.0-1.aarch64.rpm"
+    ],
+    "size": 2910201
+  },
+  {
+    "digest": "sha256:3bee2ae51524a70226873c792f290f6861c3653759ba6f2ef31825166e7c2970",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/23-sdautologin-1.1.0-1.aarch64.rpm"
+    ],
+    "size": 2910201
+  },
+  {
+    "digest": "sha256:eef4ecf0771b0f487065b761ea2b172ab412d6480717d49b3e516512b676c3ab",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/sdautologin_1.1.0-1_amd64.deb"
+    ],
+    "size": 3203630
+  },
+  {
+    "digest": "sha256:eef4ecf0771b0f487065b761ea2b172ab412d6480717d49b3e516512b676c3ab",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/27-sdautologin_1.1.0-1_amd64.deb"
+    ],
+    "size": 3203630
+  },
+  {
+    "digest": "sha256:50970112a950bdc1945f3334a5deec798c217da4177dd0ba524ffa7d9b053d2b",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/59-sdautologin_1.1.0-1_amd64.deb"
+    ],
+    "size": 3203624
+  },
+  {
+    "digest": "sha256:9caf1cc0a2147d10eeb1b6ee0e7e5ac917912518bfb53d3489520f191d512bb4",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/sdautologin_1.1.0-1_arm64.deb"
+    ],
+    "size": 2915568
+  },
+  {
+    "digest": "sha256:9caf1cc0a2147d10eeb1b6ee0e7e5ac917912518bfb53d3489520f191d512bb4",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/28-sdautologin_1.1.0-1_arm64.deb"
+    ],
+    "size": 2915568
+  },
+  {
+    "digest": "sha256:f181718a816c0c076eb0e224d5b0e44c03c2085839c8633802f7e26e0e41afa1",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/60-sdautologin_1.1.0-1_arm64.deb"
+    ],
+    "size": 2915564
+  },
+  {
+    "digest": "sha256:9cd67102eb8d33eb423617e6c4e4cc7253dab795f659e2a3fda3a9c6926a2307",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/sdautologin_1.1.0-1_armhf.deb"
+    ],
+    "size": 3081646
+  },
+  {
+    "digest": "sha256:9cd67102eb8d33eb423617e6c4e4cc7253dab795f659e2a3fda3a9c6926a2307",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/13-sdautologin_1.1.0-1_armhf.deb"
+    ],
+    "size": 3081646
+  },
+  {
+    "digest": "sha256:7413ce4d5faa4f0e5d9d723abc1eaa51017ed3ba4b47ec7f95b4cd23de957313",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/61-sdautologin_1.1.0-1_armhf.deb"
+    ],
+    "size": 3081642
+  },
+  {
+    "digest": "sha256:cb7c381d7843be3df7012c7dbcfb5ba33f94f4833df81fdc12a811a349bda802",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/sdautologin-1.1.0-1.armv7hl.rpm"
+    ],
+    "size": 3080662
+  },
+  {
+    "digest": "sha256:cb7c381d7843be3df7012c7dbcfb5ba33f94f4833df81fdc12a811a349bda802",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/8-sdautologin-1.1.0-1.armv7hl.rpm"
+    ],
+    "size": 3080662
+  },
+  {
+    "digest": "sha256:76ff93402be154b1c8297f8902febbedcb2085820e8731999bca8eefbf48a2db",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/56-sdautologin-1.1.0-1.armv7hl.rpm"
+    ],
+    "size": 3080659
+  },
+  {
+    "digest": "sha256:fe2cdbe62914e78059170134a2f5206d682550c6ce60a431b21d9dacdc882149",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/sdautologin_1.1.0-1_i386.deb"
+    ],
+    "size": 3109984
+  },
+  {
+    "digest": "sha256:0b069fdf3c788ce454fb1b2d65653d1c8d4fa0fbfa3f3a8c2efc64def9fce819",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/62-sdautologin_1.1.0-1_i386.deb"
+    ],
+    "size": 3109980
+  },
+  {
+    "digest": "sha256:fe2cdbe62914e78059170134a2f5206d682550c6ce60a431b21d9dacdc882149",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/14-sdautologin_1.1.0-1_i386.deb"
+    ],
+    "size": 3109984
+  },
+  {
+    "digest": "sha256:8101251eeb0c4dbcef42cf562a80fe21914859ad5f9280942bcac56b785d9fe8",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/sdautologin-1.1.0-1.i686.rpm"
+    ],
+    "size": 3107697
+  },
+  {
+    "digest": "sha256:fd1b89b896abb24b4561ddced1790728d9a4918cd71d60a9d8864fb869bda800",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/9-sdautologin-1.1.0-1.i686.rpm"
+    ],
+    "size": 3107701
+  },
+  {
+    "digest": "sha256:fd1b89b896abb24b4561ddced1790728d9a4918cd71d60a9d8864fb869bda800",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/25-sdautologin-1.1.0-1.i686.rpm"
+    ],
+    "size": 3107701
+  },
+  {
+    "digest": "sha256:6d7e01e90f0fe8fc74332afa06068ccf681bf1bdb1f312b06b4b5634477ef5f4",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/sdautologin_1.1.0-1_mips_24kc.ipk"
+    ],
+    "size": 2923528
+  },
+  {
+    "digest": "sha256:6d7e01e90f0fe8fc74332afa06068ccf681bf1bdb1f312b06b4b5634477ef5f4",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/15-sdautologin_1.1.0-1_mips_24kc.ipk"
+    ],
+    "size": 2923528
+  },
+  {
+    "digest": "sha256:fe3d9cd4600403efff8edc7b9dca7ffb7f1d2c1815c5e3b359a890dbb143435a",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/63-sdautologin_1.1.0-1_mips_24kc.ipk"
+    ],
+    "size": 2923366
+  },
+  {
+    "digest": "sha256:e31231cf88ea5ab49c104761859537eda1df632f8ffe29f818097bcfa16913a8",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/sdautologin_1.1.0-1_mipsel_24kc.ipk"
+    ],
+    "size": 2911862
+  },
+  {
+    "digest": "sha256:00ebb4fb89c66e9a01f55767d181e7d2285864220158c422e7ba76c7d799c55b",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/64-sdautologin_1.1.0-1_mipsel_24kc.ipk"
+    ],
+    "size": 2911818
+  },
+  {
+    "digest": "sha256:e31231cf88ea5ab49c104761859537eda1df632f8ffe29f818097bcfa16913a8",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/16-sdautologin_1.1.0-1_mipsel_24kc.ipk"
+    ],
+    "size": 2911862
+  },
+  {
+    "digest": "sha256:486d9595a9508c53825a7f5753aee5410db4900b08703acdb86017bbd3dc9fa6",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/sdautologin-1.1.0-1-x86_64.pkg.tar.zst"
+    ],
+    "size": 2671299
+  },
+  {
+    "digest": "sha256:0d5736fee00499d71bc74a9c0b1a6863d7fc63b24f325c4315650b913ad6d6ef",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/54-sdautologin-1.1.0-1-x86_64.pkg.tar.zst"
+    ],
+    "size": 2671324
+  },
+  {
+    "digest": "sha256:486d9595a9508c53825a7f5753aee5410db4900b08703acdb86017bbd3dc9fa6",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/6-sdautologin-1.1.0-1-x86_64.pkg.tar.zst"
+    ],
+    "size": 2671299
+  },
+  {
+    "digest": "sha256:2327e7ed7045753cdbc270b094375ccd1fc0cdf0a09431b5d34471d13d4afa0c",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/sdautologin-1.1.0-1.x86_64.rpm"
+    ],
+    "size": 3196149
+  },
+  {
+    "digest": "sha256:2327e7ed7045753cdbc270b094375ccd1fc0cdf0a09431b5d34471d13d4afa0c",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/26-sdautologin-1.1.0-1.x86_64.rpm"
+    ],
+    "size": 3196149
+  },
+  {
+    "digest": "sha256:99e26187e41bc6b2bc9c907f32d97e766ce180c175be7f838c80803f20bb6062",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/58-sdautologin-1.1.0-1.x86_64.rpm"
+    ],
+    "size": 3196148
+  },
+  {
+    "digest": "sha256:c4be3c4efea96ff3f8d725ebe00ee46c7460a05910fd0a8409eb64113182e08c",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/SDAutoLogin-1.1.0-windows-386.zip"
+    ],
+    "size": 3259973
+  },
+  {
+    "digest": "sha256:3fcde7bd0ac06f26529149ceba5f3dc6fbb45642404552a15f40c65977c006ba",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/17-SDAutoLogin-1.1.0-windows-386.zip"
+    ],
+    "size": 3259970
+  },
+  {
+    "digest": "sha256:3fcde7bd0ac06f26529149ceba5f3dc6fbb45642404552a15f40c65977c006ba",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/1-SDAutoLogin-1.1.0-windows-386.zip"
+    ],
+    "size": 3259970
+  },
+  {
+    "digest": "sha256:1f9caf40840b987acb8fca5cd46b09f96852cd56b6e1f9da4c0857ce40be2884",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/SDAutoLogin-1.1.0-windows-amd64.zip"
+    ],
+    "size": 3318644
+  },
+  {
+    "digest": "sha256:1f9caf40840b987acb8fca5cd46b09f96852cd56b6e1f9da4c0857ce40be2884",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/2-SDAutoLogin-1.1.0-windows-amd64.zip"
+    ],
+    "size": 3318644
+  },
+  {
+    "digest": "sha256:2f13cccea427e36283709bb528593131962207b59f2bd92ea7d3ab48f9a19eca",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/50-SDAutoLogin-1.1.0-windows-amd64.zip"
+    ],
+    "size": 3318645
+  },
+  {
+    "digest": "sha256:49c958a89dc605891227dcb608030a7d319ebc3736dae4684d29b64e4bba65a4",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/SDAutoLogin-1.1.0-windows-arm64.zip"
+    ],
+    "size": 2979694
+  },
+  {
+    "digest": "sha256:fc18b80dfc918739f52ea5e0b18478d3502e116aa1c3ba1bd7306fc72c004841",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/51-SDAutoLogin-1.1.0-windows-arm64.zip"
+    ],
+    "size": 2979696
+  },
+  {
+    "digest": "sha256:49c958a89dc605891227dcb608030a7d319ebc3736dae4684d29b64e4bba65a4",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/3-SDAutoLogin-1.1.0-windows-arm64.zip"
+    ],
+    "size": 2979694
+  },
+  {
+    "digest": "sha256:f8695d3cdf93cac77966ded5fbc487bf70a438d325c333c6ebefe6bdaf8845c8",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/SHA256SUMS"
+    ],
+    "size": 1488
+  },
+  {
+    "digest": "sha256:f8695d3cdf93cac77966ded5fbc487bf70a438d325c333c6ebefe6bdaf8845c8",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/20-SHA256SUMS"
+    ],
+    "size": 1488
+  },
+  {
+    "digest": "sha256:9ea6146a2ee5044249b2bac8af4ca90d90fada6bd411ab671bbf0e61a65732a5",
+    "files": [
+      "git-mirror/SDAutoLogin/releases/v1.1.0/52-SHA256SUMS"
+    ],
+    "size": 1488
+  }
+]

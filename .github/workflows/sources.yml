@@ -48,7 +48,7 @@ jobs:
           key = "github.com/stefanmaric/g"
           assert mirror.snapshot(key) == "added"
           assert mirror.snapshot(key) == "unchanged"
-          assert mirror.git("ls-tree", "-r", "HEAD", "--", "git-mirror/meta/" + key + "/assets")
+          assert mirror.git("ls-tree", "-r", "HEAD", "--", "git-mirror/g/releases")
           PY
       - if: "!inputs.verify"
         run: |

@@ -106,14 +106,10 @@ def put(path, data):
     git("update-index", "--add", "--cacheinfo", "100644", oid, path)
 
 
-def attachment(prefix, asset):
+def attachment(base, asset):
     url = asset.get("browser_download_url") or asset["url"]
     if not url.startswith("https://"):
         raise ValueError("expected HTTPS asset")
-    name = quote(asset["name"], safe="")
-    if name in ("", ".", "..", ".git"):
-        raise ValueError("invalid asset name")
-    base = f"{prefix}/{asset['id']}/{name}"
     digest = hashlib.sha256()
     size = 0
     files = []
@@ -133,16 +129,79 @@ def attachment(prefix, asset):
     return dict(files=files, size=size, digest=checksum)
 
 
+def project_path(key, repo):
+    paths = git("ls-tree", "--name-only", "HEAD:" + ROOT) if git("ls-tree", "HEAD", ROOT) else ""
+    taken = set()
+    for name in paths.splitlines():
+        taken.add(name.casefold())
+        stamp = f"{ROOT}/{name}/metadata/snapshot.json"
+        if git("ls-tree", "HEAD", "--", stamp):
+            if json.loads(git("show", "HEAD:" + stamp))["url"] == "https://" + key:
+                return f"{ROOT}/{name}"
+    name = repo.get("name") or key.split("/")[-1]
+    if not re.fullmatch(r"[a-zA-Z0-9_~-][a-zA-Z0-9_.~-]*", name):
+        name = "repo-" + quote(key.split("/")[-1], safe="")
+    if name.casefold() in taken:
+        name += "-" + hashlib.sha256(key.encode()).hexdigest()[:10]
+    if name.casefold() in taken:
+        raise ValueError("project directory collision")
+    return f"{ROOT}/{name}"
+
+
+def render(project, repo, releases, record, save):
+    meta = project + "/metadata"
+    put(meta + "/repository.json", encode(repo))
+    put(meta + "/releases.json", encode(releases))
+    lines = ["# " + project.split("/")[-1], "", repo.get("description") or "", "",
+             "[Source](source/) · [Upstream](" + record["url"] + ") · [Metadata](metadata/)", "",
+             f"`{record['branch']}` · `{record['commit'][:12]}`", ""]
+    for name in git("ls-files", "--", project + "/source/").splitlines():
+        short = name.removeprefix(project + "/")
+        if re.fullmatch(r"source/readme(?:[.][^/]+)?", short, re.I):
+            lines.append(f"[{short[7:]}]({quote(short)})  ")
+    manifest = []
+    if releases:
+        lines.extend(["", "## Releases", "", "| Version | Published | Files |", "| --- | --- | ---: |"])
+    used = set()
+    for release in releases:
+        assets = release["assets"]
+        if isinstance(assets, dict):
+            assets = assets["links"]
+        tag = release.get("tag_name") or str(release["id"])
+        folder = quote(tag, safe="")
+        if folder.lower() in ("", ".", "..", ".git") or folder.casefold() in used:
+            folder = "release-" + str(release["id"])
+        used.add(folder.casefold())
+        path = f"{project}/releases/{folder}"
+        published = (release.get("published_at") or release.get("released_at") or "")[:10]
+        lines.append(f"| [{tag}](releases/{quote(folder)}/) | {published} | {len(assets)} |")
+        notes = ["# " + (release.get("name") or tag), "", release.get("body") or release.get("description") or "", ""]
+        if assets:
+            notes.extend(["## Downloads", ""])
+        names = {"readme.md", ".git", ".", "..", ""}
+        for asset in assets:
+            name = quote(asset["name"], safe="")
+            if name.casefold() in names:
+                name = str(asset["id"]) + "-" + name
+            if name.casefold() in names:
+                raise ValueError("duplicate filename")
+            entry = save(path + "/" + name, asset)
+            manifest.append(entry)
+            for file in entry["files"]:
+                filename = file.split("/")[-1]
+                names.add(filename.casefold())
+                notes.append(f"- [{filename}]({quote(filename)})")
+        put(path + "/README.md", ("\n".join(notes) + "\n").encode())
+    put(meta + "/assets.json", encode(manifest))
+    put(project + "/README.md", ("\n".join(lines) + "\n").encode())
+
+
 def snapshot(key):
     src = "https://" + key
-    tree = f"{ROOT}/data/{key}"
-    meta = f"{ROOT}/meta/{key}"
-    for name in git("ls-tree", "-r", "--name-only", "HEAD", "--", ROOT + "/meta").splitlines():
-        if name.endswith("/snapshot.json") and not re.search(r"/assets/[^/]+/\d+/snapshot.json$", name):
-            other = name.removesuffix("/snapshot.json")
-            if other.startswith(meta + "/") or meta.startswith(other + "/"):
-                raise ValueError("overlapping mirror paths")
     repo, releases = details(key)
+    project = project_path(key, repo)
+    tree = project + "/source"
+    meta = project + "/metadata"
     if repo.get("metadata") and git("ls-tree", "HEAD", "--", meta):
         if not json.loads(git("show", f"HEAD:{meta}/repository.json")).get("metadata"):
             raise ValueError("lost metadata API")
@@ -163,20 +222,10 @@ def snapshot(key):
                 and all(a.get("digest") for release in releases for a in release["assets"])):
             return "unchanged"
     git("read-tree", "HEAD")
-    tracked = subprocess.check_output(["git", "ls-files", "-z", "--", tree, meta])
+    tracked = subprocess.check_output(["git", "ls-files", "-z", "--", project])
     git("update-index", "--force-remove", "-z", "--stdin", data=tracked)
     git("read-tree", "--prefix=" + tree + "/", commit)
-    put(meta + "/repository.json", encode(repo))
-    put(meta + "/releases.json", encode(releases))
-    manifest = []
-    for release in releases:
-        assets = release["assets"]
-        if isinstance(assets, dict):
-            assets = assets["links"]
-        rid = release.get("id") or quote(release["tag_name"], safe="")
-        for asset in assets:
-            manifest.append(attachment(f"{meta}/assets/{rid}", asset))
-    put(meta + "/assets.json", encode(manifest))
+    render(project, repo, releases, record, attachment)
     if previous:
         if all(old[k] == v for k, v in record.items()):
             put(stamp, encode(old))
@@ -192,7 +241,7 @@ def snapshot(key):
         except subprocess.CalledProcessError:
             git("fetch", "origin", "main", "--no-tags", auth=True)
             latest = git("rev-parse", "FETCH_HEAD")
-            if latest == head or git("diff", "--name-only", head, latest, "--", tree, meta):
+            if latest == head or git("diff", "--name-only", head, latest, "--", project):
                 raise
             git("read-tree", "-i", "-m", head, latest, new_tree)
             new_tree = git("write-tree")
@@ -220,8 +269,6 @@ def main():
                 key = identity(line)
                 status = "duplicate" if key in seen else snapshot(key)
                 seen.add(key)
-                if status != "duplicate" and not git("ls-tree", "HEAD", "--", f"{ROOT}/data/{key}"):
-                    raise ValueError("missing source tree")
                 print(f"- {key} — {status}", file=log, flush=True)
             except Exception as exc:
                 failed = True
