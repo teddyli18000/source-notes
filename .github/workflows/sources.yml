@@ -1,0 +1,61 @@
+name: Sources
+on:
+  release:
+    types: [edited]
+  workflow_dispatch:
+    inputs:
+      verify:
+        type: boolean
+        description: Test in a disposable local repository only
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: sources
+  queue: max
+jobs:
+  mirror:
+    if: >-
+      github.actor == github.repository_owner &&
+      ((github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') ||
+       (github.event.release.tag_name == 'sources' && github.event.release.name == 'Sources' &&
+        !github.event.release.draft && github.event.changes.body != null))
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout: |
+            git-mirror/mirror.py
+          sparse-checkout-cone-mode: false
+      - if: inputs.verify
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "$RUNNER_TEMP"
+          git init -b main sample
+          git init --bare destination
+          cd sample
+          git config user.name test
+          git config user.email test@example.org
+          git commit --allow-empty -m init
+          git remote add origin ../destination
+          export PYTHONPATH="$GITHUB_WORKSPACE/git-mirror" GIT_INDEX_FILE="$RUNNER_TEMP/test-index"
+          python3 - <<'PY'
+          import mirror
+          key = "github.com/stefanmaric/g"
+          assert mirror.snapshot(key) == "added"
+          assert mirror.snapshot(key) == "unchanged"
+          assert mirror.git("ls-tree", "-r", "HEAD", "--", "git-mirror/meta/" + key + "/assets")
+          PY
+      - if: "!inputs.verify"
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python3 git-mirror/mirror.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GIT_TERMINAL_PROMPT: '0'
+          GIT_ALLOW_PROTOCOL: https
