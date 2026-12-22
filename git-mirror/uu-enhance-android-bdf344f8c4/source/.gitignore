@@ -1,0 +1,13 @@
+# Gradle / Android
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+
+# CI / 本地打补丁的中间产物
+dist/
+work/
+out/
+.cache/

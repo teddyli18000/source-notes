@@ -1,0 +1,53 @@
+name: Build
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  module:
+    name: 编译模块 APK
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: 准备 Android SDK
+        uses: android-actions/setup-android@v4
+        with:
+          packages: 'platforms;android-35 build-tools;35.0.0'
+
+      - name: 准备 JDK
+        uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: gradle
+
+      - name: 编译
+        run: ./gradlew --no-daemon :app:assembleRelease
+
+      - name: 读取版本信息
+        id: ver
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os
+          meta = json.load(open("app/build/outputs/apk/release/output-metadata.json"))
+          el = meta["elements"][0]
+          print(f"code={el['versionCode']}")
+          print(f"name={el['versionName']}")
+          print(f"tag={el['versionCode']}-{el['versionName']}")
+          PY
+
+      - name: 收集产物
+        run: |
+          mkdir -p dist
+          cp app/build/outputs/apk/release/app-release.apk \
+             "dist/io.github.miam1ku.uuunlocker-${{ steps.ver.outputs.code }}-${{ steps.ver.outputs.name }}.apk"
+
+      - uses: actions/upload-artifact@v5
+        with:
+          name: module-apk
+          path: dist/*.apk
+          if-no-files-found: error

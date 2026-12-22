@@ -1,0 +1,57 @@
+plugins {
+    id 'com.android.application'
+}
+
+def keystorePropsFile = rootProject.file('keystore.properties')
+def keystoreProps = new Properties()
+if (keystorePropsFile.exists()) {
+    keystorePropsFile.withInputStream { keystoreProps.load(it) }
+}
+
+def modVersionCode = (project.findProperty('modVersionCode') ?: '1').toString().toInteger()
+def modVersionName = (project.findProperty('modVersionName') ?: '1.0.0').toString()
+
+android {
+    namespace 'io.github.miam1ku.uuunlocker'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'io.github.miam1ku.uuunlocker'
+        minSdk 26
+        targetSdk 35
+        // 与 Xposed-Modules-Repo 的 tag 规则对应：tag = VersionCode-VersionName
+        versionCode modVersionCode
+        versionName modVersionName
+    }
+
+    signingConfigs {
+        release {
+            storeFile rootProject.file(keystoreProps.getProperty('storeFile', 'keystore/uu.jks'))
+            storePassword keystoreProps.getProperty('storePassword', 'uuunlocker')
+            keyAlias keystoreProps.getProperty('keyAlias', 'uuunlocker')
+            keyPassword keystoreProps.getProperty('keyPassword', 'uuunlocker')
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    packaging {
+        resources {
+            excludes += ['META-INF/LICENSE*', 'META-INF/NOTICE*']
+        }
+    }
+}
+
+dependencies {
+    compileOnly files('libs/libxposed-api-102.jar')
+}
