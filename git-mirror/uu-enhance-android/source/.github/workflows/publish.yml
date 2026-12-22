@@ -1,0 +1,225 @@
+name: Release
+
+# 触发方式：
+#   1) push 任意 tag
+#   2) 手动 workflow_dispatch（可覆盖模块版本号 / 原始 APK 地址 / XMR 目标仓库）
+on:
+  push:
+    tags: ['*']
+  workflow_dispatch:
+    inputs:
+      mod_version_code:
+        description: '模块 versionCode（留空用仓库默认值）'
+        required: false
+        default: ''
+      mod_version_name:
+        description: '模块 versionName（留空用仓库默认值）'
+        required: false
+        default: ''
+      apk_url:
+        description: '官方 APK 下载地址'
+        required: false
+        default: 'https://api.nrd.nie.163.com/api/v1/release/dl/2?channel=gwqd'
+      xmr_repo:
+        description: 'Xposed-Modules-Repo 仓库（owner/name）'
+        required: false
+        default: 'Xposed-Modules-Repo/io.github.miam1ku.uuunlocker'
+
+permissions:
+  contents: write
+
+env:
+  DEFAULT_APK_URL: 'https://api.nrd.nie.163.com/api/v1/release/dl/2?channel=gwqd'
+  LSPATCH_VERSION: 'v1.2'
+
+jobs:
+  build:
+    name: 编译 + 生成独立运行版
+    runs-on: ubuntu-latest
+    outputs:
+      code: ${{ steps.ver.outputs.code }}
+      name: ${{ steps.ver.outputs.name }}
+      tag: ${{ steps.ver.outputs.tag }}
+      app_name: ${{ steps.appver.outputs.name }}
+      app_code: ${{ steps.appver.outputs.code }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: 准备 Android SDK
+        uses: android-actions/setup-android@v4
+        with:
+          packages: 'platforms;android-35 build-tools;35.0.0'
+
+      - name: 准备 JDK 21（AGP 与 LSPatch CLI 都需要）
+        uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: gradle
+
+      - name: 编译模块
+        run: |
+          ARGS=()
+          if [ -n "${{ inputs.mod_version_code }}" ]; then
+            ARGS+=("-PmodVersionCode=${{ inputs.mod_version_code }}")
+          fi
+          if [ -n "${{ inputs.mod_version_name }}" ]; then
+            ARGS+=("-PmodVersionName=${{ inputs.mod_version_name }}")
+          fi
+          ./gradlew --no-daemon :app:assembleRelease "${ARGS[@]}"
+
+      - name: 读取模块版本
+        id: ver
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          el = json.load(open("app/build/outputs/apk/release/output-metadata.json"))["elements"][0]
+          print(f"code={el['versionCode']}")
+          print(f"name={el['versionName']}")
+          print(f"tag={el['versionCode']}-{el['versionName']}")
+          PY
+
+      - name: 下载官方 APK
+        env:
+          APK_URL: ${{ inputs.apk_url || env.DEFAULT_APK_URL }}
+        run: |
+          mkdir -p work dist
+          curl -fL --retry 5 --retry-delay 3 --connect-timeout 30 \
+               -o work/uuyc.apk "$APK_URL"
+          ls -l work/uuyc.apk
+          file work/uuyc.apk
+
+      - name: 读取官方 APK 版本
+        id: appver
+        run: |
+          AAPT2=$(ls -d "$ANDROID_HOME"/build-tools/*/aapt2 2>/dev/null | sort -V | tail -1)
+          [ -n "$AAPT2" ] || { echo "找不到 aapt2" >&2; exit 1; }
+          LINE=$("$AAPT2" dump badging work/uuyc.apk | head -1)
+          echo "badging: $LINE"
+          python3 - "$LINE" <<'PY' >> "$GITHUB_OUTPUT"
+          import re, sys
+          line = sys.argv[1]
+          name = re.search(r"versionName='([^']*)'", line).group(1)
+          code = re.search(r"versionCode='([^']*)'", line).group(1)
+          print(f"name={name}")
+          print(f"code={code}")
+          print(f"package=" + re.search(r"name='([^']*)'", line).group(1))
+          PY
+
+      - name: 缓存 LSPatch CLI
+        id: lspatch-cache
+        uses: actions/cache@v4
+        with:
+          path: .cache/lspatch
+          key: lspatch-${{ env.LSPATCH_VERSION }}-${{ runner.os }}
+
+      - name: 生成独立运行版（嵌入模块）
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p dist
+          cp app/build/outputs/apk/release/app-release.apk "dist/io.github.miam1ku.uuunlocker-${{ steps.ver.outputs.code }}-${{ steps.ver.outputs.name }}.apk"
+          # -l 2：在 PackageManager 层把签名伪装成官方签名。
+          # UU远程 会比对 apk_signatures（SHA-256），-l 0 必定弹「当前客户端非官方版本」
+          export SIG_BYPASS_LV=2
+          scripts/patch-standalone.sh work/uuyc.apk \
+            "dist/io.github.miam1ku.uuunlocker-${{ steps.ver.outputs.code }}-${{ steps.ver.outputs.name }}.apk" \
+            dist
+          PATCHED=$(ls dist/*-lspatched.apk | head -1)
+          mv "$PATCHED" "dist/uuyc-${{ steps.appver.outputs.name }}-enhanced-${{ steps.ver.outputs.name }}.apk"
+          ls -l dist
+          sha256sum dist/*.apk | tee dist/SHA256SUMS.txt
+
+      - uses: actions/upload-artifact@v5
+        with:
+          name: release-apks
+          path: dist/*
+          if-no-files-found: error
+
+      - name: 生成 Release 说明
+        id: notes
+        env:
+          APP_NAME: ${{ steps.appver.outputs.name }}
+          APP_CODE: ${{ steps.appver.outputs.code }}
+        run: |
+          python3 scripts/release-notes.py \
+            --metadata app/build/outputs/apk/release/output-metadata.json \
+            --out dist/RELEASE_NOTES.md
+
+      - name: 发布到本仓库 Release
+        uses: softprops/action-gh-release@v3
+        with:
+          tag_name: ${{ steps.ver.outputs.tag }}
+          name: ${{ steps.ver.outputs.tag }}
+          body_path: dist/RELEASE_NOTES.md
+          files: |
+            dist/io.github.miam1ku.uuunlocker-${{ steps.ver.outputs.code }}-${{ steps.ver.outputs.name }}.apk
+            dist/uuyc-${{ steps.appver.outputs.name }}-enhanced-${{ steps.ver.outputs.name }}.apk
+            dist/SHA256SUMS.txt
+          fail_on_unmatched_files: true
+
+      - name: 同步到 Xposed-Modules-Repo
+        env:
+          XMR_TOKEN: ${{ secrets.XMR_TOKEN }}
+          XMR_REPO: ${{ inputs.xmr_repo || 'Xposed-Modules-Repo/io.github.miam1ku.uuunlocker' }}
+          TAG: ${{ steps.ver.outputs.tag }}
+        run: |
+          MODULE_APK="dist/io.github.miam1ku.uuunlocker-${{ steps.ver.outputs.code }}-${{ steps.ver.outputs.name }}.apk"
+
+          {
+            echo "### Xposed-Modules-Repo 同步"
+            echo ""
+          } >> "$GITHUB_STEP_SUMMARY"
+
+          if [ -z "${XMR_TOKEN:-}" ]; then
+            {
+              echo "跳过：未配置 \`XMR_TOKEN\` secret。"
+              echo ""
+              echo "1. 先去 https://modules.lsposed.org/submission 提交本模块（包名 \`io.github.miam1ku.uuunlocker\`）；"
+              echo "2. 等 bot 建好 \`$XMR_REPO\` 并把仓库权限给你；"
+              echo "3. 在仓库 Settings → Secrets 里加 \`XMR_TOKEN\`（PAT，含 repo 权限），重新跑本 workflow。"
+            } >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+
+          export GH_TOKEN="$XMR_TOKEN"
+          if ! gh api "repos/$XMR_REPO" >/dev/null 2>&1; then
+            {
+              echo "跳过：\`$XMR_REPO\` 还不存在。"
+              echo ""
+              echo "请先到 https://modules.lsposed.org/submission 提交，bot 建库后重跑本 workflow。"
+            } >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+
+          # XMR 要求「仓库描述 = 模块名」，有权限就顺手补上（只有 admin 能改，失败不影响发布）
+          gh api -X PATCH "repos/$XMR_REPO" -f description="UU远程增强" >/dev/null 2>&1 || true
+
+          # bot 建出来的仓库是空的，而 release 的 tag 必须落在一个 commit 上：
+          # 空仓库先用 docs/xmr-README.md 初始化，之后内容有变化就同步（README 单一来源）
+          remote_sha=$(gh api "repos/$XMR_REPO/contents/README.md" --jq '.sha' 2>/dev/null || true)
+          if [ -z "${remote_sha:-}" ]; then
+            echo "初始化 XMR 仓库 README（空仓库需要一次 commit，release tag 才有落点）"
+            gh api -X PUT "repos/$XMR_REPO/contents/README.md" \
+              -f message="chore: 初始化仓库（CI）" \
+              -f content="$(base64 -w0 docs/xmr-README.md)" >/dev/null
+          elif ! diff -q <(gh api "repos/$XMR_REPO/contents/README.md" --jq .content | base64 -d) \
+                 docs/xmr-README.md >/dev/null 2>&1; then
+            echo "README 与 docs/xmr-README.md 不一致，同步"
+            gh api -X PUT "repos/$XMR_REPO/contents/README.md" \
+              -f message="docs: 同步 README（CI）" \
+              -f content="$(base64 -w0 docs/xmr-README.md)" \
+              -f sha="$remote_sha" >/dev/null
+          fi
+
+          # 幂等：同名 tag 已存在时先删掉再发
+          if gh release view "$TAG" --repo "$XMR_REPO" >/dev/null 2>&1; then
+            gh release delete "$TAG" --repo "$XMR_REPO" --yes --cleanup-tag
+          fi
+
+          gh release create "$TAG" "$MODULE_APK" \
+            --repo "$XMR_REPO" \
+            --title "$TAG" \
+            --notes "见 https://github.com/${{ github.repository }}/releases/tag/$TAG"
+
+          echo "已发布：https://github.com/$XMR_REPO/releases/tag/$TAG" >> "$GITHUB_STEP_SUMMARY"
