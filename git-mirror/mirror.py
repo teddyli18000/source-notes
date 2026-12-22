@@ -252,29 +252,49 @@ def snapshot(key):
     raise RuntimeError("main kept changing")
 
 
+STATUS = "<!-- git-mirror-status -->"
+
+
+def entries(body):
+    return [line.strip() for line in (body or "").splitlines()
+            if line.strip() and line.strip() != TEMPLATE and not line.startswith(STATUS)]
+
+
 def main():
-    event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
-    release = event.get("release") or get(
-        f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/releases/tags/sources").json()
+    api = f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/releases"
+    release = get(api + "/tags/sources").json()
     if release["tag_name"] != "sources" or release["name"] != "Sources" or release["draft"]:
         raise ValueError("expected published Sources release")
+    lines = entries(release["body"])
+    if not lines:
+        return 0
     seen = set()
-    failed = False
+    completed = set()
+    failed = set()
     with tempfile.TemporaryDirectory() as tmp, open(os.environ["GITHUB_STEP_SUMMARY"], "a") as log:
         os.environ["GIT_INDEX_FILE"] = tmp + "/index"
-        for line in (release["body"] or "").splitlines():
-            if not line.strip() or line.strip() == TEMPLATE:
-                continue
+        for line in dict.fromkeys(lines):
             try:
                 key = identity(line)
                 status = "duplicate" if key in seen else snapshot(key)
                 seen.add(key)
+                completed.add(line)
                 print(f"- {key} — {status}", file=log, flush=True)
             except Exception as exc:
-                failed = True
+                failed.add(line)
                 print("Failed:", line, exc, file=sys.stderr)
                 print(f"- Failed {line!r} ({type(exc).__name__})", file=log)
-    return int(failed)
+
+    url = f"{api}/{release['id']}"
+    latest = get(url).json()
+    remaining = [line for line in entries(latest["body"]) if line not in completed]
+    result = f"✅ 成功 {len(seen)}"
+    if failed:
+        result += f" · ❌ 失败 {len(failed)}"
+    body = "\n".join([TEMPLATE, f"{STATUS} 上次镜像：{result}", "", *remaining])
+    requests.patch(url, headers={"Authorization": "Bearer " + TOKEN},
+                   json={"body": body}, timeout=60).raise_for_status()
+    return int(bool(failed))
 
 
 if __name__ == "__main__":
