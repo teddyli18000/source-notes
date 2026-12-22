@@ -4,6 +4,6 @@ UU远程（com.netease.uuremote）会员能力解锁 · LSPosed 模块 + LSPatch
 
 [Source](source/) · [Upstream](https://github.com/teddyli18000/uu-enhance-android) · [Metadata](metadata/)
 
-`main` · `10e28af44868`
+`main` · `73c30f99610e`
 
 [README.md](source/README.md)  
