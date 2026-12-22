@@ -86,13 +86,18 @@ def main():
         else:
             print(day, "already complete")
             return
-    try:
-        page, raw = fetch(day)
-    except (requests.RequestException, ValueError, KeyError):
-        if not cron or datetime.now(CST) > target + timedelta(minutes=4):
-            raise
-        time.sleep(60)
-        page, raw = fetch(day)
+    # Both cron and workflow_dispatch can arrive before the origin is ready.
+    deadline = target + timedelta(minutes=4)
+    while True:
+        try:
+            page, raw = fetch(day)
+            break
+        except (requests.RequestException, ValueError, KeyError) as exc:
+            current = datetime.now(CST)
+            if day != target.date().isoformat() or not target <= current < deadline:
+                raise
+            print(day, exc, "retrying in 60s", flush=True)
+            time.sleep(60)
     folder.mkdir(parents=True, exist_ok=True)
     page_path.write_bytes(page)
     raw_path.write_bytes(raw)
