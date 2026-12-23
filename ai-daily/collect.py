@@ -88,16 +88,26 @@ def main():
             return
     # Both cron and workflow_dispatch can arrive before the origin is ready.
     deadline = target + timedelta(minutes=4)
+    retries = 0
     while True:
         try:
             page, raw = fetch(day)
             break
         except (requests.RequestException, ValueError, KeyError) as exc:
             current = datetime.now(CST)
-            if day != target.date().isoformat() or not target <= current < deadline:
-                raise
-            print(day, exc, "retrying in 60s", flush=True)
-            time.sleep(60)
+            if day == target.date().isoformat() and target <= current < deadline:
+                delay = 60
+            else:
+                transient = isinstance(exc, (requests.Timeout, requests.ConnectionError)) or (
+                    isinstance(exc, requests.HTTPError) and exc.response is not None
+                    and (exc.response.status_code == 429 or exc.response.status_code >= 500)
+                )
+                if not transient or retries >= 2:
+                    raise
+                retries += 1
+                delay = 30
+            print(day, exc, f"retrying in {delay}s", flush=True)
+            time.sleep(delay)
     folder.mkdir(parents=True, exist_ok=True)
     page_path.write_bytes(page)
     raw_path.write_bytes(raw)
