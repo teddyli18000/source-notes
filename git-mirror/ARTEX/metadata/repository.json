@@ -1,0 +1,41 @@
+{
+  "archived": false,
+  "created_at": "2026-10-09T11:33:53Z",
+  "default_branch": "main",
+  "description": "AI 自主渗透测试系统 | 百度“agent+”攻防挑战赛冠军项目",
+  "full_name": "teddyli18000/ARTEX",
+  "homepage": null,
+  "html_url": "https://github.com/teddyli18000/ARTEX",
+  "id": 1411742095,
+  "language": null,
+  "license": {
+    "key": "agpl-3.0",
+    "name": "GNU Affero General Public License v3.0",
+    "node_id": "MDc6TGljZW5zZTE=",
+    "spdx_id": "AGPL-3.0",
+    "url": "https://api.github.com/licenses/agpl-3.0"
+  },
+  "name": "ARTEX",
+  "owner": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/244657365?v=4",
+    "events_url": "https://api.github.com/users/teddyli18000/events{/privacy}",
+    "followers_url": "https://api.github.com/users/teddyli18000/followers",
+    "following_url": "https://api.github.com/users/teddyli18000/following{/other_user}",
+    "gists_url": "https://api.github.com/users/teddyli18000/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/teddyli18000",
+    "id": 244657365,
+    "login": "teddyli18000",
+    "node_id": "U_kgDODpUs1Q",
+    "organizations_url": "https://api.github.com/users/teddyli18000/orgs",
+    "received_events_url": "https://api.github.com/users/teddyli18000/received_events",
+    "repos_url": "https://api.github.com/users/teddyli18000/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/teddyli18000/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/teddyli18000/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/teddyli18000",
+    "user_view_type": "public"
+  },
+  "topics": []
+}
