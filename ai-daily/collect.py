@@ -31,8 +31,10 @@ def validate(day, page, raw):
         raise ValueError("empty lead")
     items = [lead]
     for section in report["sections"]:
-        if section["label"] not in visible:
-            print("Section label absent from HTML:", section["label"], len(section["items"]), "stories")
+        # The page promotes the lead and hides its section if nothing else remains.
+        has_other = any(item["title"] != lead["title"] for item in section["items"])
+        if has_other and section["label"] not in visible:
+            raise ValueError(f"missing section: {section['label']}")
         items.extend(section["items"])
     items.extend(item for item in report.get("flashes", []) if isinstance(item, dict))
     if len(items) < 2:
