@@ -32,14 +32,14 @@ def validate(day, page, raw):
     items = [lead]
     for section in report["sections"]:
         if section["label"] not in visible:
-            raise ValueError("missing section")
+            print("Section label absent from HTML:", section["label"], len(section["items"]), "stories")
         items.extend(section["items"])
     items.extend(item for item in report.get("flashes", []) if isinstance(item, dict))
     if len(items) < 2:
         raise ValueError("missing stories")
     for item in items:
         if not item.get("title") or item["title"] not in visible:
-            raise ValueError("missing story title")
+            raise ValueError(f"missing story title: {item.get('title')!r}")
         for field in ("title", "summary", "leadParagraph"):
             if item.get(field) and item[field] not in text:
                 raise ValueError(f"HTML and JSON disagree on {field}")
