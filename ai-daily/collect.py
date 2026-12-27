@@ -13,6 +13,15 @@ CST = timezone(timedelta(hours=8))
 SITE = "https://aihot.news"
 
 
+def contains_copy(text, value):
+    # The page also embeds content in nested JSON strings.
+    for _ in range(2):
+        if value in text:
+            return True
+        value = json.dumps(value, ensure_ascii=False)[1:-1]
+    return value in text
+
+
 def validate(day, page, raw):
     payload = json.loads(raw)
     report = payload["report"]
@@ -25,6 +34,7 @@ def validate(day, page, raw):
     if "<html" not in document or "</html>" not in document or canonical not in document:
         raise ValueError("incomplete or stale page")
     visible = unescape(re.sub(r"<(script|style)\b.*?</\1>", "", document, flags=re.S | re.I))
+    text = unescape(document)
     lead = report["lead"]
     if not lead.get("title") or not lead.get("leadParagraph", lead.get("summary")):
         raise ValueError("empty lead")
@@ -38,10 +48,12 @@ def validate(day, page, raw):
     items.extend(item for item in report.get("flashes", []) if isinstance(item, dict))
     if len(items) < 2:
         raise ValueError("missing stories")
-    # Match stories by title without requiring identical editorial copy.
     for item in items:
         if not item.get("title") or item["title"] not in visible:
             raise ValueError(f"missing story title: {item.get('title')!r}")
+        for field in ("title", "summary", "leadParagraph"):
+            if item.get(field) and not contains_copy(text, item[field]):
+                raise ValueError(f"HTML and JSON disagree on {field}")
     return len(items)
 
 
